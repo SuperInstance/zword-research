@@ -36,8 +36,10 @@ jobs:
           if not m:
               print('no TOTALS line'); sys.exit(1)
           totals = ast.literal_eval(m.group(1))
-          print('out_of_range =', totals.get('out_of_range', 0))
-          # One known false positive in docs/superinstance/03 (a path that resolves to the
-          # wrong clone). Anything beyond that is a real citation error.
-          sys.exit(1 if totals.get('out_of_range', 0) > 1 else 0)
+          print('out_of_range  =', totals.get('out_of_range', 0))
+          print('basename_guess =', totals.get('basename_guess', 0))
+          # An out-of-range citation means a path resolved to a file that does not have
+          # that line: either the citation is wrong, or it is too short to identify its
+          # file. Both are real defects, so zero is the only acceptable number here.
+          sys.exit(1 if totals.get('out_of_range', 0) > 0 else 0)
           PY

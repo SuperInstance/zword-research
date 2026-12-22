@@ -63,11 +63,23 @@ rebuild the zword side. CI runs the same script on every push.
 
 27 documents on disk. Every leg has landed; nothing is in flight.
 
-Every document is citation-tagged. The lead machine-checked the `path:line` citations across the set: the
-resolvable ones point at the cited file and line, the handful that were out of range are fixed, and the rest
-point at Quilt repositories that are not cloned locally — their load-bearing lines were verified through the
-GitHub API instead. The efficiency doc additionally had 17 line numbers corrected by hand after every claim was
-confirmed present, and two test-count figures were reconciled across three docs after the lead re-measured them.
+Every document is citation-tagged, and `python3 .scratch/cite_check2.py` machine-checks them. Current state:
+**1,687 resolvable citations point at the cited file and line, and none is out of range.** 189 point at Quilt
+repositories that are not cloned here — their load-bearing lines were verified through the GitHub API instead.
+33 are ambiguous (a bare filename that matches several files and cannot be resolved), and **44 are
+`BASENAME_GUESS`**: a citation written as a bare filename that happens to match one candidate, so it resolved
+but was under-specified. Those are listed by the auditor and should be written out in full.
+
+That last bucket exists because **the outside test caught a real defect in the auditor itself.** Its
+basename fallback returned whichever candidate `os.walk` yielded first, so the same citation resolved to a
+different file on a clean checkout than on the workstation — a clean CI run reported 4 out-of-range citations
+where the workstation reported 1. Two of them were genuinely wrong targets: `lib.rs:211-245` in
+`03-quilt-ecosystem.md` means `quilt-rust/crates/quilt-polyformalism/src/lib.rs`, not `zword/gui/src/lib.rs`,
+and `local_session.rs:1381-1384` in `15-supply-chain-and-security.md` means the 2,031-line
+`src/bin/zword_mcp/local_session.rs`, not the 268-line `tests/local_session.rs`. Both are now written out, the
+fallback is sorted and deterministic, and CI fails if any citation is out of range. The efficiency doc
+additionally had 17 line numbers corrected by hand after every claim was confirmed present, and two test-count
+figures were reconciled across three docs after the lead re-measured them.
 
 **Nothing in these documents has been reviewed by Casey yet.** Treat every conclusion as provisional. He has
 settled three of the six open decisions — the receipt format (all of them, switchable per project), the

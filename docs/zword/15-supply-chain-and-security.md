@@ -282,8 +282,8 @@ In the default stdio mode there is no token: the trust boundary is the process l
 stdio server): it requires a Unix socket / Windows named pipe peer owned by the same user
 (`stream_is_owned_by_user`, `src/bin/zword_mcp/local_session.rs:1350-1355`), a bounded ASCII preface
 `ZWORD-SESSION-1 <role> <64-hex token>` (constants at `local_session.rs:33-35`, parsing at 1357-1372), and a
-constant-time token comparison (`local_session.rs:1381-1384`). The token is generated per session and written to a
-0600 file in the per-user state directory (`local_session.rs:1219-1231`). [VERIFIED]
+constant-time token comparison (`src/bin/zword_mcp/local_session.rs:1381-1384`). The token is generated per session and written to a
+0600 file in the per-user state directory (`src/bin/zword_mcp/local_session.rs:1219-1231`). [VERIFIED]
 
 ### 4.3 The installation key (a different thing)
 

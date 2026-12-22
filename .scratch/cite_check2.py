@@ -31,20 +31,28 @@ def preferred(doc):
     return CLONES
 
 def resolve(path, clones):
+    """Return (clone, relpath, guess). guess is set when the citation was under-specified
+    and had to be matched by basename among several candidates.
+
+    The fallback used to return the first candidate os.walk happened to yield, which made
+    the whole audit machine-dependent: the same citation resolved to a different file on a
+    clean checkout. Candidates are now sorted and the shortest path wins, so the result is
+    reproducible — and every such citation is reported so it can be written out in full.
+    """
     for c in clones:
         if path in rel_paths[c]:
-            return c, path
+            return c, path, None
     base = os.path.basename(path)
     for c in clones:
-        cands = by_base[c].get(base, [])
+        cands = sorted(by_base[c].get(base, []))
         if len(cands) == 1:
-            return c, cands[0]
+            return c, cands[0], None
         if len(cands) > 1:
-            for rel in cands:
-                if rel.endswith(path):
-                    return c, rel
-            return ("AMBIGUOUS", base)
-    return (None, None)
+            matches = [rel for rel in cands if rel.endswith(path)]
+            if matches:
+                return c, min(matches, key=lambda r: (len(r), r)), "basename_guess"
+            return "AMBIGUOUS", base, None
+    return None, None, None
 
 out = {}
 for doc in sorted(DOCS):
@@ -57,7 +65,7 @@ for doc in sorted(DOCS):
         if not l1:
             stats["no_line"] += 1
             continue
-        c, rel = resolve(path, clones)
+        c, rel, guess = resolve(path, clones)
         if c is None:
             stats["remote_or_unresolved"] += 1
             continue
@@ -65,6 +73,9 @@ for doc in sorted(DOCS):
             stats["ambiguous"] += 1
             problems.append(["AMBIGUOUS", path, l1])
             continue
+        if guess:
+            stats["basename_guess"] += 1
+            problems.append(["BASENAME_GUESS", f"{c}/{rel}", f"{l1}-{l2}", "cited as " + path])
         full = os.path.join(ROOT, c, rel)
         try:
             lines = open(full, encoding="utf-8", errors="replace").read().split("\n")

@@ -1,0 +1,55 @@
+TOTALS {'no_line': 2146, 'ok': 1687, 'basename_guess': 44, 'remote_or_unresolved': 189, 'ambiguous': 33}
+
+== docs/nomodem/31-nomodem-efficiency.md {'no_line': 36, 'ok': 308, 'basename_guess': 1}
+    ['BASENAME_GUESS', 'upstream/nomodem/apps/mhz20/CMakeLists.txt', '8-', 'cited as CMakeLists.txt']
+
+== docs/strategy/20-zword-as-prize-quilt-as-substrate.md {'no_line': 41, 'ok': 31, 'remote_or_unresolved': 21, 'ambiguous': 15, 'basename_guess': 1}
+    ['AMBIGUOUS', 'quilt-stone/README.md', '29']
+    ['AMBIGUOUS', 'quilt-mcp-receipts/README.md', '13']
+    ['AMBIGUOUS', 'quilt-elf/README.md', '1']
+    ['AMBIGUOUS', 'quilt-elf/README.md', '25']
+    ['AMBIGUOUS', 'quilt-stone/README.md', '29']
+    ['AMBIGUOUS', 'quilt-mcp-receipts/README.md', '13']
+    ['AMBIGUOUS', 'quilt-rust/crates/quilt-polyformalism/src/lib.rs', '17']
+    ['AMBIGUOUS', 'quilt-elf/README.md', '25']
+    ['AMBIGUOUS', 'quilt-mcp-receipts/README.md', '34']
+    ['BASENAME_GUESS', 'upstream/zword/src/onecall.rs', '267-268', 'cited as onecall.rs']
+
+== docs/strategy/26-receipt-cost-measurement.md {'no_line': 12, 'ambiguous': 1, 'remote_or_unresolved': 1}
+    ['AMBIGUOUS', 'quilt-mcp-receipts/README.md', '43']
+
+== docs/strategy/28-verification-spec.md {'no_line': 22, 'remote_or_unresolved': 35, 'ambiguous': 4, 'ok': 9}
+    ['AMBIGUOUS', 'quilt-mcp-receipts/README.md', '66']
+    ['AMBIGUOUS', 'quilt-mcp-receipts/README.md', '56']
+    ['AMBIGUOUS', 'quilt-mcp-receipts/README.md', '20']
+    ['AMBIGUOUS', 'quilt-mcp-receipts/README.md', '175']
+
+== docs/superinstance/03-quilt-ecosystem.md {'no_line': 192, 'ok': 1, 'remote_or_unresolved': 69, 'ambiguous': 13}
+    ['AMBIGUOUS', 'quilt-rust/packages/core/src/types.rs', '79']
+    ['AMBIGUOUS', 'quilt-rust/Cargo.toml', '24']
+    ['AMBIGUOUS', 'quilt-rust/packages/core/src/types.rs', '79']
+    ['AMBIGUOUS', 'quilt-rust/crates/quilt-polyformalism/src/lib.rs', '69']
+    ['AMBIGUOUS', 'quilt-rust/crates/quilt-polyformalism/src/lib.rs', '211']
+    ['AMBIGUOUS', 'quilt-rust/crates/quilt-polyformalism/src/lib.rs', '19']
+    ['AMBIGUOUS', 'quilt-rust/packages/core/src/types.rs', '79']
+    ['AMBIGUOUS', 'quilt-rust/packages/core/src/lib.rs', '28']
+    ['AMBIGUOUS', 'quilt-rust/.../types.rs', '79']
+    ['AMBIGUOUS', 'quilt-rust/crates/quilt-polyformalism/src/lib.rs', '69']
+
+== docs/zword/14-claims-audit.md {'no_line': 110, 'ok': 114, 'remote_or_unresolved': 3, 'basename_guess': 38}
+    ['BASENAME_GUESS', 'upstream/zword/benchmarks/results/decbench-0.2.2/README.md', '74-', 'cited as decbench-0.2.2/README.md']
+    ['BASENAME_GUESS', 'upstream/zword/benchmarks/results/decbench-0.2.3/README.md', '76-81', 'cited as decbench-0.2.3/README.md']
+    ['BASENAME_GUESS', 'upstream/zword/benchmarks/results/decbench-0.2.3/README.md', '3-', 'cited as decbench-0.2.3/README.md']
+    ['BASENAME_GUESS', 'upstream/zword/benchmarks/results/decbench-0.2.2/README.md', '72-80', 'cited as decbench-0.2.2/README.md']
+    ['BASENAME_GUESS', 'upstream/zword/benchmarks/results/whole-binary-0.2.2/README.md', '3-', 'cited as whole-binary-0.2.2/README.md']
+    ['BASENAME_GUESS', 'upstream/zword/benchmarks/results/whole-binary-0.2.3/README.md', '124-', 'cited as whole-binary-0.2.3/README.md']
+    ['BASENAME_GUESS', 'upstream/zword/benchmarks/results/whole-binary-0.2.2/README.md', '28-', 'cited as whole-binary-0.2.2/README.md']
+    ['BASENAME_GUESS', 'upstream/zword/benchmarks/results/whole-binary-0.2.2/README.md', '103-', 'cited as whole-binary-0.2.2/README.md']
+    ['BASENAME_GUESS', 'upstream/zword/benchmarks/results/whole-binary-0.2.2/README.md', '80-82', 'cited as whole-binary-0.2.2/README.md']
+    ['BASENAME_GUESS', 'upstream/zword/benchmarks/results/whole-binary-0.2.3/README.md', '99-101', 'cited as whole-binary-0.2.3/README.md']
+
+== docs/zword/15-supply-chain-and-security.md {'no_line': 60, 'ok': 142, 'remote_or_unresolved': 20, 'basename_guess': 4}
+    ['BASENAME_GUESS', 'upstream/zword/tests/local_session.rs', '33-35', 'cited as local_session.rs']
+    ['BASENAME_GUESS', 'upstream/zword/tests/local_session.rs', '34-35', 'cited as local_session.rs']
+    ['BASENAME_GUESS', 'upstream/zword/tests/local_session.rs', '33-35', 'cited as local_session.rs']
+    ['BASENAME_GUESS', 'upstream/zword/src/bin/zword_mcp/isolation.rs', '270-', 'cited as zword_mcp/isolation.rs']
