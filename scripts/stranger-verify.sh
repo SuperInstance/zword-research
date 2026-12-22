@@ -20,17 +20,20 @@ fi
 run() {
   bwrap --ro-bind / / --tmpfs /tmp \
     --ro-bind "$NODE_DIR" /tmp/node \
-    --ro-bind "$LAB/verifier" /tmp/work/verifier \
-    --ro-bind "$LAB/export" /tmp/work/export \
-    --ro-bind "$LAB/export-sealed" /tmp/work/export-sealed \
-    --ro-bind "$LAB/tampered" /tmp/work/tampered \
+    --ro-bind "$LAB" /tmp/work \
+    --tmpfs /tmp/work/keys \
     --tmpfs "$HOME" --proc /proc --dev /dev \
     --unshare-all --uid 65534 --gid 65534 --die-with-parent \
     --setenv HOME /tmp --setenv PATH /tmp/node/bin:/usr/bin:/bin \
     --chdir /tmp/work -- "$@"
 }
 
-echo "--- isolation probe (uid, key readability, network) ---"
+# The whole lab is bound read-only, then the private-key directory is masked. That is the
+# claim under test: the producer key is present and readable on the host, and absent here.
+echo "--- isolation probe on the HOST (the producer key must be readable here) ---"
+node "$LAB/verifier/isolation_probe.mjs"
+
+echo "--- isolation probe in the SANDBOX (uid, key readability, network) ---"
 run /tmp/node/bin/node /tmp/work/verifier/isolation_probe.mjs
 
 echo "--- open chain, stone reader ---"
