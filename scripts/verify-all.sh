@@ -21,6 +21,10 @@ python3 scripts/check_expectations.py
 
 echo
 echo "== 3/3  stranger sandbox"
+# The producer's private key is deliberately not published. Mint a throwaway one so the
+# isolation probe has a real file it must fail to read — otherwise it would report a
+# weaker result than the one documented.
+bash scripts/mint-lab-keys.sh
 bash scripts/stranger-verify.sh
 
 echo
