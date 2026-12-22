@@ -1,0 +1,80 @@
+# zword × Quilt — research workspace
+
+Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questions:
+
+1. What is **zword**, the open-source Rust reverse-engineering tool (`github.com/sai2fast/zword`)?
+2. What is Casey's **Quilt ecosystem**, and what does it already have?
+3. What happens when they meet — "**zword is the prize because quilt is the substrate it's missing**"?
+
+## Read in this order
+
+| Doc | What it answers |
+|---|---|
+| `docs/strategy/20-zword-as-prize-quilt-as-substrate.md` | The thesis, stated so it can be wrong, with the substrate inventory |
+| `docs/strategy/25-not-quite-best.md` | What zword does not-quite-best, plus build, test, experiment and research lists |
+| `docs/strategy/21-reverse-engineer-anything.md` | The method, with NoModem as the worked target |
+| `docs/zword/10-zword-overview.md` | What zword is, in one document |
+| `docs/superinstance/03-quilt-ecosystem.md` | What Quilt is, and which repo to open next |
+| `docs/strategy/23-reversing-plan.md` | How to actually extend zword |
+| `docs/strategy/24-open-questions.md` | Everything this research could not settle |
+| `docs/strategy/26-receipt-cost-measurement.md` | The measured cost of a receipt row against a real sweep |
+| `docs/strategy/27-next-phase-brief.md` | Everything the build phase needs, in one place |
+| `docs/strategy/28-verification-spec.md` | Who must be able to verify a receipt chain, and what that forces |
+| `docs/strategy/29-verification-conformance.md` | What happened when a stranger actually tried — measured across four systems |
+
+## The four findings that matter most
+
+1. **zword is real and it is fast.** It builds here in 6:23 (7.58 GiB peak), sweeps `/bin/bash` — 2,953
+   functions, 0 failed — in 2.36 s at 116.5 MiB, and speaks MCP `2025-06-18` with **171 tools** behind a
+   157-command CLI. Apache-2.0. (`docs/zword/16-build-and-run.md`, `12-cli-and-mcp.md`)
+2. **Its evidence is not verifiable by anyone else.** It seals and hashes records, but nothing *chains* them —
+   no `prev_hash`, `chain_hash` or Merkle construct exists in `src/`. The fleet's own law is "a receipt
+   without a chain is a rumor". (`docs/strategy/20-...`)
+3. **The substrate already exists in the fleet.** `quilt-stone` is a canonical receipt-chain format with a
+   spec and a zero-dependency verifier; `quilt-mcp-receipts` exposes a signed chain over MCP in three tools;
+   `quilt-rust` has a hash-chained `CellLedger`. Nothing in the family does binary analysis — zword would be
+   the first heavy backend. (`docs/strategy/20-...`)
+4. **Two structural ceilings are close.** The semantic profile's `PassSet` is a `u128` with 98 bit
+   definitions reaching bit 121 — six bits left — and `src/ir.rs` already carries 46 global schema-version
+   constants. (`docs/strategy/25-...`)
+
+## Full index
+
+**zword** — `10` overview · `11` architecture · `12` CLI and MCP · `13` formats and ISAs ·
+`14` claims vs evidence · `15` supply chain and security · `16` build and run · `17` external coverage ·
+`18` tests as specification
+
+**NoModem** — `30` architecture · `31` code efficiency · `32` provenance and licensing
+
+**SuperInstance** — `01` account landscape · `02` conventions and culture · `03` Quilt ecosystem ·
+`04` component catalog · `05` local machine and fleet ops
+
+**Strategy** — `20` the thesis · `21` the method · `23` the reversing plan · `24` open questions ·
+`25` the not-quite-best critique with build, test, experiment and research lists ·
+`28` the verification specification · `29` the verification conformance measurements
+
+## Reproduce
+
+`bash scripts/verify-all.sh` re-checks every measured claim in `29-verification-conformance.md` from
+published artefacts — no build, no network, no private key. `REPRODUCE.md` covers both tiers, including how to
+rebuild the zword side. CI runs the same script on every push.
+
+## Status
+
+27 documents on disk. Every leg has landed; nothing is in flight.
+
+Every document is citation-tagged. The lead machine-checked the `path:line` citations across the set: the
+resolvable ones point at the cited file and line, the handful that were out of range are fixed, and the rest
+point at Quilt repositories that are not cloned locally — their load-bearing lines were verified through the
+GitHub API instead. The efficiency doc additionally had 17 line numbers corrected by hand after every claim was
+confirmed present, and two test-count figures were reconciled across three docs after the lead re-measured them.
+
+**Nothing in these documents has been reviewed by Casey yet.** Treat every conclusion as provisional. He has
+settled three of the six open decisions — the receipt format (all of them, switchable per project), the
+licensing, and who must verify receipts (anyone with the chain file and the producer's public key; verification
+writes a row; sealed is a valid tier) — and the licence sweep has run: **187 MIT licences written and verified**, 94 repos held on purpose
+(`docs/superinstance/06-licence-sweep-review.md`).
+
+Nothing was built for the fleet, and both upstream clones are untouched. This workspace is published at
+`SuperInstance/zword-research`; the build tree, the four pinned vendor clones, every private key and two
+host-personal probe files are excluded on purpose (`REPRODUCE.md` § "What is deliberately not in this repository").

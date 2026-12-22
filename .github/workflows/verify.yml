@@ -1,0 +1,43 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install the independent reader's only dependency
+        run: python3 -m pip install --quiet cryptography
+
+      - name: Confirm the measured findings
+        run: bash scripts/verify-all.sh
+
+      - name: Fetch the pinned upstreams and audit every citation
+        run: |
+          bash scripts/fetch-upstreams.sh
+          python3 .scratch/cite_check2.py | tee cite-audit.txt
+          python3 - <<'PY'
+          import ast, re, sys
+          text = open('cite-audit.txt').read()
+          m = re.search(r'TOTALS (\{.*\})', text)
+          if not m:
+              print('no TOTALS line'); sys.exit(1)
+          totals = ast.literal_eval(m.group(1))
+          print('out_of_range =', totals.get('out_of_range', 0))
+          # One known false positive in docs/superinstance/03 (a path that resolves to the
+          # wrong clone). Anything beyond that is a real citation error.
+          sys.exit(1 if totals.get('out_of_range', 0) > 1 else 0)
+          PY

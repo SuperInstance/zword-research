@@ -1,0 +1,11 @@
+{"kind":"stone.header","alg":"stone-v1","genesis":"STONE-GENESIS-1","tier":"sealed","producer":"zword@1d2f55f","subject":"sweep-page","row_hash":"f1564b1935fbc2c488a2d90e6c5f5cfc5f17c266181303e6059127f7c05512aa"}
+{"kind":"receipt","seq":1,"subject":"sweep-page","page_sha256":"c388dad582638e2f6586c912b0eb2462cc054c38c1022a1987d9cfe0eb3388ed","array_field":"entries","candidate_count":8,"row_hash":"0c773b83df9539f9374fcb7e5afd0ec8c42a634e5e01bc8124305186a0b62181"}
+{"kind":"receipt","seq":2,"subject":"candidate","row_hash":"0086e4ae67878dbe5430cc3570905e8363c0b88a2ab621ab255ad0891c9033cb"}
+{"kind":"receipt","seq":3,"subject":"candidate","row_hash":"faca0b4d377bc3bead7cbf7089c52680bc32ea74d978cc1469bf83087058c25e"}
+{"kind":"receipt","seq":4,"subject":"candidate","row_hash":"87ea6988b76e4224b0058372348aa0ab3a6505f9cd98acb09df983e26e408639"}
+{"kind":"receipt","seq":5,"subject":"candidate","row_hash":"025fd789260840e71a2effd35dc2ff2ab826b2dab9b457dda9d1ed47624627d6"}
+{"kind":"receipt","seq":6,"subject":"candidate","row_hash":"40bebee3dbd8cf761f481c81a3c7ce7fcf60d6fa325db929d50060399454c6ac"}
+{"kind":"receipt","seq":7,"subject":"candidate","row_hash":"380c4d042957bca9d4688e3bf59c2e434a57b55dfdcf0bde767ea1480d6247e1"}
+{"kind":"receipt","seq":8,"subject":"candidate","row_hash":"c288e33c1d34cfac89eebf57941c684ce4168222b236692916b22268173b6b6a"}
+{"kind":"receipt","seq":9,"subject":"candidate","row_hash":"3ef4468df6bf9b1d8c153abbd4847fa95943492873f355252c2b500d6318bc9f"}
+{"kind":"stone.sign","alg":"ed25519","key_id":"e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e","signer_role":"producer","tip":"3ef4468df6bf9b1d8c153abbd4847fa95943492873f355252c2b500d6318bc9f","sig":"852375f96a2523282fab81d0f283c1f67321da22d162f1a1a2f631d783f96c2c44ccdcf27f7b47fecbfd8d18a2fc1c98fe4f87caf6d324638a135e2c24e59500","row_hash":"5cbbf5cb1947c165b4b1fa0612788991cff28475ebaa449457b32ab8f652559d"}

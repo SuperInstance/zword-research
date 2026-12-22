@@ -1,0 +1,15 @@
+2026-10-29	f467ab3c9a	Research: point the Thor briefing at the code that is already being written
+2026-10-29	73c83e8a15	Research: what the Thor lane measured, and where it lands (D49-D56 proposed)
+2026-10-29	28da80f3bb	Plan: M1 phase 1 (core): 14 TDD tasks to bit-exact headless rounds
+2026-10-29	cffa327024	E4: real Jev reads text-rendered grids; gates help but code should compute them
+2026-10-29	bd4110218a	PoCs E1-E3: world-anchored tiles, questions over data, generation as decisions (D46-D48)
+2026-10-29	eaaab81df2	PoC results and FASTER: presence defaults, roll caveat, safe branches (D42-D45)
+2026-10-29	31656843db	Spec: decision models as System-1, with point and presence modes (D37-D41)
+2026-10-29	7a6764d310	Research: decision models as System-1, presence mode, trainer/student (D37-D41)
+2026-10-29	cbd4d81a0d	Spec: fold fleet lessons D23-D36 into the M1 design
+2026-10-29	c3402a31c5	Research: scout Casey's fleet repos for last-mile (D23-D36)
+2026-10-29	cf9754e70f	Spec: resolve Windows toolchain open item
+2026-10-29	13237fa644	Add Milestone 1 design spec
+2026-10-29	6c7cc62393	Record parameter-first philosophy and approved score format
+2026-10-29	85ca9fb287	Add research digests behind the architecture
+2026-10-29	0479893ed6	Start last-mile: README and design decision log

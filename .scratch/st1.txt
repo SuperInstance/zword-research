@@ -1,0 +1,5 @@
+/home/proart/.local/state/zword 4096 1797838815.5088992300
+/home/proart/.local/state/zword/installation.key 32 1797838795.2453768070
+/home/proart/.local/state/zword/sessions 4096 1797838823.5008973870
+/home/proart/.local/state/zword/stores 4096 1797838795.2453768070
+/home/proart/.local/state/zword/stores/3d9139e9dc9710587d74422086b81742a064f2d3d8295a447b166e0200131149 120 1797838795.2453768070

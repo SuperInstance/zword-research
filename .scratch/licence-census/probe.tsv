@@ -1,0 +1,251 @@
+QuiltCanary.jl	main	
+QuiltEgg.jl	main	
+cargo-line-tycoon	main	
+cell-router-pkg	master	
+cellgraph	main	
+character-build	master	LICENSE
+character-encounter	master	LICENSE
+character-sheet	master	LICENSE
+cog-lab	main	
+cot-quilt	master	
+cot-quilt-lab	main	
+cra-analysis	master	
+dungeon-ml-zoo	main	
+erised-sequencer	main	
+forge-quilt	main	
+futhark-lab	main	
+gitpp-bench	main	
+gitpp-cs	main	
+gitpp-demo-quilt	main	
+kev-receipts	main	
+lane-sheets	main	
+mist-quilt	master	
+neural-quilt	main	
+nmea-quilt-cell	main	
+pong-quilt	main	
+quf-vhdl	main	
+quilt-adjudication	main	
+quilt-agent	main	
+quilt-agent-memory-archive	main	
+quilt-ai	main	LICENSE
+quilt-apps	main	
+quilt-arcade	main	
+quilt-arch	main	
+quilt-arena	main	
+quilt-atlas	main	
+quilt-bandit	main	
+quilt-base	main	LICENSE
+quilt-bathy	master	
+quilt-blueprint	main	
+quilt-bootstrap	main	LICENSE
+quilt-brewer	main	LICENSE
+quilt-bridge	main	LICENSE
+quilt-bus	master	
+quilt-canary	main	LICENSE
+quilt-canary-port	main	LICENSE
+quilt-canon-cli	master	
+quilt-canon-gen	main	LICENSE
+quilt-canon-iterator	main	LICENSE
+quilt-canvas	main	
+quilt-canvas-adversary	main	
+quilt-canvas-ascetic	main	
+quilt-canvas-demo	master	
+quilt-canvas-tui	main	
+quilt-casting	master	
+quilt-cell-harness	main	
+quilt-cell-router	master	
+quilt-cells	main	
+quilt-cellular-arch	main	
+quilt-chapel	main	LICENSE
+quilt-chrono	main	
+quilt-ci	main	
+quilt-classroom	main	
+quilt-claude-charts	main	
+quilt-claw	main	
+quilt-claw-cells-game	main	
+quilt-cli	master	
+quilt-cloudflare	main	LICENSE
+quilt-cobol	main	LICENSE
+quilt-codespace	main	
+quilt-codespace-lab	main	
+quilt-conformance	master	
+quilt-cordis	master	
+quilt-corpus	main	
+quilt-cortex	main	
+quilt-cowboy	master	
+quilt-cowboy-jev	main	
+quilt-cpp	main	LICENSE
+quilt-crew-handbook	master	
+quilt-csharp	main	LICENSE
+quilt-dba	main	
+quilt-deck	main	
+quilt-director	main	
+quilt-discovery-demo	main	
+quilt-dpcpp	main	
+quilt-dungeons	main	
+quilt-echovision	main	
+quilt-ecosystem-demo	master	
+quilt-ecosystem-web	main	
+quilt-edge-arch	main	
+quilt-edge-lab	main	
+quilt-egg	main	LICENSE
+quilt-egg-rust	main	LICENSE
+quilt-elf	master	
+quilt-esp32	main	
+quilt-evolve	main	LICENSE
+quilt-ewitness	main	
+quilt-executor	main	
+quilt-fable	main	
+quilt-far-shore	main	
+quilt-fiction	main	
+quilt-fleet	master	LICENSE
+quilt-fleet-publish	main	LICENSE
+quilt-fleet-sim	master	LICENSE
+quilt-fleet-snapshot	main	LICENSE
+quilt-float	main	
+quilt-flow	main	
+quilt-fold	main	
+quilt-forth	main	
+quilt-foundation	master	
+quilt-full-stack-demo	master	
+quilt-gan	main	
+quilt-gc	master	
+quilt-gemini-worker	main	LICENSE
+quilt-geometry	master	
+quilt-go	main	
+quilt-gpu-lab	main	
+quilt-gpu-lab-witness	main	
+quilt-handbook	main	
+quilt-haskell	main	
+quilt-i2i	main	
+quilt-id	master	
+quilt-in-git	main	
+quilt-iterator	main	LICENSE
+quilt-j	main	
+quilt-jepa	main	
+quilt-jetson	master	LICENSE
+quilt-jev-oracle	main	LICENSE
+quilt-jev-toolkit	main	
+quilt-jev-toolkit-push	main	
+quilt-julia	main	LICENSE
+quilt-k3s	main	LICENSE
+quilt-learn	main	
+quilt-legalese	main	
+quilt-linker	master	
+quilt-live-canon	main	
+quilt-live-canon-npm	master	
+quilt-live-canon-pypi	master	
+quilt-llm-worker	main	LICENSE
+quilt-llvm	master	
+quilt-lookup	main	
+quilt-loom	main	
+quilt-lua	main	
+quilt-makepad-demo	main	
+quilt-matrix	main	
+quilt-mcp-receipts	main	
+quilt-mermaid	main	
+quilt-mesh	main	
+quilt-mesh-bridge	master	LICENSE
+quilt-metal	main	LICENSE
+quilt-mhs	main	LICENSE
+quilt-ml-architecture	main	
+quilt-mojo	main	LICENSE
+quilt-multi-oracle	main	LICENSE
+quilt-murmur	main	
+quilt-neighbourhood	main	
+quilt-neudecide	main	
+quilt-neudecide-demo	main	
+quilt-nomad	main	LICENSE
+quilt-opt	master	
+quilt-optimization	main	LICENSE
+quilt-oracle-poc	main	
+quilt-orchestrator	main	
+quilt-organ-workers	main	
+quilt-organism	main	LICENSE
+quilt-overhead	master	
+quilt-papers	main	LICENSE
+quilt-perception	main	
+quilt-picker	master	
+quilt-pincher	main	LICENSE
+quilt-playground	main	
+quilt-playtest	main	
+quilt-polyformalism-dsl	master	
+quilt-port	main	
+quilt-precommit	main	
+quilt-pydantic-ai	main	LICENSE
+quilt-qcells	main	
+quilt-quant	main	
+quilt-quantum-audio	main	LICENSE
+quilt-quantum-canary	main	LICENSE
+quilt-quantum-canary-bridge	main	LICENSE
+quilt-quantumaudio-demo	main	
+quilt-quantumaudio-demo-push	main	
+quilt-radio-orchestrator	main	LICENSE
+quilt-rag	master	
+quilt-raw	main	
+quilt-readme-expansions	main	
+quilt-research-canons	main	
+quilt-rips	main	
+quilt-rooms	master	
+quilt-runbook	main	
+quilt-rust	main	LICENSE
+quilt-rust-vibe	main	
+quilt-saddle-bridge	master	
+quilt-sandbox	main	LICENSE
+quilt-schema-registry	main	LICENSE
+quilt-score	main	
+quilt-scratch	master	
+quilt-seed	main	
+quilt-silicon	main	
+quilt-softjoints	main	
+quilt-spreadsheet	main	LICENSE
+quilt-state	master	
+quilt-status	main	
+quilt-stone	main	
+quilt-storefront	main	
+quilt-studios	main	
+quilt-subleq	main	
+quilt-substrate	master	
+quilt-substrate-meta	master	
+quilt-substrate-walker	main	LICENSE
+quilt-swarm	main	LICENSE
+quilt-swift	main	LICENSE
+quilt-system	master	
+quilt-time	main	
+quilt-timesfm-rust	master	
+quilt-tools	main	
+quilt-tournament	master	
+quilt-trace	main	LICENSE
+quilt-tracker	main	LICENSE
+quilt-transformer-arena	main	
+quilt-tts	main	LICENSE
+quilt-tui	master	
+quilt-tutor	main	LICENSE
+quilt-types	master	
+quilt-vault	main	
+quilt-velato	master	
+quilt-verilog	master	
+quilt-vision	main	
+quilt-vm-c	master	
+quilt-vm-haskell	master	
+quilt-vm-rust	master	
+quilt-vm-typescript	master	
+quilt-voice-agent	master	LICENSE
+quilt-wave-canvas	main	
+quilt-whitepapers	main	
+quilt-wiki-2126	main	
+quilt-zai-writer	main	LICENSE
+quilt-zig	main	
+quilt-zk	main	
+quiltcall	main	
+recovered-copy-20260824-mist-quilt	master	
+recovered-copy-20260824-scrap-quilt	main	
+scrap-quilt	main	
+sleep-cycle	main	
+sonar-vision-demo	main	
+spreadsheet-formulas	master	LICENSE
+sunset-quilt-page	master	
+svelte-quilt	main	
+the-beyond	main	
+tit_quilt_elixir	main	
+what-is-the-quilt	main	

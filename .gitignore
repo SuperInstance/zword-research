@@ -1,0 +1,23 @@
+# Build output — 33 GB, never published. Rebuild with scripts/build-zword.sh if needed.
+.scratch/zword-target/
+
+# Pinned vendor clones — fetched by scripts/fetch-upstreams.sh, not vendored.
+upstream/
+
+# Nested repositories — the quilt-stone clone's .git is moved here so its files publish as
+# ordinary files instead of a dangling gitlink.
+.scratch/quilt-stone-git/
+.scratch/quilt-stone/.git/
+
+# Lab private keys — throwaway, minted on demand by scripts/mint-lab-keys.sh.
+# The PUBLIC keys next to them are published; they are what a verifier needs.
+.scratch/q5-lab/keys/producer.key
+.scratch/q5-lab/verification/verifier.key
+**/installation.key
+
+# Host-personal probes: these list the author's home directory and tool state.
+.scratch/env.txt
+.scratch/home-inventory.txt
+
+# Scratch output of scripts/verify-all.sh
+.verify-out/

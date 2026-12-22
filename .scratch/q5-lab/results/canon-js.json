@@ -1,0 +1,107 @@
+[
+  {
+    "i": 0,
+    "text": "{\"a\":1}",
+    "canonical": "{\"a\":1}",
+    "sha256": "015abd7f5cc57a2dd94b7590f04ad8084273905ee33ec5cebeae62276a97f862",
+    "error": null
+  },
+  {
+    "i": 1,
+    "text": "{\"b\":1.0}",
+    "canonical": "{\"b\":1}",
+    "sha256": "eb8ed3ccb5023093b56f490a46501e88d09736687e609fdbc1c71b3df8b9ccd3",
+    "error": null
+  },
+  {
+    "i": 2,
+    "text": "{\"c\":9007199254740993}",
+    "canonical": "{\"c\":9007199254740992}",
+    "sha256": "5a6017350a2ae1e5aaf11e546a948ce6f609fbafb7e39c532162628c033b4dd3",
+    "error": null
+  },
+  {
+    "i": 3,
+    "text": "{\"d\":1e-7}",
+    "canonical": "{\"d\":1e-7}",
+    "sha256": "736ecfeaef29e65c723f54aff40c500184c5614f2c3a9460cf05973382a23dc7",
+    "error": null
+  },
+  {
+    "i": 4,
+    "text": "{\"e\":1e21}",
+    "canonical": "{\"e\":1e+21}",
+    "sha256": "ce1ef5a79951ca3e33b94205ec635ba140b23a1a4db490a7f3f88d744a5b77d6",
+    "error": null
+  },
+  {
+    "i": 5,
+    "text": "{\"f\":123456789012345678901234567890}",
+    "canonical": "{\"f\":1.2345678901234568e+29}",
+    "sha256": "a2c2b426d48d863b6dcbf52f38fac0d0928475bae06fa13b370f4194db4e1e07",
+    "error": null
+  },
+  {
+    "i": 6,
+    "text": "{\"\\uFF5E\":1,\"\\uD800\\uDC00\":2,\"a\":3}",
+    "canonical": "{\"a\":3,\"𐀀\":2,\"～\":1}",
+    "sha256": "11fbf5a129da97bfead6fe14ad3bb25c57f511910f90283c5033193750b0ac34",
+    "error": null
+  },
+  {
+    "i": 7,
+    "text": "{\"s\":\"caf\\u00e9 \\u0394 \\u65e5\\u672c\\u8a9e\"}",
+    "canonical": "{\"s\":\"café Δ 日本語\"}",
+    "sha256": "15ab666b7e57944a17ffc66b59dbdbd43803414b371194ccc196a78eeb193a76",
+    "error": null
+  },
+  {
+    "i": 8,
+    "text": "{\"t\":\"del\\u007f\"}",
+    "canonical": "{\"t\":\"del\"}",
+    "sha256": "f039844dc54eed9fd129327dd720c7b47552733e8ab6e9127915fb5b7929fa4e",
+    "error": null
+  },
+  {
+    "i": 9,
+    "text": "{\"u\":\"quote\\\" backslash\\\\\"}",
+    "canonical": "{\"u\":\"quote\\\" backslash\\\\\"}",
+    "sha256": "6c0502c319532117907fa6f86d7d6a3474e4491c3e8498f5d533e437d486102c",
+    "error": null
+  },
+  {
+    "i": 10,
+    "text": "{\"v\":[1,2,{\"z\":null}]}",
+    "canonical": "{\"v\":[1,2,{\"z\":null}]}",
+    "sha256": "2f41c2b409548d893d74d26da228218cd734670fda03607a2d1a64aa1e7bf378",
+    "error": null
+  },
+  {
+    "i": 11,
+    "text": "{\"w\":true,\"x\":null}",
+    "canonical": "{\"w\":true,\"x\":null}",
+    "sha256": "c0ca7c80cab994ca4dd9fb0af40f2461a84fe845602f4e2ac120924b9d107425",
+    "error": null
+  },
+  {
+    "i": 12,
+    "text": "{\"lone\":\"\\uD800\"}",
+    "canonical": "{\"lone\":\"\\ud800\"}",
+    "sha256": "dfde59801b80547e9ca56bd2fa7199b73366ccdaee9b5bcbb935a057e9fe80c2",
+    "error": null
+  },
+  {
+    "i": 13,
+    "text": "{\"neg\":-0}",
+    "canonical": "{\"neg\":0}",
+    "sha256": "062261d46ba54081734af3488a4c5a428a857a2f6682081ea4fa5612bc3fe538",
+    "error": null
+  },
+  {
+    "i": 14,
+    "text": "{\"n\":[1.5,2.25,1e-6,1e-5]}",
+    "canonical": "{\"n\":[1.5,2.25,0.000001,0.00001]}",
+    "sha256": "d2eb8ea49b8175aa898c5aedc67099014cbfe0436b0ff8b696916b0309c32033",
+    "error": null
+  }
+]

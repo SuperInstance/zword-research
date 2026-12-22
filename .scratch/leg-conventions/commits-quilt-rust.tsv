@@ -1,0 +1,30 @@
+2026-11-26	01eb6abc2f	deps: update parking_lot requirement from 0.12 to 0.13 (#17)
+2026-10-20	d60ded2518	Merge pull request #15 from SuperInstance/fix/shared-canonical-vectors
+2026-10-20	fa75a12a7d	fix: RUSTSEC-2026-0333 was unreachable from below, so stop depending on the crate that carries it
+2026-10-19	a9d78ddeb4	test: the shared canonical vectors, regenerated FROM THE NORMATIVE port (#16)
+2026-10-19	98b8d40f2b	test: compile the canonical vectors in, like the sibling conformance test
+2026-10-19	fcce4ee87c	test: reformat the canonical-vectors test for rustfmt
+2026-10-19	8cadf468ec	test: the shared CANONICAL-FORM vectors -- the missing link in "one kernel, many languages"
+2026-09-29	ef3c379904	docs: add LEGIBILITY.md legibility pass (#14)
+2026-09-29	49764940b3	docs: legibility note — limitations verified from the tree, nothing existing modified
+2026-09-27	f8c605f579	ci: un-red main — rustfmt + clippy clean under -D warnings
+2026-09-27	722cce115f	fix(core): Windows — truncate recovered journal through a write handle
+2026-09-25	60951dde5f	wip: pre-cleanup backup (2026-09-25)
+2026-09-24	6cfe3c23da	Cleanup gitignored artifacts + sync local state (2026-09-24)
+2026-09-16	bf17db200f	Merge PR #10 (Phase 220: quilt-polyformalism 5+1+1+1+1 opcodes in Rust)
+2026-09-16	288489b4f3	Merge remote-tracking branch 'origin/pr/11'
+2026-09-16	99b160bb53	Merge remote-tracking branch 'origin/pr/12'
+2026-09-16	971f915b4e	Merge remote-tracking branch 'origin/pr/13'
+2026-09-08	4da3b66da9	feat: educational README for quilt-rust (Quilt Charter cross-pollination)
+2026-09-04	39188ce498	federated-tinyml v0.1.0 — F170 Rust port (11/11 tests pass)
+2026-09-04	15ad16a30a	live-canon v0.2.0: fix claim() to require at least one token match (not just recency)
+2026-09-04	9db9bc7a83	live-canon v0.2.0: add CLAIM + DRILL operations (F169) — 7 ops total
+2026-09-03	e90b37ded0	Phase 251: live-canon Rust crate (5 ops, 16-dial cells, FNV-1a state hash, 16.7KB, 7 tests)
+2026-09-03	ceea116c95	Phase 237: QUF (Quilt Universal Format) — Rust polyformalism port
+2026-08-31	050f290a1c	Phase 222: WorldCell in Rust polyformalism (11 new tests, 17 -> 29)
+2026-08-31	df489c0667	deps: update tower requirement from 0.4 to 0.5
+2026-08-31	d67ab41d46	deps: update crossterm requirement from 0.28 to 0.29
+2026-08-31	749b246a51	deps: update sha2 requirement from 0.10 to 0.11
+2026-08-31	3a3b4b1401	Phase 220: quilt-polyformalism - the 5+1+1+1+1 opcodes in Rust
+2026-08-29	caf8c3dae7	field-edge: rust crate — record_with chronicle helper + CellLedger history over sealed core ledgers
+2026-08-29	7d5e45f0d9	quilt-wire: rung 5b — transport + link-quality EWMA

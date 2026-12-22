@@ -1,0 +1,11 @@
+{
+  "bundle": "q5-lab export",
+  "tier": "open",
+  "dialect": "stone-v1",
+  "rows": 11,
+  "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+  "fingerprint_alg": "sha256(spki-pem)",
+  "chain_sha256": "daeb2570950cada8c59ca7b44057ef4cbaae24d6e2bc8e67bcd0fdb8bda262e5",
+  "created": "2026-12-21",
+  "note": "no private key in this bundle"
+}

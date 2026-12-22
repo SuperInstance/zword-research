@@ -1,0 +1,12 @@
+2026-11-26	5c9926a304	Audit stream, region gate, ledger, ship gate (#2)
+2026-10-09	9157c65c9c	Merge pull request #1 from SuperInstance/architecture
+2026-10-09	7a6de6e8ea	Judgment log v2: per-body log refs, jlog.py, hook enforcement
+2026-10-09	41049a4ae8	Add end-to-end architecture; restore the tested substrate
+2026-10-07	6fbbc92958	glossary: demarcation as first-class act
+2026-10-07	3c1b1b0aa2	question-loop.md: the Jev-scored process for projecting to next questions
+2026-10-07	c266f230b0	projector: soul/axes, project.sh, post-receive, test-pp.sh (Opus draft, 40 checks)
+2026-10-07	cea97c9497	GLOSSARY.md: ROM, projection, nexus, body, tick, conversion
+2026-10-07	83db864648	tick.sh: fix verify_one (temp file not process substitution), mkdir .tick, +x bits (MiniMax cold-user playtest)
+2026-10-07	15b3197887	README: the triad, privacy as topology, the test that never converges
+2026-10-07	c7db55f24f	nexus.py: hash->coordinates reverse index (query/build/verify), tested on agent-inbox + requests
+2026-10-07	154c639cee	git.pp: tick spec, pre-receive hook, test harness, notes (Opus 5.5 draft, 57/57 checks)

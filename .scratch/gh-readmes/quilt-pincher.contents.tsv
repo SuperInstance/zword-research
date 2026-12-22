@@ -1,0 +1,16 @@
+file	.editorconfig	146
+file	.eslintrc.cjs	331
+dir	.github	0
+file	.gitignore	81
+file	CODEOWNERS	849
+file	LICENSE	750
+file	README.md	10242
+file	SECURITY.md	2046
+dir	assets	0
+dir	docs	0
+dir	examples	0
+file	package-lock.json	97139
+file	package.json	986
+dir	src	0
+dir	test	0
+file	tsconfig.json	379

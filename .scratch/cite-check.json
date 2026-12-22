@@ -1,0 +1,504 @@
+{
+ "docs/nomodem/30-nomodem-architecture.md": {
+  "citations": 385,
+  "stats": {
+   "no_line": 147,
+   "ok": 234,
+   "out_of_range": 4
+  },
+  "problems": [
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/README.md",
+    "258- (file has 252 lines)"
+   ],
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/README.md",
+    "308- (file has 252 lines)"
+   ],
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/README.md",
+    "278- (file has 252 lines)"
+   ],
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/README.md",
+    "308- (file has 252 lines)"
+   ]
+  ],
+  "samples": [
+   "upstream/nomodem/components/esp_sdr/src/esp_sdr_priv.h:18  #define DUMP_CTRL_REG     0x60033d5cU",
+   "upstream/nomodem/components/esp_sdr/src/esp_sdr_rx.c:244  int esp_sdr_rx_capture_at(enum esp_sdr_rate rate, size_t count, struct esp_sdr_rx_burst *burst,",
+   "upstream/nomodem/components/esp_sdr/src/esp_sdr_tx.c:288  int esp_sdr_tx_fire_frame(const size_t counts[3], uint32_t target_cycle)",
+   "upstream/nomodem/components/sdr_os/include/sdr_os.h:40  #define SDR_CYCLES_PER_US 240U",
+   "upstream/nomodem/components/lte_ue/lte_ue_priv.h:148  cycles_per_subframe = 1000 * cycles_per_us,",
+   "upstream/nomodem/components/lte_ue/lte_ue_session.c:655  static SDR_NOINLINE bool rach_dl_listen(struct lte_ue *ue, struct rach_setup_uplink *setup,"
+  ]
+ },
+ "docs/nomodem/31-nomodem-efficiency.md": {
+  "citations": 344,
+  "stats": {
+   "no_line": 36,
+   "ok": 305,
+   "unresolved": 1,
+   "out_of_range": 2
+  },
+  "problems": [
+   [
+    "UNRESOLVED",
+    "l20_pdcch.c",
+    "182"
+   ],
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/README.md",
+    "280- (file has 252 lines)"
+   ],
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/README.md",
+    "280- (file has 252 lines)"
+   ]
+  ],
+  "samples": [
+   "upstream/nomodem/components/lte_phy/pie_pack.S:7  * load steps by ctl so the next group starts at its own k. 17 instructions per 4 words.",
+   "upstream/nomodem/components/lte_phy/pie_rotate.S:7  *   P = coarse[b] * fine[i] >> 15; x = x * P >> sar. 8 instructions per 4 samples.",
+   "upstream/nomodem/components/lte_phy/rotate_iq_words.S:9  * Software pipelined over two groups (q0/q1), 19 instructions per group. The last load reads 16 bytes past the",
+   "upstream/nomodem/components/lte_phy/msg3_real_encode.c:534  /* The pack is PIE (59 us vs 269 per symbol in C); the transform is PIE at 10 MHz, the 20 MHz image selects th",
+   "upstream/nomodem/components/sdr_os/include/sdr_os.h:226  return heap_caps_malloc(n, MALLOC_CAP_INTERNAL | MALLOC_CAP_8BIT);",
+   "upstream/nomodem/components/esp_sdr/src/esp_sdr.c:23  SOC_RESERVE_MEMORY_REGION(0x3FCB0000, 0x3FCE0000, sdr_banks);"
+  ]
+ },
+ "docs/nomodem/32-nomodem-provenance-and-licensing.md": {
+  "citations": 166,
+  "stats": {
+   "no_line": 67,
+   "ok": 94,
+   "out_of_range": 5
+  },
+  "problems": [
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/README.md",
+    "347-350 (file has 252 lines)"
+   ],
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/README.md",
+    "349- (file has 252 lines)"
+   ],
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/README.md",
+    "351-352 (file has 252 lines)"
+   ],
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/README.md",
+    "354- (file has 252 lines)"
+   ],
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/README.md",
+    "347-350 (file has 252 lines)"
+   ]
+  ],
+  "samples": [
+   "upstream/nomodem/components/lte_phy/pie_pack.S:1  /* SPDX-License-Identifier: AGPL-3.0-or-later */",
+   "upstream/nomodem/components/lte_phy/pie_rotate.S:1  /* SPDX-License-Identifier: AGPL-3.0-or-later */",
+   "upstream/nomodem/components/lte_phy/rotate_iq_words.S:1  /* SPDX-License-Identifier: AGPL-3.0-or-later */",
+   "upstream/nomodem/components/lte20/lte20_pie.S:1  /* SPDX-License-Identifier: AGPL-3.0-or-later */",
+   "upstream/nomodem/components/sdr_os/include/sdr_os.h:1  /*",
+   "upstream/nomodem/components/lte_phy/msg3_real_encode.c:1  /*"
+  ]
+ },
+ "docs/strategy/20-zword-as-prize-quilt-as-substrate.md": {
+  "citations": 101,
+  "stats": {
+   "no_line": 34,
+   "ok": 31,
+   "unresolved": 21,
+   "ambiguous": 15
+  },
+  "problems": [
+   [
+    "UNRESOLVED",
+    "quilt-stone/STONE-SPEC.md",
+    "3"
+   ],
+   [
+    "AMBIGUOUS",
+    "quilt-stone/README.md",
+    "29"
+   ],
+   [
+    "AMBIGUOUS",
+    "quilt-mcp-receipts/README.md",
+    "13"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt-rust/docs/cell-ledger.md",
+    "10"
+   ],
+   [
+    "AMBIGUOUS",
+    "quilt-elf/README.md",
+    "1"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt-stone/STONE-SPEC.md",
+    "28"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt-stone/STONE-SPEC.md",
+    "28"
+   ],
+   [
+    "AMBIGUOUS",
+    "quilt-elf/README.md",
+    "25"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt-stone/STONE-SPEC.md",
+    "3"
+   ],
+   [
+    "AMBIGUOUS",
+    "quilt-stone/README.md",
+    "29"
+   ],
+   [
+    "AMBIGUOUS",
+    "quilt-mcp-receipts/README.md",
+    "13"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt-atlas/seed-dna/seed-dna-catalog.md",
+    "20"
+   ]
+  ],
+  "samples": [
+   "upstream/zword/src/capsule.rs:115  pub struct Receipt {",
+   "upstream/zword/src/decomp_store.rs:743  /// A profile that runs the emitter stores the provenance document in",
+   "upstream/zword/src/sweep/in_flight.rs:7  //! record, the candidate stays pending, and every resumed sweep claims it",
+   "upstream/zword/src/onecall.rs:267  pub const DEFAULT_BUDGET_MS: u64 = 2_000;",
+   "upstream/zword/Cargo.toml:13  license = \"Apache-2.0\"",
+   "upstream/zword/src/main.rs:821  #[derive(Subcommand)]"
+  ]
+ },
+ "docs/strategy/21-reverse-engineer-anything.md": {
+  "citations": 55,
+  "stats": {
+   "no_line": 18,
+   "ok": 37
+  },
+  "problems": [],
+  "samples": [
+   "upstream/nomodem/components/lte_phy/pie_pack.S:47  ee.vldbc.32.ip\tq0, a4, 4\t/* s[k] */",
+   "upstream/nomodem/components/lte_phy/pie_rotate.S:31  ssai\t15",
+   "upstream/nomodem/components/lte_phy/rotate_iq_words.S:19  ssai 6",
+   "upstream/nomodem/components/lte_phy/msg3_real_encode.c:534  /* The pack is PIE (59 us vs 269 per symbol in C); the transform is PIE at 10 MHz, the 20 MHz image selects th",
+   "upstream/nomodem/components/sdr_os/include/sdr_os.h:40  #define SDR_CYCLES_PER_US 240U",
+   "upstream/nomodem/components/lte_ue/lte_ue_priv.h:148  cycles_per_subframe = 1000 * cycles_per_us,"
+  ]
+ },
+ "docs/strategy/23-reversing-plan.md": {
+  "citations": 31,
+  "stats": {
+   "ok": 12,
+   "no_line": 19
+  },
+  "problems": [],
+  "samples": [
+   "upstream/zword/src/ir.rs:53  pub(crate) const LEGACY_IR_SCHEMA_VERSION: u32 = 7;",
+   "upstream/zword/src/decompile/profile.rs:34  pub struct PassSet(pub u128);",
+   "upstream/zword/src/onecall.rs:6861  pub enum Tool {",
+   "upstream/zword/src/sweep/in_flight.rs:7  //! record, the candidate stays pending, and every resumed sweep claims it",
+   "upstream/zword/src/symbols.rs:1613  /// Rust v0 (`_R`) names are not decoded.",
+   "upstream/zword/src/r5900.rs:14  const OPAQUE: Operation = Operation::Opaque(\"R5900 instruction effects are not modeled\");"
+  ]
+ },
+ "docs/strategy/24-open-questions.md": {
+  "citations": 23,
+  "stats": {
+   "ambiguous": 1,
+   "ok": 7,
+   "no_line": 15
+  },
+  "problems": [
+   [
+    "AMBIGUOUS",
+    "quilt-mcp-receipts/README.md",
+    "43"
+   ]
+  ],
+  "samples": [
+   "upstream/zword/Cargo.toml:13  license = \"Apache-2.0\"",
+   "upstream/zword/src/symbols.rs:1613  /// Rust v0 (`_R`) names are not decoded.",
+   "upstream/zword/src/capsule.rs:1167  /// Record that this installation produced the capsule a receipt describes,",
+   "upstream/nomodem/components/lte_ue/lte_ue_priv.h:214  setup_symbol_us = 625,",
+   "upstream/nomodem/docs/how-it-works.md:19  is hand-tuned and placed in fast internal RAM.",
+   "upstream/nomodem/components/lte_phy/pie_pack.S:11  .section .text.pie_pack, \"ax\""
+  ]
+ },
+ "docs/superinstance/02-conventions-and-culture.md": {
+  "citations": 274,
+  "stats": {
+   "no_line": 272,
+   "unresolved": 2
+  },
+  "problems": [
+   [
+    "UNRESOLVED",
+    "quilt/packages/core/src/cells/formula.ts",
+    "202"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt/packages/core/src/cells/formula.ts",
+    "202"
+   ]
+  ],
+  "samples": []
+ },
+ "docs/superinstance/03-quilt-ecosystem.md": {
+  "citations": 275,
+  "stats": {
+   "no_line": 192,
+   "ok": 4,
+   "unresolved": 69,
+   "ambiguous": 9,
+   "out_of_range": 1
+  },
+  "problems": [
+   [
+    "UNRESOLVED",
+    "quilt/packages/core/package.json",
+    "3"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt/packages/core/src/types.ts",
+    "150"
+   ],
+   [
+    "AMBIGUOUS",
+    "quilt-rust/packages/core/src/types.rs",
+    "79"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt/quilt-schema.json",
+    "135"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt/packages/core/src/context.ts",
+    "107"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt-rust/docs/cell-ledger.md",
+    "9"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt/packages/core/src/types.ts",
+    "42"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt/packages/core/src/types.ts",
+    "150"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt/packages/core/src/types.ts",
+    "455"
+   ],
+   [
+    "UNRESOLVED",
+    "parser.ts",
+    "1"
+   ],
+   [
+    "UNRESOLVED",
+    "quilt/packages/core/src/engine.ts",
+    "447"
+   ],
+   [
+    "UNRESOLVED",
+    "types.ts",
+    "254"
+   ]
+  ],
+  "samples": [
+   "upstream/zword/Cargo.toml:24  # mimalloc as the global allocator: 10 to 17% less sweep CPU, 24 to 46% more",
+   "upstream/zword/src/lib.rs:211  mod r5900;",
+   "upstream/zword/src/lib.rs:19  #[global_allocator]",
+   "upstream/zword/src/lib.rs:28  /// library use `RECORDED_UNDER` instead, the package version their recorded"
+  ]
+ },
+ "docs/zword/10-zword-overview.md": {
+  "citations": 73,
+  "stats": {
+   "no_line": 50,
+   "ok": 23
+  },
+  "problems": [],
+  "samples": [
+   "upstream/zword/README.md:7  Decompile whole binaries in seconds. Every answer is backed by the original bytes.",
+   "upstream/zword/Cargo.toml:1  [package]",
+   "upstream/zword/CHANGELOG.md:9  - **Sweeps prepared by 0.2.2 or earlier must be prepared again.** Keep your store and binary IDs. Run `zword s",
+   "upstream/zword/README.md:33  ## Why Zword",
+   "upstream/zword/docs/architecture.md:13  ## Layers",
+   "upstream/zword/Cargo.toml:4  edition = \"2024\""
+  ]
+ },
+ "docs/zword/11-architecture.md": {
+  "citations": 415,
+  "stats": {
+   "no_line": 145,
+   "ok": 268,
+   "out_of_range": 2
+  },
+  "problems": [
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/src/isolation.rs",
+    "28-36 (file has 35 lines)"
+   ],
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/src/isolation.rs",
+    "28-36 (file has 35 lines)"
+   ]
+  ],
+  "samples": [
+   "upstream/zword/docs/architecture.md:13  ## Layers",
+   "upstream/zword/src/main.rs:4616  Command::Decompile {",
+   "upstream/zword/src/bin/zword-mcp.rs:10997  async fn decompile(",
+   "upstream/zword/src/ir.rs:53  pub(crate) const LEGACY_IR_SCHEMA_VERSION: u32 = 7;",
+   "upstream/zword/src/decompile/profile.rs:635  pub struct SemanticProfile {",
+   "upstream/zword/src/store.rs:1551  let binary_id = hash_open_file_bounded(&mut input, max_bytes)?;"
+  ]
+ },
+ "docs/zword/12-cli-and-mcp.md": {
+  "citations": 131,
+  "stats": {
+   "no_line": 36,
+   "ok": 95
+  },
+  "problems": [],
+  "samples": [
+   "upstream/zword/src/main.rs:1249  Firmware(zword::raw_firmware_cli::FirmwareCommand),",
+   "upstream/zword/src/main.rs:821  #[derive(Subcommand)]",
+   "upstream/zword/src/main.rs:2641  if let Err(error) = result {",
+   "upstream/zword/docs/cli-reference.md:256  ## Exit status",
+   "upstream/zword/src/main.rs:2573  /// Take `--strict-path-trust` out of the arguments, wherever it stands",
+   "upstream/zword/src/bin/zword-mcp.rs:633  const TOOL_GROUPS: &[(&str, &[&str])] = &["
+  ]
+ },
+ "docs/zword/13-formats-and-isas.md": {
+  "citations": 514,
+  "stats": {
+   "no_line": 394,
+   "ok": 120
+  },
+  "problems": [],
+  "samples": [
+   "upstream/zword/Cargo.toml:95  object = \"0.41\"",
+   "upstream/zword/src/image.rs:12  use object::{",
+   "upstream/zword/Cargo.toml:93  iced-x86 = { version = \"1.21\", default-features = false, features = [\"std\", \"decoder\", \"encoder\", \"op_code_inf",
+   "upstream/zword/Cargo.toml:114  yaxpeax-arm = \"0.4\"",
+   "upstream/zword/tests/common/checks.rs:56  vec![",
+   "upstream/zword/src/symbols.rs:1613  /// Rust v0 (`_R`) names are not decoded."
+  ]
+ },
+ "docs/zword/14-claims-audit.md": {
+  "citations": 225,
+  "stats": {
+   "no_line": 108,
+   "ok": 113,
+   "unresolved": 3,
+   "out_of_range": 1
+  },
+  "problems": [
+   [
+    "UNRESOLVED",
+    "github/workflows/ci.yml",
+    "112"
+   ],
+   [
+    "OUT_OF_RANGE",
+    "upstream/zword/Cargo.toml",
+    "140-149 (file has 144 lines)"
+   ],
+   [
+    "UNRESOLVED",
+    "github/workflows/ci.yml",
+    "112"
+   ],
+   [
+    "UNRESOLVED",
+    "github/workflows/ci.yml",
+    "31"
+   ]
+  ],
+  "samples": [
+   "upstream/zword/benchmarks/results/decbench-0.2.3/README.md:87  - The [DecBench scripts and setup](../../replay/decbench/README.md) cover the three configurations `sample-set",
+   "upstream/zword/benchmarks/results/whole-binary-0.2.2/README.md:103  | Ratio to Zword: wall, CPU, memory | | 5.3, 5.3, 4.7 | 67, 63, 11 | 42, 41, 44 |",
+   "upstream/zword/benchmarks/results/whole-binary-0.2.2/README.md:81  | Zword 0.2.2 | 1,557 | 610 | 593 | 1,203 | 800 |",
+   "upstream/zword/Cargo.toml:72  todo = \"deny\"",
+   "upstream/zword/src/bin/zword-mcp.rs:25470  #[cfg(unix)]",
+   "upstream/zword/benchmarks/scorecard/run.py:535  ap.add_argument(\"--replay\", action=\"store_true\", help=\"also run the executed native replay (slow step)\")"
+  ]
+ },
+ "docs/zword/15-supply-chain-and-security.md": {
+  "citations": 222,
+  "stats": {
+   "no_line": 60,
+   "ok": 142,
+   "unresolved": 20
+  },
+  "problems": [
+   [
+    "UNRESOLVED",
+    "github/workflows/supply-chain.yml",
+    "36"
+   ],
+   [
+    "UNRESOLVED",
+    "github/workflows/ci.yml",
+    "38"
+   ],
+   [
+    "UNRESOLVED",
+    "github/workflows/ci.yml",
+    "3"
+   ],
+   [
+    "UNRESOLVED",
+    "github/workflows/release.yml",
+    "170"
+   ],
+   [
+    "UNRESOLVED",
+    "github/workflows/ci.yml",
+    "144"
+   ],
+   [
+    "UNRESOLVED",
+    "github/workflows/ci.yml",
+    "123"
+   ],
+   [
+    "UNRESOLVED",
+   

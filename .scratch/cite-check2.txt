@@ -1,0 +1,35 @@
+TOTALS {'no_line': 1648, 'ok': 1520, 'remote_or_unresolved': 116, 'ambiguous': 25, 'out_of_range': 4}
+
+== docs/strategy/20-zword-as-prize-quilt-as-substrate.md {'no_line': 34, 'ok': 31, 'remote_or_unresolved': 21, 'ambiguous': 15}
+    ['AMBIGUOUS', 'quilt-stone/README.md', '29']
+    ['AMBIGUOUS', 'quilt-mcp-receipts/README.md', '13']
+    ['AMBIGUOUS', 'quilt-elf/README.md', '1']
+    ['AMBIGUOUS', 'quilt-elf/README.md', '25']
+    ['AMBIGUOUS', 'quilt-stone/README.md', '29']
+    ['AMBIGUOUS', 'quilt-mcp-receipts/README.md', '13']
+    ['AMBIGUOUS', 'quilt-rust/crates/quilt-polyformalism/src/lib.rs', '19']
+    ['AMBIGUOUS', 'quilt-elf/README.md', '25']
+    ['AMBIGUOUS', 'quilt-mcp-receipts/README.md', '34']
+    ['AMBIGUOUS', 'quilt-mcp-receipts/README.md', '43']
+
+== docs/strategy/24-open-questions.md {'ambiguous': 1, 'ok': 7, 'no_line': 15}
+    ['AMBIGUOUS', 'quilt-mcp-receipts/README.md', '43']
+
+== docs/superinstance/03-quilt-ecosystem.md {'no_line': 192, 'ok': 4, 'remote_or_unresolved': 69, 'ambiguous': 9, 'out_of_range': 1}
+    ['AMBIGUOUS', 'quilt-rust/packages/core/src/types.rs', '79']
+    ['AMBIGUOUS', 'quilt-rust/Cargo.toml', '24']
+    ['AMBIGUOUS', 'quilt-rust/packages/core/src/types.rs', '79']
+    ['AMBIGUOUS', 'quilt-rust/crates/quilt-polyformalism/src/lib.rs', '69']
+    ['OUT_OF_RANGE', 'upstream/zword/src/types.rs', '79-103 (file has 37 lines)', '']
+    ['AMBIGUOUS', 'quilt-rust/.../types.rs', '79']
+    ['AMBIGUOUS', 'quilt-rust/crates/quilt-polyformalism/src/lib.rs', '69']
+    ['AMBIGUOUS', 'quilt-rust/packages/core/src/types.rs', '79']
+    ['AMBIGUOUS', 'quilt-rust/crates/quilt-polyformalism/src/lib.rs', '19']
+    ['AMBIGUOUS', 'quilt-rust/Cargo.toml', '3']
+
+== docs/zword/11-architecture.md {'no_line': 145, 'ok': 268, 'out_of_range': 2}
+    ['OUT_OF_RANGE', 'upstream/zword/src/isolation.rs', '28-36 (file has 35 lines)', 'pub fn default_memory_limit(workers: usize) -> u64 {']
+    ['OUT_OF_RANGE', 'upstream/zword/src/isolation.rs', '28-36 (file has 35 lines)', 'pub fn default_memory_limit(workers: usize) -> u64 {']
+
+== docs/zword/14-claims-audit.md {'no_line': 108, 'ok': 113, 'remote_or_unresolved': 3, 'out_of_range': 1}
+    ['OUT_OF_RANGE', 'upstream/zword/Cargo.toml', '140-149 (file has 144 lines)', "# The fast gate's speed guard and the batch 11 speed targets measure this"]

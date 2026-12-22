@@ -1,0 +1,30 @@
+2026-11-26	514b41d799	build(deps-dev): bump eslint from 10.12.0 to 10.15.0 (#31)
+2026-11-26	29995056b3	build(deps-dev): bump @typescript-eslint/eslint-plugin (#32)
+2026-11-26	1848d49968	build(deps-dev): bump vitest from 5.0.3 to 5.0.5 (#26)
+2026-11-26	3c347c34b6	build(deps-dev): bump @typescript-eslint/parser from 8.71.2 to 8.72.1 (#33)
+2026-11-26	77125ee6df	build(deps-dev): bump @types/node from 26.6.5 to 26.6.6 (#34)
+2026-10-15	1d32ed7c75	build(deps-dev): bump @typescript-eslint/parser 8.70.1 → 8.71.0 (#24)
+2026-10-15	012f03fa56	build(deps-dev): bump @types/node 26.6.3 → 26.6.4 (#23)
+2026-10-15	504e168069	build(deps-dev): bump eslint 10.11.0 → 10.12.0 (#25)
+2026-10-15	072de8d01d	build(deps-dev): bump vitest 5.0.2 → 5.0.3 (#22)
+2026-10-15	7fa3af5ec9	build(deps-dev): bump @typescript-eslint/eslint-plugin 8.70.1 → 8.71.0 (#21)
+2026-10-04	bb73ce6d04	Merge pull request #20 from SuperInstance/docs/exoj-citation-provenance
+2026-10-04	e06112acbc	docs: wave-69 knowledge package — onboarding, user/dev/engineer/CTO guides, knowledge map + README router
+2026-10-04	2dc380e263	chore: npm manifest normalization on the docs branch — drop empty dependencies{}, alphabetize devDeps, lockfile libc cleanup
+2026-10-04	d7255d7d55	ci: give the suite's gh api provenance pin GH_TOKEN in Actions
+2026-10-03	8bcfd57a3b	docs: ExoJ provenance — FB1 HDC seam names SuperInstance/exoj @ pinned commit
+2026-10-03	b1079d3827	fb3: serve-side stats ledger — two ledgers, one loop (#19)
+2026-10-03	7702f01098	fb2 fix: serve origin_row in payload — the receipt back-pointer (#18)
+2026-10-03	30a54e844c	fb2: zeroclaw synapse — serve CLI + spec adapter (first synapse of the reflex loop) (#17)
+2026-10-03	fe7d95c962	ci: receipts-grade pipeline — named determinism spine canary, node matrix, build+pack gate, fail-closed publish (#16)
+2026-10-03	aee6f93856	hdc: ExoJ binding layer (FB1) — i8 hypervector algebra + field-conditioned pinch seam (#15)
+2026-10-01	68bc83b48d	build(deps-dev): Bump @types/node from 26.6.2 to 26.6.3 (#14)
+2026-10-01	1d548c23a6	build(deps-dev): Bump vitest from 5.0.1 to 5.0.2 (#12)
+2026-10-01	27d581af46	overnight sync: local artifacts (auto-push 20261001T153347Z)
+2026-09-24	15fcd53701	Merge pull request #9 from SuperInstance/dependabot/npm_and_yarn/eslint-10.11.0
+2026-09-24	4fa7fc772e	build(deps-dev): Bump eslint from 8.57.1 to 10.11.0
+2026-09-24	b841958ad3	Merge pull request #10 from SuperInstance/dependabot/npm_and_yarn/vitest-5.0.1
+2026-09-24	6eba4729ff	build(deps-dev): Bump vitest from 4.1.11 to 5.0.1
+2026-09-24	978d4184ab	Merge pull request #11 from SuperInstance/fix/ci-red-3-causes
+2026-09-24	21f331feff	fix(ci): unblock CI red for 7+ days — 3 stacked causes
+2026-09-16	c45f77744a	chore(deps): bump @typescript-eslint/parser to 8.67.0 (was drifted past PR base)

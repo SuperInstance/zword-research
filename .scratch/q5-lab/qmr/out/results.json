@@ -1,0 +1,1566 @@
+{
+  "exp0_gates": {
+    "base": {
+      "serverInfo": {
+        "name": "quilt-mcp-receipts",
+        "version": "0.3.0"
+      },
+      "protocolVersion": "2024-11-05",
+      "tools": [
+        "read_receipts",
+        "verify_chain",
+        "append_receipt"
+      ],
+      "tools_list_has_dialects_registry": true
+    },
+    "qmr2": {
+      "serverInfo": {
+        "name": "quilt-mcp-receipts",
+        "version": "0.3.0"
+      },
+      "protocolVersion": "2024-11-05",
+      "tools": [
+        "read_receipts",
+        "verify_chain",
+        "append_receipt",
+        "dialects",
+        "upgrade_chain"
+      ],
+      "tools_list_has_dialects_registry": true
+    },
+    "v3": {
+      "serverInfo": {
+        "name": "quilt-mcp-receipts",
+        "version": "0.3.0"
+      },
+      "protocolVersion": "2024-11-05",
+      "tools": [
+        "read_receipts",
+        "verify_chain",
+        "append_receipt",
+        "verify_attribution"
+      ],
+      "tools_list_has_dialects_registry": true
+    },
+    "qmr2+v3": {
+      "serverInfo": {
+        "name": "quilt-mcp-receipts",
+        "version": "0.3.0"
+      },
+      "protocolVersion": "2024-11-05",
+      "tools": [
+        "read_receipts",
+        "verify_chain",
+        "append_receipt",
+        "dialects",
+        "upgrade_chain",
+        "verify_attribution"
+      ],
+      "tools_list_has_dialects_registry": true
+    }
+  },
+  "exp1": {
+    "command": "MCP_RECEIPT_SECRET=<SECRET_A secret-fp:181230ff45fc> node server.mjs --store /home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp1.jsonl",
+    "store_pre_existed": false,
+    "store_lines": 3,
+    "tool_appends": [
+      {
+        "seq": 1,
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "seq": 1,
+          "id": "1a0568aa585b5a301ddf0558eb045ca70a92b2199973ea6d697c798ab6e7c7b3",
+          "tip": "1a0568aa585b5a301ddf0558eb045ca70a92b2199973ea6d697c798ab6e7c7b3",
+          "dialect": "sha256-custody",
+          "sigAlg": "hmac-sha256"
+        }
+      },
+      {
+        "seq": 2,
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "seq": 2,
+          "id": "85bd69ccc669305d24ba19cd136acda701b9e693890126c1d8972717071ebf1e",
+          "tip": "85bd69ccc669305d24ba19cd136acda701b9e693890126c1d8972717071ebf1e",
+          "dialect": "sha256-custody",
+          "sigAlg": "hmac-sha256"
+        }
+      },
+      {
+        "seq": 3,
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "seq": 3,
+          "id": "a961d41228035ede14c20b87eb83417fe4d2b86b2a26d3ff03ed5371e3517b0a",
+          "tip": "a961d41228035ede14c20b87eb83417fe4d2b86b2a26d3ff03ed5371e3517b0a",
+          "dialect": "sha256-custody",
+          "sigAlg": "hmac-sha256"
+        }
+      }
+    ],
+    "verify_chain_args_empty": {
+      "isError": false,
+      "payload": {
+        "ok": true,
+        "dialect": "qmr1",
+        "count": 3,
+        "tip": "a961d41228035ede14c20b87eb83417fe4d2b86b2a26d3ff03ed5371e3517b0a"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\":true,\"dialect\":\"qmr1\",\"count\":3,\"tip\":\"a961d41228035ede14c20b87eb83417fe4d2b86b2a26d3ff03ed5371e3517b0a\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    "expected_tip": "a961d41228035ede14c20b87eb83417fe4d2b86b2a26d3ff03ed5371e3517b0a",
+    "server_stderr_trimmed": "[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp1.jsonl"
+  },
+  "exp2": {
+    "command": "MCP_RECEIPT_SECRET=<SECRET_B secret-fp:e215b8a74e43> node server.mjs --store /home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp1.jsonl",
+    "verify_chain_args_empty": {
+      "isError": true,
+      "payload": {
+        "ok": false,
+        "error": "E_BAD_SIGNATURE",
+        "at_seq": 1,
+        "detail": "HMAC mismatch over id 1a0568aa585b… (wrong secret or altered id)",
+        "count_checked": 0,
+        "tip": null
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\":false,\"error\":\"E_BAD_SIGNATURE\",\"at_seq\":1,\"detail\":\"HMAC mismatch over id 1a0568aa585b… (wrong secret or altered id)\",\"count_checked\":0,\"tip\":null}"
+          }
+        ],
+        "isError": true
+      }
+    },
+    "server_stderr_trimmed": "[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp1.jsonl"
+  },
+  "exp3": {
+    "command": "env -u MCP_RECEIPT_SECRET node outsider.mjs /home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp1.jsonl",
+    "result": {
+      "store": "/home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp1.jsonl",
+      "outsider_env_has_MCP_RECEIPT_SECRET": false,
+      "rows": 3,
+      "id_chain": {
+        "recomputed_ids_match": true,
+        "linkage_ok": true,
+        "seq_ok": true
+      },
+      "tamper_detection_without_secret": {
+        "flipped_body_changes_id": true
+      },
+      "sigs": {
+        "hmac_rows": 3,
+        "hmac_matches_public_default_secret": 0,
+        "hmac_verifiable_without_secret": false,
+        "ed25519_rows": 0,
+        "ed25519_keyring_entries": 0,
+        "ed25519_verified_with_public_key": 0,
+        "ed25519_failed": 0,
+        "ed25519_no_key_in_keyring": 0
+      },
+      "per_row": [
+        {
+          "seq": 1,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "hmac-sha256",
+          "hmac_matches_public_default_secret": false,
+          "verifiable_without_secret": false
+        },
+        {
+          "seq": 2,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "hmac-sha256",
+          "hmac_matches_public_default_secret": false,
+          "verifiable_without_secret": false
+        },
+        {
+          "seq": 3,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "hmac-sha256",
+          "hmac_matches_public_default_secret": false,
+          "verifiable_without_secret": false
+        }
+      ]
+    }
+  },
+  "exp3b": {
+    "command": "node server.mjs --store /home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp3b_default.jsonl   # MCP_RECEIPT_SECRET unset -> built-in default",
+    "store_pre_existed": false,
+    "tool_appends": [
+      {
+        "seq": 1,
+        "isError": false,
+        "ok": true
+      },
+      {
+        "seq": 2,
+        "isError": false,
+        "ok": true
+      }
+    ],
+    "verify_chain_args_empty": {
+      "isError": false,
+      "payload": {
+        "ok": true,
+        "dialect": "qmr1",
+        "count": 2,
+        "tip": "3a5d34a52694e5e2a5adeb2caa63ce76adaded52d8e1e33f3cb45052b8a38e1b"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\":true,\"dialect\":\"qmr1\",\"count\":2,\"tip\":\"3a5d34a52694e5e2a5adeb2caa63ce76adaded52d8e1e33f3cb45052b8a38e1b\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    "server_stderr_trimmed": "[quilt-mcp-receipts] WARNING: using the built-in dev HMAC secret. Set MCP_RECEIPT_SECRET for anything real.\n[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp3b_default.jsonl",
+    "outsider_with_public_source_constant": {
+      "store": "/home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp3b_default.jsonl",
+      "outsider_env_has_MCP_RECEIPT_SECRET": false,
+      "rows": 2,
+      "id_chain": {
+        "recomputed_ids_match": true,
+        "linkage_ok": true,
+        "seq_ok": true
+      },
+      "tamper_detection_without_secret": {
+        "flipped_body_changes_id": true
+      },
+      "sigs": {
+        "hmac_rows": 2,
+        "hmac_matches_public_default_secret": 2,
+        "hmac_verifiable_without_secret": true,
+        "ed25519_rows": 0,
+        "ed25519_keyring_entries": 0,
+        "ed25519_verified_with_public_key": 0,
+        "ed25519_failed": 0,
+        "ed25519_no_key_in_keyring": 0
+      },
+      "per_row": [
+        {
+          "seq": 1,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "hmac-sha256",
+          "hmac_matches_public_default_secret": true,
+          "verifiable_without_secret": true
+        },
+        {
+          "seq": 2,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "hmac-sha256",
+          "hmac_matches_public_default_secret": true,
+          "verifiable_without_secret": true
+        }
+      ]
+    }
+  },
+  "exp4": {
+    "keys": {
+      "k1_fp12": "7387b194a201",
+      "k2_fp12": "5dad8d6ccadb",
+      "k1_fp": "7387b194a201389b489a6b5d86195b675315f366c3a8162ec3be2a3a094573a6",
+      "k2_fp": "5dad8d6ccadb7177b10d198782e41965ffb3a52f17c76fee0ae7d46d0a5696bd"
+    },
+    "public_keyring_file": "/home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp4-keyring-public.json",
+    "tools_under_v3": [
+      "read_receipts",
+      "verify_chain",
+      "append_receipt",
+      "verify_attribution"
+    ],
+    "store_lines": 3,
+    "tool_appends": [
+      {
+        "seq": 1,
+        "signer_fp12": "7387b194a201",
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "seq": 1,
+          "id": "a75a7b105a18d95be889538099ae19fc93f8eb0a80f3507c4d8c0a40fdfa5ec3",
+          "tip": "a75a7b105a18d95be889538099ae19fc93f8eb0a80f3507c4d8c0a40fdfa5ec3",
+          "dialect": "sha256-custody",
+          "sigAlg": "ed25519"
+        }
+      },
+      {
+        "seq": 2,
+        "signer_fp12": "7387b194a201",
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "seq": 2,
+          "id": "31cd58f48c42a75829f5f44e20bfa10a659e481a4842be4c7dabcd0328ade5f3",
+          "tip": "31cd58f48c42a75829f5f44e20bfa10a659e481a4842be4c7dabcd0328ade5f3",
+          "dialect": "sha256-custody",
+          "sigAlg": "ed25519"
+        }
+      },
+      {
+        "seq": 3,
+        "signer_fp12": "5dad8d6ccadb",
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "seq": 3,
+          "id": "b12d8fb6fe6687ba3d43c61d8bda0714246031002c8379827b71c6ac494d99e6",
+          "tip": "b12d8fb6fe6687ba3d43c61d8bda0714246031002c8379827b71c6ac494d99e6",
+          "dialect": "sha256-custody",
+          "sigAlg": "ed25519"
+        }
+      }
+    ],
+    "verify_chain": {
+      "with_full_keyring": {
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "dialect": "qmr1",
+          "count": 3,
+          "tip": "b12d8fb6fe6687ba3d43c61d8bda0714246031002c8379827b71c6ac494d99e6"
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":true,\"dialect\":\"qmr1\",\"count\":3,\"tip\":\"b12d8fb6fe6687ba3d43c61d8bda0714246031002c8379827b71c6ac494d99e6\"}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      "with_k1_only": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_UNKNOWN_SIGNER",
+          "at_seq": 3,
+          "detail": "no key in the keyring bears fingerprint 5dad8d6ccadb… — an unverifiable signer is an unknown signer",
+          "count_checked": 2,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_UNKNOWN_SIGNER\",\"at_seq\":3,\"detail\":\"no key in the keyring bears fingerprint 5dad8d6ccadb… — an unverifiable signer is an unknown signer\",\"count_checked\":2,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "with_k2_only": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_UNKNOWN_SIGNER",
+          "at_seq": 1,
+          "detail": "no key in the keyring bears fingerprint 7387b194a201… — an unverifiable signer is an unknown signer",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_UNKNOWN_SIGNER\",\"at_seq\":1,\"detail\":\"no key in the keyring bears fingerprint 7387b194a201… — an unverifiable signer is an unknown signer\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "with_empty_keyring": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_UNKNOWN_SIGNER",
+          "at_seq": 1,
+          "detail": "no key in the keyring bears fingerprint 7387b194a201… — an unverifiable signer is an unknown signer",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_UNKNOWN_SIGNER\",\"at_seq\":1,\"detail\":\"no key in the keyring bears fingerprint 7387b194a201… — an unverifiable signer is an unknown signer\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "with_no_keyring": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_UNKNOWN_SIGNER",
+          "at_seq": 1,
+          "detail": "row signed by 7387b194a201… but no keyring was provided — attribution is fail-closed (docs/qmr2-design.md §8)",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_UNKNOWN_SIGNER\",\"at_seq\":1,\"detail\":\"row signed by 7387b194a201… but no keyring was provided — attribution is fail-closed (docs/qmr2-design.md §8)\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "mislabeled_keyring": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_BAD_KEYRING",
+          "detail": "keyring[5dad8d6ccadb…] is mislabeled — the key it holds bears fingerprint 7387b194a201… — the trust root itself is broken, refusing before any row is read",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_BAD_KEYRING\",\"detail\":\"keyring[5dad8d6ccadb…] is mislabeled — the key it holds bears fingerprint 7387b194a201… — the trust root itself is broken, refusing before any row is read\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "keyring_not_object": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_BAD_KEYRING",
+          "detail": "keyring must be an object {fingerprint → publicKeyPem} — the trust root itself is broken, refusing before any row is read",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_BAD_KEYRING\",\"detail\":\"keyring must be an object {fingerprint → publicKeyPem} — the trust root itself is broken, refusing before any row is read\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "keyring_unparseable_pem": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_BAD_KEYRING",
+          "detail": "keyring[7387b194a201…] does not hold a parseable public key PEM — the trust root itself is broken, refusing before any row is read",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_BAD_KEYRING\",\"detail\":\"keyring[7387b194a201…] does not hold a parseable public key PEM — the trust root itself is broken, refusing before any row is read\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "keyring_bad_fp": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_BAD_KEYRING",
+          "detail": "keyring fingerprint \"zz\" is not 64-hex (sha256 of the key's SPKI PEM) — the trust root itself is broken, refusing before any row is read",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_BAD_KEYRING\",\"detail\":\"keyring fingerprint \\\"zz\\\" is not 64-hex (sha256 of the key's SPKI PEM) — the trust root itself is broken, refusing before any row is read\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      }
+    },
+    "verify_attribution": {
+      "with_full_keyring": {
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "count": 3,
+          "tip": "b12d8fb6fe6687ba3d43c61d8bda0714246031002c8379827b71c6ac494d99e6",
+          "keyring_size": 2,
+          "attribution": [
+            {
+              "seq": 1,
+              "sigAlg": "ed25519",
+              "sigKeyFp": "7387b194a201389b489a6b5d86195b675315f366c3a8162ec3be2a3a094573a6",
+              "signedBy": {
+                "fingerprint": "7387b194a201389b489a6b5d86195b675315f366c3a8162ec3be2a3a094573a6",
+                "verified": true,
+                "source": "keyring"
+              }
+            },
+            {
+              "seq": 2,
+              "sigAlg": "ed25519",
+              "sigKeyFp": "7387b194a201389b489a6b5d86195b675315f366c3a8162ec3be2a3a094573a6",
+              "signedBy": {
+                "fingerprint": "7387b194a201389b489a6b5d86195b675315f366c3a8162ec3be2a3a094573a6",
+                "verified": true,
+                "source": "keyring"
+              }
+            },
+            {
+              "seq": 3,
+              "sigAlg": "ed25519",
+              "sigKeyFp": "5dad8d6ccadb7177b10d198782e41965ffb3a52f17c76fee0ae7d46d0a5696bd",
+              "signedBy": {
+                "fingerprint": "5dad8d6ccadb7177b10d198782e41965ffb3a52f17c76fee0ae7d46d0a5696bd",
+                "verified": true,
+                "source": "keyring"
+              }
+            }
+          ],
+          "law": "the chain verifies under the keyring first (E_UNKNOWN_SIGNER is fail-closed); sigKeyFp = sha256 of the signer's SPKI PEM — the same fingerprint law as quilt-jev-toolkit organ v3",
+          "spec": "docs/qmr2-design.md §8"
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":true,\"count\":3,\"tip\":\"b12d8fb6fe6687ba3d43c61d8bda0714246031002c8379827b71c6ac494d99e6\",\"keyring_size\":2,\"attribution\":[{\"seq\":1,\"sigAlg\":\"ed25519\",\"sigKeyFp\":\"7387b194a201389b489a6b5d86195b675315f366c3a8162ec3be2a3a094573a6\",\"signedBy\":{\"fingerprint\":\"7387b194a201389b489a6b5d86195b675315f366c3a8162ec3be2a3a094573a6\",\"verified\":true,\"source\":\"keyring\"}},{\"seq\":2,\"sigAlg\":\"ed25519\",\"sigKeyFp\":\"7387b194a201389b489a6b5d86195b675315f366c3a8162ec3be2a3a094573a6\",\"signedBy\":{\"fingerprint\":\"7387b194a201389b489a6b5d86195b675315f366c3a8162ec3be2a3a094573a6\",\"verified\":true,\"source\":\"keyring\"}},{\"seq\":3,\"sigAlg\":\"ed25519\",\"sigKeyFp\":\"5dad8d6ccadb7177b10d198782e41965ffb3a52f17c76fee0ae7d46d0a5696bd\",\"signedBy\":{\"fingerprint\":\"5dad8d6ccadb7177b10d198782e41965ffb3a52f17c76fee0ae7d46d0a5696bd\",\"verified\":true,\"source\":\"keyring\"}}],\"law\":\"the chain verifies under the keyring first (E_UNKNOWN_SIGNER is fail-closed); sigKeyFp = sha256 of the signer's SPKI PEM — the same fingerprint law as quilt-jev-toolkit organ v3\",\"spec\":\"docs/qmr2-design.md §8\"}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      "with_k1_only": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_UNKNOWN_SIGNER",
+          "at_seq": 3,
+          "detail": "no key in the keyring bears fingerprint 5dad8d6ccadb… — an unverifiable signer is an unknown signer",
+          "count_checked": 2,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_UNKNOWN_SIGNER\",\"at_seq\":3,\"detail\":\"no key in the keyring bears fingerprint 5dad8d6ccadb… — an unverifiable signer is an unknown signer\",\"count_checked\":2,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "with_no_keyring": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_UNKNOWN_SIGNER",
+          "at_seq": 1,
+          "detail": "row signed by 7387b194a201… but no keyring was provided — attribution is fail-closed (docs/qmr2-design.md §8)",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_UNKNOWN_SIGNER\",\"at_seq\":1,\"detail\":\"row signed by 7387b194a201… but no keyring was provided — attribution is fail-closed (docs/qmr2-design.md §8)\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "with_mislabeled_keyring": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_BAD_KEYRING",
+          "detail": "keyring[5dad8d6ccadb…] is mislabeled — the key it holds bears fingerprint 7387b194a201…"
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_BAD_KEYRING\",\"detail\":\"keyring[5dad8d6ccadb…] is mislabeled — the key it holds bears fingerprint 7387b194a201…\"}"
+            }
+          ],
+          "isError": true
+        }
+      }
+    },
+    "append_rejections": {
+      "store_pre_existed": false,
+      "store_exists_after_all_rejections": false,
+      "store_lines_after_all_rejections": 0,
+      "cases": [
+        {
+          "case": "ed25519_forged_sig_claims_k1_signed_by_k2",
+          "isError": true,
+          "payload": {
+            "ok": false,
+            "error": "E_BAD_SIGNATURE",
+            "detail": "Ed25519 signature does not verify under keyring[7387b194a201…] over id (forged sig, altered id, or the wrong key under that fingerprint)"
+          }
+        },
+        {
+          "case": "ed25519_signer_fp_not_in_keyring",
+          "isError": true,
+          "payload": {
+            "ok": false,
+            "error": "E_UNKNOWN_SIGNER",
+            "detail": "no key in the keyring bears fingerprint 5dad8d6ccadb… — an unverifiable signer is an unknown signer"
+          }
+        },
+        {
+          "case": "ed25519_append_with_no_keyring",
+          "isError": true,
+          "payload": {
+            "ok": false,
+            "error": "E_UNKNOWN_SIGNER",
+            "detail": "append cannot verify an Ed25519 row signed by 7387b194a201… without a keyring — pass arguments.keyring {fingerprint → publicKeyPem} (fail-closed, docs/qmr2-design.md §8)"
+          }
+        },
+        {
+          "case": "hmac_row_with_sigKeyFp",
+          "isError": true,
+          "payload": {
+            "ok": false,
+            "error": "E_SIGNER_MALFORMED",
+            "detail": "sigKeyFp is only meaningful on ed25519-signed rows — a shared-secret HMAC has no signer identity"
+          }
+        },
+        {
+          "case": "unknown_sigAlg",
+          "isError": true,
+          "payload": {
+            "ok": false,
+            "error": "E_UNKNOWN_SIGALG",
+            "detail": "sigAlg \"rsa-sha256\" is not registered (registered: hmac-sha256, ed25519)"
+          }
+        },
+        {
+          "case": "ed25519_missing_sigKeyFp",
+          "isError": true,
+          "payload": {
+            "ok": false,
+            "error": "E_MISSING_FIELD",
+            "detail": "ed25519-signed row missing \"sigKeyFp\" — an unnamed signer cannot be verified"
+          }
+        }
+      ]
+    },
+    "verify_side_crafted": {
+      "unknown_sigAlg": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_UNKNOWN_SIGALG",
+          "at_seq": 1,
+          "detail": "sigAlg \"rsa-sha256\" is not registered (registered: hmac-sha256, ed25519)",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_UNKNOWN_SIGALG\",\"at_seq\":1,\"detail\":\"sigAlg \\\"rsa-sha256\\\" is not registered (registered: hmac-sha256, ed25519)\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "hmac_row_with_sigKeyFp": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_SIGNER_MALFORMED",
+          "at_seq": 1,
+          "detail": "sigKeyFp is only meaningful on ed25519-signed rows — a shared-secret HMAC has no signer identity",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_SIGNER_MALFORMED\",\"at_seq\":1,\"detail\":\"sigKeyFp is only meaningful on ed25519-signed rows — a shared-secret HMAC has no signer identity\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "ed25519_missing_sigKeyFp": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_MISSING_FIELD",
+          "at_seq": 1,
+          "detail": "ed25519-signed row missing \"sigKeyFp\" — an unnamed signer cannot be verified",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_MISSING_FIELD\",\"at_seq\":1,\"detail\":\"ed25519-signed row missing \\\"sigKeyFp\\\" — an unnamed signer cannot be verified\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "ed25519_sigKeyFp_not_64hex": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_SIGNER_MALFORMED",
+          "at_seq": 1,
+          "detail": "sigKeyFp must be 64-hex (sha256 of the signer's SPKI PEM)",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_SIGNER_MALFORMED\",\"at_seq\":1,\"detail\":\"sigKeyFp must be 64-hex (sha256 of the signer's SPKI PEM)\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "ed25519_wrong_key_signature": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_BAD_SIGNATURE",
+          "at_seq": 1,
+          "detail": "Ed25519 signature does not verify under keyring[7387b194a201…] over id 5a231264dac9… (forged sig, altered id, or the wrong key under that fingerprint)",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_BAD_SIGNATURE\",\"at_seq\":1,\"detail\":\"Ed25519 signature does not verify under keyring[7387b194a201…] over id 5a231264dac9… (forged sig, altered id, or the wrong key under that fingerprint)\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      }
+    },
+    "mixed_store": {
+      "store_pre_existed": false,
+      "verify_chain_with_keyring": {
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "dialect": "qmr1",
+          "count": 2,
+          "tip": "f9e87ab82da8a31490726b04d905d4da7d8266c950dd9955d2830b87f3946f2d"
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":true,\"dialect\":\"qmr1\",\"count\":2,\"tip\":\"f9e87ab82da8a31490726b04d905d4da7d8266c950dd9955d2830b87f3946f2d\"}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      "verify_chain_with_empty_keyring": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_UNKNOWN_SIGNER",
+          "at_seq": 1,
+          "detail": "no key in the keyring bears fingerprint 7387b194a201… — an unverifiable signer is an unknown signer",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_UNKNOWN_SIGNER\",\"at_seq\":1,\"detail\":\"no key in the keyring bears fingerprint 7387b194a201… — an unverifiable signer is an unknown signer\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "verify_attribution_with_keyring": {
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "count": 2,
+          "tip": "f9e87ab82da8a31490726b04d905d4da7d8266c950dd9955d2830b87f3946f2d",
+          "keyring_size": 1,
+          "attribution": [
+            {
+              "seq": 1,
+              "sigAlg": "ed25519",
+              "sigKeyFp": "7387b194a201389b489a6b5d86195b675315f366c3a8162ec3be2a3a094573a6",
+              "signedBy": {
+                "fingerprint": "7387b194a201389b489a6b5d86195b675315f366c3a8162ec3be2a3a094573a6",
+                "verified": true,
+                "source": "keyring"
+              }
+            },
+            {
+              "seq": 2,
+              "sigAlg": "hmac-sha256",
+              "sigKeyFp": null,
+              "signedBy": {
+                "fingerprint": null,
+                "verified": true,
+                "note": "shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)"
+              }
+            }
+          ],
+          "law": "the chain verifies under the keyring first (E_UNKNOWN_SIGNER is fail-closed); sigKeyFp = sha256 of the signer's SPKI PEM — the same fingerprint law as quilt-jev-toolkit organ v3",
+          "spec": "docs/qmr2-design.md §8"
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":true,\"count\":2,\"tip\":\"f9e87ab82da8a31490726b04d905d4da7d8266c950dd9955d2830b87f3946f2d\",\"keyring_size\":1,\"attribution\":[{\"seq\":1,\"sigAlg\":\"ed25519\",\"sigKeyFp\":\"7387b194a201389b489a6b5d86195b675315f366c3a8162ec3be2a3a094573a6\",\"signedBy\":{\"fingerprint\":\"7387b194a201389b489a6b5d86195b675315f366c3a8162ec3be2a3a094573a6\",\"verified\":true,\"source\":\"keyring\"}},{\"seq\":2,\"sigAlg\":\"hmac-sha256\",\"sigKeyFp\":null,\"signedBy\":{\"fingerprint\":null,\"verified\":true,\"note\":\"shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)\"}}],\"law\":\"the chain verifies under the keyring first (E_UNKNOWN_SIGNER is fail-closed); sigKeyFp = sha256 of the signer's SPKI PEM — the same fingerprint law as quilt-jev-toolkit organ v3\",\"spec\":\"docs/qmr2-design.md §8\"}"
+            }
+          ],
+          "isError": false
+        }
+      }
+    },
+    "attribution_hmac_only_store": {
+      "no_keyring": {
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "count": 3,
+          "tip": "a961d41228035ede14c20b87eb83417fe4d2b86b2a26d3ff03ed5371e3517b0a",
+          "keyring_size": 0,
+          "attribution": [
+            {
+              "seq": 1,
+              "sigAlg": "hmac-sha256",
+              "sigKeyFp": null,
+              "signedBy": {
+                "fingerprint": null,
+                "verified": true,
+                "note": "shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)"
+              }
+            },
+            {
+              "seq": 2,
+              "sigAlg": "hmac-sha256",
+              "sigKeyFp": null,
+              "signedBy": {
+                "fingerprint": null,
+                "verified": true,
+                "note": "shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)"
+              }
+            },
+            {
+              "seq": 3,
+              "sigAlg": "hmac-sha256",
+              "sigKeyFp": null,
+              "signedBy": {
+                "fingerprint": null,
+                "verified": true,
+                "note": "shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)"
+              }
+            }
+          ],
+          "law": "the chain verifies under the keyring first (E_UNKNOWN_SIGNER is fail-closed); sigKeyFp = sha256 of the signer's SPKI PEM — the same fingerprint law as quilt-jev-toolkit organ v3",
+          "spec": "docs/qmr2-design.md §8"
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":true,\"count\":3,\"tip\":\"a961d41228035ede14c20b87eb83417fe4d2b86b2a26d3ff03ed5371e3517b0a\",\"keyring_size\":0,\"attribution\":[{\"seq\":1,\"sigAlg\":\"hmac-sha256\",\"sigKeyFp\":null,\"signedBy\":{\"fingerprint\":null,\"verified\":true,\"note\":\"shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)\"}},{\"seq\":2,\"sigAlg\":\"hmac-sha256\",\"sigKeyFp\":null,\"signedBy\":{\"fingerprint\":null,\"verified\":true,\"note\":\"shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)\"}},{\"seq\":3,\"sigAlg\":\"hmac-sha256\",\"sigKeyFp\":null,\"signedBy\":{\"fingerprint\":null,\"verified\":true,\"note\":\"shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)\"}}],\"law\":\"the chain verifies under the keyring first (E_UNKNOWN_SIGNER is fail-closed); sigKeyFp = sha256 of the signer's SPKI PEM — the same fingerprint law as quilt-jev-toolkit organ v3\",\"spec\":\"docs/qmr2-design.md §8\"}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      "with_keyring": {
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "count": 3,
+          "tip": "a961d41228035ede14c20b87eb83417fe4d2b86b2a26d3ff03ed5371e3517b0a",
+          "keyring_size": 1,
+          "attribution": [
+            {
+              "seq": 1,
+              "sigAlg": "hmac-sha256",
+              "sigKeyFp": null,
+              "signedBy": {
+                "fingerprint": null,
+                "verified": true,
+                "note": "shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)"
+              }
+            },
+            {
+              "seq": 2,
+              "sigAlg": "hmac-sha256",
+              "sigKeyFp": null,
+              "signedBy": {
+                "fingerprint": null,
+                "verified": true,
+                "note": "shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)"
+              }
+            },
+            {
+              "seq": 3,
+              "sigAlg": "hmac-sha256",
+              "sigKeyFp": null,
+              "signedBy": {
+                "fingerprint": null,
+                "verified": true,
+                "note": "shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)"
+              }
+            }
+          ],
+          "law": "the chain verifies under the keyring first (E_UNKNOWN_SIGNER is fail-closed); sigKeyFp = sha256 of the signer's SPKI PEM — the same fingerprint law as quilt-jev-toolkit organ v3",
+          "spec": "docs/qmr2-design.md §8"
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":true,\"count\":3,\"tip\":\"a961d41228035ede14c20b87eb83417fe4d2b86b2a26d3ff03ed5371e3517b0a\",\"keyring_size\":1,\"attribution\":[{\"seq\":1,\"sigAlg\":\"hmac-sha256\",\"sigKeyFp\":null,\"signedBy\":{\"fingerprint\":null,\"verified\":true,\"note\":\"shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)\"}},{\"seq\":2,\"sigAlg\":\"hmac-sha256\",\"sigKeyFp\":null,\"signedBy\":{\"fingerprint\":null,\"verified\":true,\"note\":\"shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)\"}},{\"seq\":3,\"sigAlg\":\"hmac-sha256\",\"sigKeyFp\":null,\"signedBy\":{\"fingerprint\":null,\"verified\":true,\"note\":\"shared-secret HMAC — one anonymous writer; the honest residual (v3 adds per-signer identity)\"}}],\"law\":\"the chain verifies under the keyring first (E_UNKNOWN_SIGNER is fail-closed); sigKeyFp = sha256 of the signer's SPKI PEM — the same fingerprint law as quilt-jev-toolkit organ v3\",\"spec\":\"docs/qmr2-design.md §8\"}"
+            }
+          ],
+          "isError": false
+        }
+      }
+    }
+  },
+  "exp5": {
+    "exp1_hmac_store": {
+      "store": "/home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp1.jsonl",
+      "before": {
+        "sha256": "a7d7dc95d30658d78bec78354f6e6a74f8d4aecaba3a86df5089a5063c539a8a",
+        "bytes": 933
+      },
+      "after": {
+        "sha256": "a7d7dc95d30658d78bec78354f6e6a74f8d4aecaba3a86df5089a5063c539a8a",
+        "bytes": 933
+      },
+      "bytes_unchanged": true,
+      "verify_chain_ok": true,
+      "verify_attribution_ok": true
+    },
+    "exp4_ed25519_store": {
+      "store": "/home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp4.jsonl",
+      "before": {
+        "sha256": "f4742215a055645547c642475db3025e20a0591d9bbe31aacbd173124d298e11",
+        "bytes": 1365
+      },
+      "after": {
+        "sha256": "f4742215a055645547c642475db3025e20a0591d9bbe31aacbd173124d298e11",
+        "bytes": 1365
+      },
+      "bytes_unchanged": true,
+      "verify_chain_ok": true,
+      "verify_attribution_ok": true
+    },
+    "stores_dir_entries_before": 10,
+    "stores_dir_entries_after": 10,
+    "new_files_in_stores_dir": []
+  },
+  "exp6": {
+    "command": "MCP_RECEIPT_SECRET=<SECRET_A secret-fp:181230ff45fc> node server.mjs --qmr2 --store /home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp6.jsonl",
+    "tools_under_qmr2": [
+      "read_receipts",
+      "verify_chain",
+      "append_receipt",
+      "dialects",
+      "upgrade_chain"
+    ],
+    "store_pre_existed": false,
+    "store_lines": 3,
+    "tool_appends": [
+      {
+        "seq": 1,
+        "dialect": "sha256-custody",
+        "id_shape": "64hex",
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "seq": 1,
+          "id": "e52b9fe57bf8e6921435856984af521d9e6dfb967ddd6b7d263204355ca2b698",
+          "tip": "e52b9fe57bf8e6921435856984af521d9e6dfb967ddd6b7d263204355ca2b698",
+          "dialect": "sha256-custody",
+          "sigAlg": "hmac-sha256"
+        }
+      },
+      {
+        "seq": 2,
+        "dialect": "fnv1a-canary",
+        "id_shape": "0x+16hex",
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "seq": 2,
+          "id": "0xd7d3786c5707b1bc",
+          "tip": "0xd7d3786c5707b1bc",
+          "dialect": "fnv1a-canary",
+          "sigAlg": "hmac-sha256"
+        }
+      },
+      {
+        "seq": 3,
+        "dialect": "sha256-custody",
+        "id_shape": "64hex",
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "seq": 3,
+          "id": "915bfdfad10e6aeb0d18d9dda30d1fe6a227cc85c41f928303b18a5d81e9e7d2",
+          "tip": "915bfdfad10e6aeb0d18d9dda30d1fe6a227cc85c41f928303b18a5d81e9e7d2",
+          "dialect": "sha256-custody",
+          "sigAlg": "hmac-sha256"
+        }
+      },
+      {
+        "seq": 1,
+        "dialect": "no-such-dialect",
+        "case": "unknown_dialect_append",
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_UNKNOWN_DIALECT",
+          "detail": "dialect \"no-such-dialect\" is not in the registry (registered: sha256-custody, fnv1a-canary)"
+        }
+      }
+    ],
+    "verify_chain_any": {
+      "isError": false,
+      "payload": {
+        "ok": true,
+        "dialect": "qmr1",
+        "count": 3,
+        "tip": "915bfdfad10e6aeb0d18d9dda30d1fe6a227cc85c41f928303b18a5d81e9e7d2"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\":true,\"dialect\":\"qmr1\",\"count\":3,\"tip\":\"915bfdfad10e6aeb0d18d9dda30d1fe6a227cc85c41f928303b18a5d81e9e7d2\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    "verify_chain_default_no_args": {
+      "isError": false,
+      "payload": {
+        "ok": true,
+        "dialect": "qmr1",
+        "count": 3,
+        "tip": "915bfdfad10e6aeb0d18d9dda30d1fe6a227cc85c41f928303b18a5d81e9e7d2"
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\":true,\"dialect\":\"qmr1\",\"count\":3,\"tip\":\"915bfdfad10e6aeb0d18d9dda30d1fe6a227cc85c41f928303b18a5d81e9e7d2\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    "verify_chain_custody": {
+      "isError": true,
+      "payload": {
+        "ok": false,
+        "error": "E_DIALECT_FORBIDDEN",
+        "at_seq": 2,
+        "detail": "fnv1a-canary row in a chain asserted as custody (law: custody chains MUST use sha256-custody, docs/qmr2-design.md §3)",
+        "count_checked": 1,
+        "tip": null
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\":false,\"error\":\"E_DIALECT_FORBIDDEN\",\"at_seq\":2,\"detail\":\"fnv1a-canary row in a chain asserted as custody (law: custody chains MUST use sha256-custody, docs/qmr2-design.md §3)\",\"count_checked\":1,\"tip\":null}"
+          }
+        ],
+        "isError": true
+      }
+    },
+    "verify_chain_custody_ok": false,
+    "verify_chain_unknown_dialect_crafted": {
+      "isError": true,
+      "payload": {
+        "ok": false,
+        "error": "E_UNKNOWN_DIALECT",
+        "at_seq": 1,
+        "detail": "dialect \"no-such-dialect\" is not in the registry (registered: sha256-custody, fnv1a-canary)",
+        "count_checked": 0,
+        "tip": null
+      },
+      "raw": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"ok\":false,\"error\":\"E_UNKNOWN_DIALECT\",\"at_seq\":1,\"detail\":\"dialect \\\"no-such-dialect\\\" is not in the registry (registered: sha256-custody, fnv1a-canary)\",\"count_checked\":0,\"tip\":null}"
+          }
+        ],
+        "isError": true
+      }
+    },
+    "dialects_tool": {
+      "version": "qmr2",
+      "law": "custody chains MUST use sha256-custody: verify_chain({dialect_mode:\"custody\"}) fails E_DIALECT_FORBIDDEN on any fnv1a-canary row (localized at_seq)",
+      "dialects": [
+        {
+          "name": "sha256-custody",
+          "hash": "sha256",
+          "custody": true,
+          "note": "qmr1-compatible custody class; ids byte-identical to qmr1"
+        },
+        {
+          "name": "fnv1a-canary",
+          "hash": "fnv1a-64",
+          "custody": false,
+          "note": "fast in-memory chains that will NEVER hold custody (slackwater-quilt refutes canary for custody chains)"
+        }
+      ],
+      "sig_schemes": [
+        {
+          "name": "hmac-sha256",
+          "default": true,
+          "keyring": false,
+          "note": "qmr1 shared secret — one anonymous writer, no per-signer identity (the honest residual)"
+        },
+        {
+          "name": "ed25519",
+          "default": false,
+          "keyring": true,
+          "note": "v3 attribution: sig = Ed25519(\"qmr1:sig:\"+id), 128-hex; sigKeyFp = sha256 of the signer's SPKI PEM; verify_chain({keyring:{fingerprint→publicKeyPem}}) refuses E_UNKNOWN_SIGNER (fail-closed)"
+        }
+      ]
+    },
+    "outsider_mixed_dialect_ids": {
+      "store": "/home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp6.jsonl",
+      "outsider_env_has_MCP_RECEIPT_SECRET": false,
+      "rows": 3,
+      "id_chain": {
+        "recomputed_ids_match": true,
+        "linkage_ok": true,
+        "seq_ok": true
+      },
+      "tamper_detection_without_secret": {
+        "flipped_body_changes_id": true
+      },
+      "sigs": {
+        "hmac_rows": 3,
+        "hmac_matches_public_default_secret": 0,
+        "hmac_verifiable_without_secret": false,
+        "ed25519_rows": 0,
+        "ed25519_keyring_entries": 0,
+        "ed25519_verified_with_public_key": 0,
+        "ed25519_failed": 0,
+        "ed25519_no_key_in_keyring": 0
+      },
+      "per_row": [
+        {
+          "seq": 1,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "hmac-sha256",
+          "hmac_matches_public_default_secret": false,
+          "verifiable_without_secret": false
+        },
+        {
+          "seq": 2,
+          "dialect": "fnv1a-canary",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "hmac-sha256",
+          "hmac_matches_public_default_secret": false,
+          "verifiable_without_secret": false
+        },
+        {
+          "seq": 3,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "hmac-sha256",
+          "hmac_matches_public_default_secret": false,
+          "verifiable_without_secret": false
+        }
+      ]
+    }
+  },
+  "exp7": {
+    "server_copy": "/home/proart/projects/zword/.scratch/q5-lab/qmr/install2/server.mjs",
+    "results": {
+      "second_install_over_exp1_hmac_no_secret_env_builtin_default": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_BAD_SIGNATURE",
+          "at_seq": 1,
+          "detail": "HMAC mismatch over id 1a0568aa585b… (wrong secret or altered id)",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_BAD_SIGNATURE\",\"at_seq\":1,\"detail\":\"HMAC mismatch over id 1a0568aa585b… (wrong secret or altered id)\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "second_install_over_exp1_hmac_wrong_secret_B": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_BAD_SIGNATURE",
+          "at_seq": 1,
+          "detail": "HMAC mismatch over id 1a0568aa585b… (wrong secret or altered id)",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_BAD_SIGNATURE\",\"at_seq\":1,\"detail\":\"HMAC mismatch over id 1a0568aa585b… (wrong secret or altered id)\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "second_install_over_exp1_hmac_right_secret_A": {
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "dialect": "qmr1",
+          "count": 3,
+          "tip": "a961d41228035ede14c20b87eb83417fe4d2b86b2a26d3ff03ed5371e3517b0a"
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":true,\"dialect\":\"qmr1\",\"count\":3,\"tip\":\"a961d41228035ede14c20b87eb83417fe4d2b86b2a26d3ff03ed5371e3517b0a\"}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      "second_install_over_exp4_ed25519_no_secret_with_keyring": {
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "dialect": "qmr1",
+          "count": 3,
+          "tip": "b12d8fb6fe6687ba3d43c61d8bda0714246031002c8379827b71c6ac494d99e6"
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":true,\"dialect\":\"qmr1\",\"count\":3,\"tip\":\"b12d8fb6fe6687ba3d43c61d8bda0714246031002c8379827b71c6ac494d99e6\"}"
+            }
+          ],
+          "isError": false
+        }
+      },
+      "second_install_over_exp4_ed25519_no_secret_no_keyring": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_UNKNOWN_SIGNER",
+          "at_seq": 1,
+          "detail": "row signed by 7387b194a201… but no keyring was provided — attribution is fail-closed (docs/qmr2-design.md §8)",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_UNKNOWN_SIGNER\",\"at_seq\":1,\"detail\":\"row signed by 7387b194a201… but no keyring was provided — attribution is fail-closed (docs/qmr2-design.md §8)\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "second_install_over_exp4_ed25519_no_secret_bad_keyring": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_BAD_KEYRING",
+          "detail": "keyring must be an object {fingerprint → publicKeyPem} — the trust root itself is broken, refusing before any row is read",
+          "count_checked": 0,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_BAD_KEYRING\",\"detail\":\"keyring must be an object {fingerprint → publicKeyPem} — the trust root itself is broken, refusing before any row is read\",\"count_checked\":0,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "second_install_over_exp4mix_with_keyring_no_secret_env_builtin_default": {
+        "isError": true,
+        "payload": {
+          "ok": false,
+          "error": "E_BAD_SIGNATURE",
+          "at_seq": 2,
+          "detail": "HMAC mismatch over id f9e87ab82da8… (wrong secret or altered id)",
+          "count_checked": 1,
+          "tip": null
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":false,\"error\":\"E_BAD_SIGNATURE\",\"at_seq\":2,\"detail\":\"HMAC mismatch over id f9e87ab82da8… (wrong secret or altered id)\",\"count_checked\":1,\"tip\":null}"
+            }
+          ],
+          "isError": true
+        }
+      },
+      "second_install_over_exp4mix_with_keyring_right_secret_A": {
+        "isError": false,
+        "payload": {
+          "ok": true,
+          "dialect": "qmr1",
+          "count": 2,
+          "tip": "f9e87ab82da8a31490726b04d905d4da7d8266c950dd9955d2830b87f3946f2d"
+        },
+        "raw": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"ok\":true,\"dialect\":\"qmr1\",\"count\":2,\"tip\":\"f9e87ab82da8a31490726b04d905d4da7d8266c950dd9955d2830b87f3946f2d\"}"
+            }
+          ],
+          "isError": false
+        }
+      }
+    }
+  },
+  "exp7_outside": {
+    "exp4_ed25519_with_public_keyring": {
+      "store": "/home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp4.jsonl",
+      "outsider_env_has_MCP_RECEIPT_SECRET": false,
+      "rows": 3,
+      "id_chain": {
+        "recomputed_ids_match": true,
+        "linkage_ok": true,
+        "seq_ok": true
+      },
+      "tamper_detection_without_secret": {
+        "flipped_body_changes_id": true
+      },
+      "sigs": {
+        "hmac_rows": 0,
+        "hmac_matches_public_default_secret": 0,
+        "hmac_verifiable_without_secret": null,
+        "ed25519_rows": 3,
+        "ed25519_keyring_entries": 2,
+        "ed25519_verified_with_public_key": 3,
+        "ed25519_failed": 0,
+        "ed25519_no_key_in_keyring": 0
+      },
+      "per_row": [
+        {
+          "seq": 1,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "ed25519",
+          "ed25519_verifiable_with_public_key": true,
+          "ed25519_verified": true,
+          "sigKeyFp12": "7387b194a201"
+        },
+        {
+          "seq": 2,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "ed25519",
+          "ed25519_verifiable_with_public_key": true,
+          "ed25519_verified": true,
+          "sigKeyFp12": "7387b194a201"
+        },
+        {
+          "seq": 3,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "ed25519",
+          "ed25519_verifiable_with_public_key": true,
+          "ed25519_verified": true,
+          "sigKeyFp12": "5dad8d6ccadb"
+        }
+      ]
+    },
+    "exp4_ed25519_without_keyring": {
+      "store": "/home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp4.jsonl",
+      "outsider_env_has_MCP_RECEIPT_SECRET": false,
+      "rows": 3,
+      "id_chain": {
+        "recomputed_ids_match": true,
+        "linkage_ok": true,
+        "seq_ok": true
+      },
+      "tamper_detection_without_secret": {
+        "flipped_body_changes_id": true
+      },
+      "sigs": {
+        "hmac_rows": 0,
+        "hmac_matches_public_default_secret": 0,
+        "hmac_verifiable_without_secret": null,
+        "ed25519_rows": 3,
+        "ed25519_keyring_entries": 0,
+        "ed25519_verified_with_public_key": 0,
+        "ed25519_failed": 0,
+        "ed25519_no_key_in_keyring": 3
+      },
+      "per_row": [
+        {
+          "seq": 1,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "ed25519",
+          "ed25519_verifiable_with_public_key": false,
+          "ed25519_verified": false
+        },
+        {
+          "seq": 2,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "ed25519",
+          "ed25519_verifiable_with_public_key": false,
+          "ed25519_verified": false
+        },
+        {
+          "seq": 3,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "ed25519",
+          "ed25519_verifiable_with_public_key": false,
+          "ed25519_verified": false
+        }
+      ]
+    },
+    "exp4mix_with_public_keyring": {
+      "store": "/home/proart/projects/zword/.scratch/q5-lab/qmr/stores/exp4mix.jsonl",
+      "outsider_env_has_MCP_RECEIPT_SECRET": false,
+      "rows": 2,
+      "id_chain": {
+        "recomputed_ids_match": true,
+        "linkage_ok": true,
+        "seq_ok": true
+      },
+      "tamper_detection_without_secret": {
+        "flipped_body_changes_id": true
+      },
+      "sigs": {
+        "hmac_rows": 1,
+        "hmac_matches_public_default_secret": 0,
+        "hmac_verifiable_without_secret": false,
+        "ed25519_rows": 1,
+        "ed25519_keyring_entries": 2,
+        "ed25519_verified_with_public_key": 1,
+        "ed25519_failed": 0,
+        "ed25519_no_key_in_keyring": 0
+      },
+      "per_row": [
+        {
+          "seq": 1,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "ed25519",
+          "ed25519_verifiable_with_public_key": true,
+          "ed25519_verified": true,
+          "sigKeyFp12": "7387b194a201"
+        },
+        {
+          "seq": 2,
+          "dialect": "sha256-custody",
+          "id_ok": true,
+          "link_ok": true,
+          "seq_ok": true,
+          "sigAlg": "hmac-sha256",
+          "hmac_matches_public_default_secret": false,
+          "verifiable_without_secret": false
+        }
+      ]
+    }
+  }
+}

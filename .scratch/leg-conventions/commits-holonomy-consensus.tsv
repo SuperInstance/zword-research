@@ -1,0 +1,29 @@
+2026-08-21	ff8a48dc46	chore(deps): bump serde from 1.0.228 to 1.0.229 (#3)
+2026-05-25	02615b6309	docs: add cross-references to related SuperInstance projects
+2026-05-23	236452ff95	polish: move benchmarks and CI results to docs/, add docs/README.md index
+2026-05-21	a394f9665f	docs: professional README with examples, performance data, GL(9) reference
+2026-05-22	284dbc3ebc	ci: GitHub Actions CI/CD
+2026-05-21	2447f1e368	Rewrite README as educational walkthrough
+2026-05-18	59a6c45b98	doc: add MIT LICENSE
+2026-05-18	f3eeaf8f06	Add integration and consensus tests
+2026-05-17	b7e7960c2f	Add comprehensive README with Quick Start, module docs, and fleet references
+2026-05-13	03d2d6e29c	v0.2.0: Tile lifecycle + Lamport clocks for trust verification
+2026-05-13	1efe2d404f	fix duplicate headers
+2026-05-13	b0d73d8c6c	straightforward README: functional, numbers, no narrative
+2026-05-13	23bee47f07	punchy narrative README: foundry, engine block, compass
+2026-05-12	502427e998	chore: clippy + rustfmt cleanup
+2026-05-12	91c07c3ffd	docs: README update (fleet documentation sweep)
+2026-05-07	d0e10005ca	chore: update Cargo.lock
+2026-05-07	eec7ec7472	chore: add README + crates.io metadata
+2026-05-07	1327ce2292	feat: GL(9) Zero Holonomy Consensus — generalized from SO(3) to 9D
+2026-05-06	abaedc7512	fix: address Oracle1's 3 benchmark gaps
+2026-05-06	cc64fc3698	Phase1: Complete claims audit — fix remaining CRITICAL/HIGH items
+2026-05-06	15a88649c7	chore: add .gitignore for target/
+2026-05-06	5506e00209	FM: INT8 constraint boundaries + bug fix
+2026-05-05	33d59f5d4d	Merge remote-tracking branch 'origin/ci/add-workflows'
+2026-05-05	52018b9694	Add comprehensive benchmark suite validating claims
+2026-05-05	42501447c3	docs: CI/CD setup results summary
+2026-05-05	2b6c6dfe93	Add CI workflow: cargo test + cargo build
+2026-05-05	ee28cbf289	HolonomyConsensus: O(N²)→O(C·L) HashMap optimization
+2026-05-04	6ae43792de	fix: build warnings
+2026-05-04	72890edf8b	feat: holonomy-consensus — zero-holonomy consensus + H1 emergence detection + Pythagorean encoding

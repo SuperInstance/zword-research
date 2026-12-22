@@ -1,0 +1,670 @@
+{
+  "tag": "1cbbdc",
+  "node": "v24.21.0",
+  "hmac": {
+    "rows": [
+      {
+        "seq": 1,
+        "id": "be3cd1a3981856bf79d7f90c2af450bcbe23a35a868616a8361ac7160af8d68f",
+        "prev": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "seq": 2,
+        "id": "37a46096e163a8337d9be46087671a800ca7273b39aae483702acec499e40c55",
+        "prev": "be3cd1a3981856bf79d7f90c2af450bcbe23a35a868616a8361ac7160af8d68f"
+      },
+      {
+        "seq": 3,
+        "id": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317",
+        "prev": "37a46096e163a8337d9be46087671a800ca7273b39aae483702acec499e40c55"
+      }
+    ],
+    "original_tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317",
+    "build": {
+      "appends": [
+        {
+          "isError": false,
+          "ok": true,
+          "error": null,
+          "detail": null,
+          "tip": "be3cd1a3981856bf79d7f90c2af450bcbe23a35a868616a8361ac7160af8d68f"
+        },
+        {
+          "isError": false,
+          "ok": true,
+          "error": null,
+          "detail": null,
+          "tip": "37a46096e163a8337d9be46087671a800ca7273b39aae483702acec499e40c55"
+        },
+        {
+          "isError": false,
+          "ok": true,
+          "error": null,
+          "detail": null,
+          "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317"
+        }
+      ],
+      "verify": {
+        "isError": false,
+        "ok": true,
+        "count": 3,
+        "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317",
+        "keys": [
+          "ok",
+          "dialect",
+          "count",
+          "tip"
+        ]
+      },
+      "read": {
+        "count": 3,
+        "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317"
+      }
+    },
+    "original_lines": 3,
+    "original_probe": {
+      "verify": {
+        "isError": false,
+        "ok": true,
+        "count": 3,
+        "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317",
+        "keys": [
+          "ok",
+          "dialect",
+          "count",
+          "tip"
+        ]
+      },
+      "read": {
+        "ok": true,
+        "count": 3,
+        "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317"
+      },
+      "stderr": "[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/hmac3-1cbbdc.jsonl\n"
+    },
+    "variants": {
+      "trunc2": {
+        "lines": 2,
+        "probe": {
+          "verify": {
+            "isError": false,
+            "ok": true,
+            "count": 2,
+            "tip": "37a46096e163a8337d9be46087671a800ca7273b39aae483702acec499e40c55",
+            "keys": [
+              "ok",
+              "dialect",
+              "count",
+              "tip"
+            ]
+          },
+          "read": {
+            "ok": true,
+            "count": 2,
+            "tip": "37a46096e163a8337d9be46087671a800ca7273b39aae483702acec499e40c55"
+          },
+          "stderr": "[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/hmac-trunc2-1cbbdc.jsonl\n"
+        },
+        "detected": false,
+        "tip_matches_original": false
+      },
+      "trunc1": {
+        "lines": 1,
+        "probe": {
+          "verify": {
+            "isError": false,
+            "ok": true,
+            "count": 1,
+            "tip": "be3cd1a3981856bf79d7f90c2af450bcbe23a35a868616a8361ac7160af8d68f",
+            "keys": [
+              "ok",
+              "dialect",
+              "count",
+              "tip"
+            ]
+          },
+          "read": {
+            "ok": true,
+            "count": 1,
+            "tip": "be3cd1a3981856bf79d7f90c2af450bcbe23a35a868616a8361ac7160af8d68f"
+          },
+          "stderr": "[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/hmac-trunc1-1cbbdc.jsonl\n"
+        },
+        "detected": false,
+        "tip_matches_original": false
+      },
+      "empty": {
+        "lines": 0,
+        "probe": {
+          "verify": {
+            "isError": false,
+            "ok": true,
+            "count": 0,
+            "tip": null,
+            "keys": [
+              "ok",
+              "dialect",
+              "count",
+              "tip"
+            ]
+          },
+          "read": {
+            "ok": true,
+            "count": 0,
+            "tip": null
+          },
+          "stderr": "[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/hmac-empty-1cbbdc.jsonl\n"
+        },
+        "detected": false,
+        "tip_matches_original": false
+      },
+      "middle_removed": {
+        "lines": 2,
+        "probe": {
+          "verify": {
+            "isError": true,
+            "ok": false,
+            "error": "E_SEQ_MISMATCH",
+            "at_seq": 2,
+            "count_checked": 1,
+            "tip": null,
+            "detail": "row 2 claims seq 3",
+            "keys": [
+              "ok",
+              "error",
+              "at_seq",
+              "detail",
+              "count_checked",
+              "tip"
+            ]
+          },
+          "read": {
+            "ok": true,
+            "count": 2,
+            "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317"
+          },
+          "stderr": "[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/hmac-middle_removed-1cbbdc.jsonl\n"
+        },
+        "detected": true,
+        "tip_matches_original": false
+      },
+      "head_removed": {
+        "lines": 2,
+        "probe": {
+          "verify": {
+            "isError": true,
+            "ok": false,
+            "error": "E_SEQ_MISMATCH",
+            "at_seq": 1,
+            "count_checked": 0,
+            "tip": null,
+            "detail": "row 1 claims seq 2",
+            "keys": [
+              "ok",
+              "error",
+              "at_seq",
+              "detail",
+              "count_checked",
+              "tip"
+            ]
+          },
+          "read": {
+            "ok": true,
+            "count": 2,
+            "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317"
+          },
+          "stderr": "[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/hmac-head_removed-1cbbdc.jsonl\n"
+        },
+        "detected": true,
+        "tip_matches_original": false
+      }
+    },
+    "outsider": {
+      "full": {
+        "verify": {
+          "isError": true,
+          "ok": false,
+          "error": "E_BAD_SIGNATURE",
+          "at_seq": 1,
+          "count_checked": 0,
+          "tip": null,
+          "detail": "HMAC mismatch over id be3cd1a39818… (wrong secret or altered id)",
+          "keys": [
+            "ok",
+            "error",
+            "at_seq",
+            "detail",
+            "count_checked",
+            "tip"
+          ]
+        },
+        "read": {
+          "ok": true,
+          "count": 3,
+          "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317"
+        },
+        "stderr": "[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/hmac-outsider-full-1cbbdc.jsonl\n"
+      },
+      "trunc2": {
+        "verify": {
+          "isError": true,
+          "ok": false,
+          "error": "E_BAD_SIGNATURE",
+          "at_seq": 1,
+          "count_checked": 0,
+          "tip": null,
+          "detail": "HMAC mismatch over id be3cd1a39818… (wrong secret or altered id)",
+          "keys": [
+            "ok",
+            "error",
+            "at_seq",
+            "detail",
+            "count_checked",
+            "tip"
+          ]
+        },
+        "read": {
+          "ok": true,
+          "count": 2,
+          "tip": "37a46096e163a8337d9be46087671a800ca7273b39aae483702acec499e40c55"
+        },
+        "stderr": "[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/hmac-outsider-trunc2-1cbbdc.jsonl\n"
+      },
+      "identical_verdict": true
+    },
+    "fork": {
+      "append": {
+        "isError": false,
+        "ok": true,
+        "error": null,
+        "detail": null,
+        "tip": "034a50ca8d8141553225fb42565b1a00edeb1e4437656cbcbe953dea6d775507"
+      },
+      "verify": {
+        "isError": false,
+        "ok": true,
+        "count": 3,
+        "tip": "034a50ca8d8141553225fb42565b1a00edeb1e4437656cbcbe953dea6d775507",
+        "keys": [
+          "ok",
+          "dialect",
+          "count",
+          "tip"
+        ]
+      },
+      "read": {
+        "count": 3,
+        "tip": "034a50ca8d8141553225fb42565b1a00edeb1e4437656cbcbe953dea6d775507"
+      },
+      "fork_tip": "034a50ca8d8141553225fb42565b1a00edeb1e4437656cbcbe953dea6d775507",
+      "differs_from_original_tip": true,
+      "detected": false
+    },
+    "live_shrink": {
+      "before": {
+        "isError": false,
+        "ok": true,
+        "count": 3,
+        "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317",
+        "keys": [
+          "ok",
+          "dialect",
+          "count",
+          "tip"
+        ]
+      },
+      "after": {
+        "isError": false,
+        "ok": true,
+        "count": 2,
+        "tip": "37a46096e163a8337d9be46087671a800ca7273b39aae483702acec499e40c55",
+        "keys": [
+          "ok",
+          "dialect",
+          "count",
+          "tip"
+        ]
+      },
+      "read_count": 2,
+      "read_tip": "37a46096e163a8337d9be46087671a800ca7273b39aae483702acec499e40c55",
+      "stderr": "[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/hmac-live-1cbbdc.jsonl\n",
+      "server_noticed": false
+    }
+  },
+  "ed25519": {
+    "fingerprint": "6fb0b11bd2d7d099c5018d80cfd73ad0eb1b05af5e3ea8cdfd8ff6cafab66caf",
+    "original_tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317",
+    "build": {
+      "appends": [
+        {
+          "isError": false,
+          "ok": true,
+          "error": null,
+          "detail": null,
+          "tip": "be3cd1a3981856bf79d7f90c2af450bcbe23a35a868616a8361ac7160af8d68f"
+        },
+        {
+          "isError": false,
+          "ok": true,
+          "error": null,
+          "detail": null,
+          "tip": "37a46096e163a8337d9be46087671a800ca7273b39aae483702acec499e40c55"
+        },
+        {
+          "isError": false,
+          "ok": true,
+          "error": null,
+          "detail": null,
+          "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317"
+        }
+      ],
+      "verify": {
+        "isError": false,
+        "ok": true,
+        "count": 3,
+        "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317",
+        "keys": [
+          "ok",
+          "dialect",
+          "count",
+          "tip"
+        ]
+      }
+    },
+    "original_probe": {
+      "verify": {
+        "isError": false,
+        "ok": true,
+        "count": 3,
+        "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317",
+        "keys": [
+          "ok",
+          "dialect",
+          "count",
+          "tip"
+        ]
+      },
+      "read": {
+        "ok": true,
+        "count": 3,
+        "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317"
+      },
+      "attribution": {
+        "isError": false,
+        "ok": true,
+        "count": 3,
+        "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317",
+        "keyring_size": 1,
+        "rows": [
+          {
+            "seq": 1,
+            "sigAlg": "ed25519",
+            "verified": true,
+            "fp": "6fb0b11bd2d7d099c5018d80cfd73ad0eb1b05af5e3ea8cdfd8ff6cafab66caf"
+          },
+          {
+            "seq": 2,
+            "sigAlg": "ed25519",
+            "verified": true,
+            "fp": "6fb0b11bd2d7d099c5018d80cfd73ad0eb1b05af5e3ea8cdfd8ff6cafab66caf"
+          },
+          {
+            "seq": 3,
+            "sigAlg": "ed25519",
+            "verified": true,
+            "fp": "6fb0b11bd2d7d099c5018d80cfd73ad0eb1b05af5e3ea8cdfd8ff6cafab66caf"
+          }
+        ]
+      },
+      "stderr": "[quilt-mcp-receipts] WARNING: using the built-in dev HMAC secret. Set MCP_RECEIPT_SECRET for anything real.\n[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/ed3-1cbbdc.jsonl\n"
+    },
+    "variants": {
+      "trunc2": {
+        "lines": 2,
+        "probe": {
+          "verify": {
+            "isError": false,
+            "ok": true,
+            "count": 2,
+            "tip": "37a46096e163a8337d9be46087671a800ca7273b39aae483702acec499e40c55",
+            "keys": [
+              "ok",
+              "dialect",
+              "count",
+              "tip"
+            ]
+          },
+          "read": {
+            "ok": true,
+            "count": 2,
+            "tip": "37a46096e163a8337d9be46087671a800ca7273b39aae483702acec499e40c55"
+          },
+          "attribution": {
+            "isError": false,
+            "ok": true,
+            "count": 2,
+            "tip": "37a46096e163a8337d9be46087671a800ca7273b39aae483702acec499e40c55",
+            "keyring_size": 1,
+            "rows": [
+              {
+                "seq": 1,
+                "sigAlg": "ed25519",
+                "verified": true,
+                "fp": "6fb0b11bd2d7d099c5018d80cfd73ad0eb1b05af5e3ea8cdfd8ff6cafab66caf"
+              },
+              {
+                "seq": 2,
+                "sigAlg": "ed25519",
+                "verified": true,
+                "fp": "6fb0b11bd2d7d099c5018d80cfd73ad0eb1b05af5e3ea8cdfd8ff6cafab66caf"
+              }
+            ]
+          },
+          "stderr": "[quilt-mcp-receipts] WARNING: using the built-in dev HMAC secret. Set MCP_RECEIPT_SECRET for anything real.\n[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/ed-trunc2-1cbbdc.jsonl\n"
+        },
+        "detected": false,
+        "tip_matches_original": false
+      },
+      "trunc1": {
+        "lines": 1,
+        "probe": {
+          "verify": {
+            "isError": false,
+            "ok": true,
+            "count": 1,
+            "tip": "be3cd1a3981856bf79d7f90c2af450bcbe23a35a868616a8361ac7160af8d68f",
+            "keys": [
+              "ok",
+              "dialect",
+              "count",
+              "tip"
+            ]
+          },
+          "read": {
+            "ok": true,
+            "count": 1,
+            "tip": "be3cd1a3981856bf79d7f90c2af450bcbe23a35a868616a8361ac7160af8d68f"
+          },
+          "attribution": {
+            "isError": false,
+            "ok": true,
+            "count": 1,
+            "tip": "be3cd1a3981856bf79d7f90c2af450bcbe23a35a868616a8361ac7160af8d68f",
+            "keyring_size": 1,
+            "rows": [
+              {
+                "seq": 1,
+                "sigAlg": "ed25519",
+                "verified": true,
+                "fp": "6fb0b11bd2d7d099c5018d80cfd73ad0eb1b05af5e3ea8cdfd8ff6cafab66caf"
+              }
+            ]
+          },
+          "stderr": "[quilt-mcp-receipts] WARNING: using the built-in dev HMAC secret. Set MCP_RECEIPT_SECRET for anything real.\n[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/ed-trunc1-1cbbdc.jsonl\n"
+        },
+        "detected": false,
+        "tip_matches_original": false
+      },
+      "empty": {
+        "lines": 0,
+        "probe": {
+          "verify": {
+            "isError": false,
+            "ok": true,
+            "count": 0,
+            "tip": null,
+            "keys": [
+              "ok",
+              "dialect",
+              "count",
+              "tip"
+            ]
+          },
+          "read": {
+            "ok": true,
+            "count": 0,
+            "tip": null
+          },
+          "attribution": {
+            "isError": false,
+            "ok": true,
+            "count": 0,
+            "tip": null,
+            "keyring_size": 1,
+            "rows": []
+          },
+          "stderr": "[quilt-mcp-receipts] WARNING: using the built-in dev HMAC secret. Set MCP_RECEIPT_SECRET for anything real.\n[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/ed-empty-1cbbdc.jsonl\n"
+        },
+        "detected": false,
+        "tip_matches_original": false
+      },
+      "middle_removed": {
+        "lines": 2,
+        "probe": {
+          "verify": {
+            "isError": true,
+            "ok": false,
+            "error": "E_SEQ_MISMATCH",
+            "at_seq": 2,
+            "count_checked": 1,
+            "tip": null,
+            "detail": "row 2 claims seq 3",
+            "keys": [
+              "ok",
+              "error",
+              "at_seq",
+              "detail",
+              "count_checked",
+              "tip"
+            ]
+          },
+          "read": {
+            "ok": true,
+            "count": 2,
+            "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317"
+          },
+          "attribution": {
+            "isError": true,
+            "ok": false,
+            "count": null,
+            "tip": null,
+            "keyring_size": null,
+            "rows": null
+          },
+          "stderr": "[quilt-mcp-receipts] WARNING: using the built-in dev HMAC secret. Set MCP_RECEIPT_SECRET for anything real.\n[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/ed-middle_removed-1cbbdc.jsonl\n"
+        },
+        "detected": true,
+        "tip_matches_original": false
+      },
+      "head_removed": {
+        "lines": 2,
+        "probe": {
+          "verify": {
+            "isError": true,
+            "ok": false,
+            "error": "E_SEQ_MISMATCH",
+            "at_seq": 1,
+            "count_checked": 0,
+            "tip": null,
+            "detail": "row 1 claims seq 2",
+            "keys": [
+              "ok",
+              "error",
+              "at_seq",
+              "detail",
+              "count_checked",
+              "tip"
+            ]
+          },
+          "read": {
+            "ok": true,
+            "count": 2,
+            "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317"
+          },
+          "attribution": {
+            "isError": true,
+            "ok": false,
+            "count": null,
+            "tip": null,
+            "keyring_size": null,
+            "rows": null
+          },
+          "stderr": "[quilt-mcp-receipts] WARNING: using the built-in dev HMAC secret. Set MCP_RECEIPT_SECRET for anything real.\n[quilt-mcp-receipts] store=/home/proart/projects/zword/.scratch/q5-lab/qmr/truncation/ed-head_removed-1cbbdc.jsonl\n"
+        },
+        "detected": true,
+        "tip_matches_original": false
+      }
+    },
+    "fork": {
+      "append": {
+        "isError": false,
+        "ok": true,
+        "error": null,
+        "detail": null,
+        "tip": "034a50ca8d8141553225fb42565b1a00edeb1e4437656cbcbe953dea6d775507"
+      },
+      "verify": {
+        "isError": false,
+        "ok": true,
+        "count": 3,
+        "tip": "034a50ca8d8141553225fb42565b1a00edeb1e4437656cbcbe953dea6d775507",
+        "keys": [
+          "ok",
+          "dialect",
+          "count",
+          "tip"
+        ]
+      },
+      "attribution_rows": 3,
+      "fork_tip": "034a50ca8d8141553225fb42565b1a00edeb1e4437656cbcbe953dea6d775507",
+      "differs_from_original_tip": true,
+      "detected": false
+    }
+  },
+  "anchor": {
+    "verify_payload_keys": [
+      "ok",
+      "dialect",
+      "count",
+      "tip"
+    ],
+    "read_tip_exposed": true,
+    "attribution_payload": {
+      "count": 3,
+      "tip": "da2caa6b36fd4fc5044bfa88160e59812f3461277628a08068f594f118907317"
+    },
+    "tools": {
+      "tool_names": [
+        "read_receipts",
+        "verify_chain",
+        "append_receipt"
+      ],
+      "hits": [
+        {
+          "tool": "verify_chain",
+          "word": "tip"
+        }
+      ]
+    }
+  }
+}

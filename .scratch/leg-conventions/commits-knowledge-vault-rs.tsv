@@ -1,0 +1,8 @@
+2026-09-29	d43738df40	fix: repair broken main + consolidated dependency upgrade (PR #6)
+2026-09-29	7cc61fbfc1	fix(deps): rusqlite bundled feature — self-contained SQLite for the windows lane
+2026-09-29	2bc0a325c6	fix(ci): force LF checkouts via .gitattributes
+2026-09-29	fc9b42dc4b	fix(ci): align fmt across channels, run the real examples, take back deny.toml from the workflow
+2026-09-29	ab81a8d931	fix(ci): repair the security/CI suite's own failure modes + add deny.toml; fmt sweep
+2026-09-29	4830c22e5f	fix: repair broken main + consolidated dependency upgrade (thiserror 2, rusqlite 0.40, notify 8.2, sha2 0.11)
+2026-09-29	aa0fb40749	Merge PR #4: dependabot criterion 0.5→0.8 (Rust dev-only benchmark harness, no runtime impact)
+2026-09-22	a59fa9da99	Initial slice-of-life snapshot from SuperInstance archive (knowledge-vault-rs)

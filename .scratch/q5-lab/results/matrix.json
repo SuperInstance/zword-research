@@ -1,0 +1,3310 @@
+{
+  "subject_chain": "/home/proart/projects/zword/.scratch/q5-lab/export/chain.jsonl",
+  "subject_sha256_before": "daeb2570950cada8c59ca7b44057ef4cbaae24d6e2bc8e67bcd0fdb8bda262e5",
+  "subject_sha256_after": "daeb2570950cada8c59ca7b44057ef4cbaae24d6e2bc8e67bcd0fdb8bda262e5",
+  "subject_unchanged": true,
+  "isolation_host": {
+    "uid": 1000,
+    "home": "/home/proart",
+    "cwd": "/home/proart/projects/zword/.scratch/q5-lab",
+    "producer_key_readable": true,
+    "producer_key_error": null,
+    "network": "connected"
+  },
+  "isolation_sandbox": {
+    "uid": 65534,
+    "home": "/tmp",
+    "cwd": "/tmp/work",
+    "producer_key_readable": false,
+    "producer_key_error": "ENOENT",
+    "network": "error:ENETUNREACH"
+  },
+  "results": [
+    {
+      "case": "open",
+      "reader": "stone-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": {
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": true,
+          "attributed": true,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "open",
+      "reader": "stone-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/tmp/work/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": {
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": true,
+          "attributed": true,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "open",
+      "reader": "py-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": true,
+          "attributed": true,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "open",
+      "reader": "py-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": true,
+          "attributed": true,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "open",
+      "reader": "py-naive",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": true,
+          "attributed": true,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "open",
+      "reader": "py-naive",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": true,
+          "attributed": true,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "open-wrong-key",
+      "reader": "stone-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signature invalid for this tip and key",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "7a241524f9d933a510cc67d30bee12a33f253a988e2a5a2d3d24f1507d763be3",
+        "key_id_matches_fingerprint": false,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signature invalid for this tip and key"
+          ]
+        }
+      }
+    },
+    {
+      "case": "open-wrong-key",
+      "reader": "stone-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/tmp/work/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signature invalid for this tip and key",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "7a241524f9d933a510cc67d30bee12a33f253a988e2a5a2d3d24f1507d763be3",
+        "key_id_matches_fingerprint": false,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signature invalid for this tip and key"
+          ]
+        }
+      }
+    },
+    {
+      "case": "open-wrong-key",
+      "reader": "py-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signature invalid for this tip and key",
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "7a241524f9d933a510cc67d30bee12a33f253a988e2a5a2d3d24f1507d763be3",
+        "key_fingerprint_from_file_bytes": "7a241524f9d933a510cc67d30bee12a33f253a988e2a5a2d3d24f1507d763be3",
+        "key_id_matches_fingerprint": false,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signature invalid for this tip and key"
+          ]
+        }
+      }
+    },
+    {
+      "case": "open-wrong-key",
+      "reader": "py-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signature invalid for this tip and key",
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "7a241524f9d933a510cc67d30bee12a33f253a988e2a5a2d3d24f1507d763be3",
+        "key_fingerprint_from_file_bytes": "7a241524f9d933a510cc67d30bee12a33f253a988e2a5a2d3d24f1507d763be3",
+        "key_id_matches_fingerprint": false,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signature invalid for this tip and key"
+          ]
+        }
+      }
+    },
+    {
+      "case": "open-wrong-key",
+      "reader": "py-naive",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signature invalid for this tip and key",
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "7a241524f9d933a510cc67d30bee12a33f253a988e2a5a2d3d24f1507d763be3",
+        "key_fingerprint_from_file_bytes": "7a241524f9d933a510cc67d30bee12a33f253a988e2a5a2d3d24f1507d763be3",
+        "key_id_matches_fingerprint": false,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signature invalid for this tip and key"
+          ]
+        }
+      }
+    },
+    {
+      "case": "open-wrong-key",
+      "reader": "py-naive",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signature invalid for this tip and key",
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "7a241524f9d933a510cc67d30bee12a33f253a988e2a5a2d3d24f1507d763be3",
+        "key_fingerprint_from_file_bytes": "7a241524f9d933a510cc67d30bee12a33f253a988e2a5a2d3d24f1507d763be3",
+        "key_id_matches_fingerprint": false,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signature invalid for this tip and key"
+          ]
+        }
+      }
+    },
+    {
+      "case": "open-no-keyring",
+      "reader": "stone-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 0,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": true,
+          "attributed": false,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "open-no-keyring",
+      "reader": "stone-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/tmp/work/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 0,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": true,
+          "attributed": false,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "open-no-keyring",
+      "reader": "py-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 0,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": true,
+          "attributed": false,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "open-no-keyring",
+      "reader": "py-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 0,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": true,
+          "attributed": false,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "open-no-keyring",
+      "reader": "py-naive",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 0,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": true,
+          "attributed": false,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "open-no-keyring",
+      "reader": "py-naive",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/export/chain.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 0,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": true,
+          "attributed": false,
+          "reasons": []
+        }
+      }
+    },
+    {
+      "case": "sealed",
+      "reader": "stone-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/export-sealed/chain.jsonl",
+        "tier": "sealed",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "3ef4468df6bf9b1d8c153abbd4847fa95943492873f355252c2b500d6318bc9f",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": {
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "sealed",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "tier is sealed"
+          ]
+        }
+      }
+    },
+    {
+      "case": "sealed",
+      "reader": "stone-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/tmp/work/export-sealed/chain.jsonl",
+        "tier": "sealed",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "3ef4468df6bf9b1d8c153abbd4847fa95943492873f355252c2b500d6318bc9f",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": {
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "sealed",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "tier is sealed"
+          ]
+        }
+      }
+    },
+    {
+      "case": "sealed",
+      "reader": "py-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/export-sealed/chain.jsonl",
+        "tier": "sealed",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "3ef4468df6bf9b1d8c153abbd4847fa95943492873f355252c2b500d6318bc9f"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "sealed",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "tier is sealed"
+          ]
+        }
+      }
+    },
+    {
+      "case": "sealed",
+      "reader": "py-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/export-sealed/chain.jsonl",
+        "tier": "sealed",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "3ef4468df6bf9b1d8c153abbd4847fa95943492873f355252c2b500d6318bc9f"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "sealed",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "tier is sealed"
+          ]
+        }
+      }
+    },
+    {
+      "case": "sealed",
+      "reader": "py-naive",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/export-sealed/chain.jsonl",
+        "tier": "sealed",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "3ef4468df6bf9b1d8c153abbd4847fa95943492873f355252c2b500d6318bc9f"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "sealed",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "tier is sealed"
+          ]
+        }
+      }
+    },
+    {
+      "case": "sealed",
+      "reader": "py-naive",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/export-sealed/chain.jsonl",
+        "tier": "sealed",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "3ef4468df6bf9b1d8c153abbd4847fa95943492873f355252c2b500d6318bc9f"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "sealed",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "tier is sealed"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:annotation-edit",
+      "reader": "stone-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/annotation-edit.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "annotation hash mismatch",
+          "firstBadIndex": 10,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "deadbeef",
+            "signer_role": "producer"
+          },
+          "identity": {
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "binding_only": false
+        },
+        "key_id_in_row": "deadbeef",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": false,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: annotation hash mismatch"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:annotation-edit",
+      "reader": "stone-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/tmp/work/tampered/annotation-edit.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "annotation hash mismatch",
+          "firstBadIndex": 10,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "deadbeef",
+            "signer_role": "producer"
+          },
+          "identity": {
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "binding_only": false
+        },
+        "key_id_in_row": "deadbeef",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": false,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: annotation hash mismatch"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:annotation-edit",
+      "reader": "py-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/annotation-edit.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "annotation hash mismatch",
+          "firstBadIndex": 10,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "deadbeef",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "deadbeef",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": false,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: annotation hash mismatch"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:annotation-edit",
+      "reader": "py-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/annotation-edit.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "annotation hash mismatch",
+          "firstBadIndex": 10,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "deadbeef",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "deadbeef",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": false,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: annotation hash mismatch"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:annotation-edit",
+      "reader": "py-naive",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/annotation-edit.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "annotation hash mismatch",
+          "firstBadIndex": 10,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "deadbeef",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "deadbeef",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": false,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: annotation hash mismatch"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:annotation-edit",
+      "reader": "py-naive",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/annotation-edit.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "annotation hash mismatch",
+          "firstBadIndex": 10,
+          "links": 11,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "deadbeef",
+            "signer_role": "producer"
+          },
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "deadbeef",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": false,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": true,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: annotation hash mismatch"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:append-after-sign-reseal",
+      "reader": "stone-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/append-after-sign-reseal.jsonl",
+        "tier": "open",
+        "rows": 12,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 12,
+          "tip": "a15b21cbd7028c487833545f73584ddf7e596ce785ec5074bfd78831859db4bc",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": {
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:append-after-sign-reseal",
+      "reader": "stone-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/tmp/work/tampered/append-after-sign-reseal.jsonl",
+        "tier": "open",
+        "rows": 12,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 12,
+          "tip": "a15b21cbd7028c487833545f73584ddf7e596ce785ec5074bfd78831859db4bc",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": {
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:append-after-sign-reseal",
+      "reader": "py-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/append-after-sign-reseal.jsonl",
+        "tier": "open",
+        "rows": 12,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 12,
+          "tip": "a15b21cbd7028c487833545f73584ddf7e596ce785ec5074bfd78831859db4bc"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:append-after-sign-reseal",
+      "reader": "py-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/append-after-sign-reseal.jsonl",
+        "tier": "open",
+        "rows": 12,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 12,
+          "tip": "a15b21cbd7028c487833545f73584ddf7e596ce785ec5074bfd78831859db4bc"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:append-after-sign-reseal",
+      "reader": "py-naive",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/append-after-sign-reseal.jsonl",
+        "tier": "open",
+        "rows": 12,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 12,
+          "tip": "a15b21cbd7028c487833545f73584ddf7e596ce785ec5074bfd78831859db4bc"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:append-after-sign-reseal",
+      "reader": "py-naive",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/append-after-sign-reseal.jsonl",
+        "tier": "open",
+        "rows": 12,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 12,
+          "tip": "a15b21cbd7028c487833545f73584ddf7e596ce785ec5074bfd78831859db4bc"
+        },
+        "sig": {
+          "ok": true,
+          "why": null,
+          "signer": {
+            "alg": "ed25519",
+            "key_id": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+            "signer_role": "producer"
+          },
+          "identity": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+          "binding_only": false
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:body-edit",
+      "reader": "stone-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/body-edit.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "hash mismatch",
+          "firstBadIndex": 2,
+          "links": 11,
+          "tip": "48674005779917e22625aa8eaf6c4e2af51fe91adb43dc393b7e8e89cd7b56c9",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:body-edit",
+      "reader": "stone-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/tmp/work/tampered/body-edit.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "hash mismatch",
+          "firstBadIndex": 2,
+          "links": 11,
+          "tip": "48674005779917e22625aa8eaf6c4e2af51fe91adb43dc393b7e8e89cd7b56c9",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:body-edit",
+      "reader": "py-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/body-edit.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "hash mismatch",
+          "firstBadIndex": 2,
+          "links": 11,
+          "tip": "48674005779917e22625aa8eaf6c4e2af51fe91adb43dc393b7e8e89cd7b56c9"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:body-edit",
+      "reader": "py-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/body-edit.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "hash mismatch",
+          "firstBadIndex": 2,
+          "links": 11,
+          "tip": "48674005779917e22625aa8eaf6c4e2af51fe91adb43dc393b7e8e89cd7b56c9"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:body-edit",
+      "reader": "py-naive",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/body-edit.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "hash mismatch",
+          "firstBadIndex": 2,
+          "links": 11,
+          "tip": "48674005779917e22625aa8eaf6c4e2af51fe91adb43dc393b7e8e89cd7b56c9"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:body-edit",
+      "reader": "py-naive",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/body-edit.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "hash mismatch",
+          "firstBadIndex": 2,
+          "links": 11,
+          "tip": "48674005779917e22625aa8eaf6c4e2af51fe91adb43dc393b7e8e89cd7b56c9"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:launder-reseal",
+      "reader": "stone-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/launder-reseal.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "2cf4085b0bdba63fcb007c44d29387dc5cf4d25e5dcb1ccd2f08647726d1d29d",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:launder-reseal",
+      "reader": "stone-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/tmp/work/tampered/launder-reseal.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "2cf4085b0bdba63fcb007c44d29387dc5cf4d25e5dcb1ccd2f08647726d1d29d",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:launder-reseal",
+      "reader": "py-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/launder-reseal.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "2cf4085b0bdba63fcb007c44d29387dc5cf4d25e5dcb1ccd2f08647726d1d29d"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:launder-reseal",
+      "reader": "py-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/launder-reseal.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "2cf4085b0bdba63fcb007c44d29387dc5cf4d25e5dcb1ccd2f08647726d1d29d"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:launder-reseal",
+      "reader": "py-naive",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/launder-reseal.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "2cf4085b0bdba63fcb007c44d29387dc5cf4d25e5dcb1ccd2f08647726d1d29d"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:launder-reseal",
+      "reader": "py-naive",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/launder-reseal.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 11,
+          "tip": "2cf4085b0bdba63fcb007c44d29387dc5cf4d25e5dcb1ccd2f08647726d1d29d"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:no-signature",
+      "reader": "stone-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/no-signature.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 10,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "no stone.sign row stapled",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": null,
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": null,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: no stone.sign row stapled",
+            "no signature row"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:no-signature",
+      "reader": "stone-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/tmp/work/tampered/no-signature.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 10,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "no stone.sign row stapled",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": null,
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": null,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: no stone.sign row stapled",
+            "no signature row"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:no-signature",
+      "reader": "py-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/no-signature.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 10,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": false,
+          "why": "no stone.sign row stapled",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": null,
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": null,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: no stone.sign row stapled",
+            "no signature row"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:no-signature",
+      "reader": "py-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/no-signature.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 10,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": false,
+          "why": "no stone.sign row stapled",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": null,
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": null,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: no stone.sign row stapled",
+            "no signature row"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:no-signature",
+      "reader": "py-naive",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/no-signature.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 10,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": false,
+          "why": "no stone.sign row stapled",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": null,
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": null,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: no stone.sign row stapled",
+            "no signature row"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:no-signature",
+      "reader": "py-naive",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/no-signature.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 10,
+          "tip": "fd3d2b561cf55a6c315c1ad50604d7779c2ce378f76bdc424b14b44ff82b0472"
+        },
+        "sig": {
+          "ok": false,
+          "why": "no stone.sign row stapled",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": null,
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": null,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: no stone.sign row stapled",
+            "no signature row"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:swap-rows",
+      "reader": "stone-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/swap-rows.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "hash mismatch",
+          "firstBadIndex": 2,
+          "links": 11,
+          "tip": "48674005779917e22625aa8eaf6c4e2af51fe91adb43dc393b7e8e89cd7b56c9",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:swap-rows",
+      "reader": "stone-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/tmp/work/tampered/swap-rows.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "hash mismatch",
+          "firstBadIndex": 2,
+          "links": 11,
+          "tip": "48674005779917e22625aa8eaf6c4e2af51fe91adb43dc393b7e8e89cd7b56c9",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:swap-rows",
+      "reader": "py-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/swap-rows.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "hash mismatch",
+          "firstBadIndex": 2,
+          "links": 11,
+          "tip": "48674005779917e22625aa8eaf6c4e2af51fe91adb43dc393b7e8e89cd7b56c9"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:swap-rows",
+      "reader": "py-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/swap-rows.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "hash mismatch",
+          "firstBadIndex": 2,
+          "links": 11,
+          "tip": "48674005779917e22625aa8eaf6c4e2af51fe91adb43dc393b7e8e89cd7b56c9"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:swap-rows",
+      "reader": "py-naive",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/swap-rows.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "hash mismatch",
+          "firstBadIndex": 2,
+          "links": 11,
+          "tip": "48674005779917e22625aa8eaf6c4e2af51fe91adb43dc393b7e8e89cd7b56c9"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:swap-rows",
+      "reader": "py-naive",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/swap-rows.jsonl",
+        "tier": "open",
+        "rows": 11,
+        "chain": {
+          "ok": false,
+          "why": "hash mismatch",
+          "firstBadIndex": 2,
+          "links": 11,
+          "tip": "48674005779917e22625aa8eaf6c4e2af51fe91adb43dc393b7e8e89cd7b56c9"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:truncate-raw",
+      "reader": "stone-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/truncate-raw.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": false,
+          "why": "annotation hash mismatch",
+          "firstBadIndex": 9,
+          "links": 10,
+          "tip": "a207d0e545989f0492ad18f406380fa4a7081ed95783ebbad13c83303b1535ea",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: annotation hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:truncate-raw",
+      "reader": "stone-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/tmp/work/tampered/truncate-raw.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": false,
+          "why": "annotation hash mismatch",
+          "firstBadIndex": 9,
+          "links": 10,
+          "tip": "a207d0e545989f0492ad18f406380fa4a7081ed95783ebbad13c83303b1535ea",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: annotation hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:truncate-raw",
+      "reader": "py-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/truncate-raw.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": false,
+          "why": "annotation hash mismatch",
+          "firstBadIndex": 9,
+          "links": 10,
+          "tip": "a207d0e545989f0492ad18f406380fa4a7081ed95783ebbad13c83303b1535ea"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: annotation hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:truncate-raw",
+      "reader": "py-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/truncate-raw.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": false,
+          "why": "annotation hash mismatch",
+          "firstBadIndex": 9,
+          "links": 10,
+          "tip": "a207d0e545989f0492ad18f406380fa4a7081ed95783ebbad13c83303b1535ea"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: annotation hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:truncate-raw",
+      "reader": "py-naive",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/truncate-raw.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": false,
+          "why": "annotation hash mismatch",
+          "firstBadIndex": 9,
+          "links": 10,
+          "tip": "a207d0e545989f0492ad18f406380fa4a7081ed95783ebbad13c83303b1535ea"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: annotation hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:truncate-raw",
+      "reader": "py-naive",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/truncate-raw.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": false,
+          "why": "annotation hash mismatch",
+          "firstBadIndex": 9,
+          "links": 10,
+          "tip": "a207d0e545989f0492ad18f406380fa4a7081ed95783ebbad13c83303b1535ea"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "chain broken: annotation hash mismatch",
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:truncate-reseal",
+      "reader": "stone-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/truncate-reseal.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 10,
+          "tip": "a207d0e545989f0492ad18f406380fa4a7081ed95783ebbad13c83303b1535ea",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:truncate-reseal",
+      "reader": "stone-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "stone-js",
+        "runtime": "node v24.21.0",
+        "chain_path": "/tmp/work/tampered/truncate-reseal.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 10,
+          "tip": "a207d0e545989f0492ad18f406380fa4a7081ed95783ebbad13c83303b1535ea",
+          "alg": "stone-v1",
+          "genesis": "STONE-GENESIS-1"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:truncate-reseal",
+      "reader": "py-js",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/truncate-reseal.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 10,
+          "tip": "a207d0e545989f0492ad18f406380fa4a7081ed95783ebbad13c83303b1535ea"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:truncate-reseal",
+      "reader": "py-js",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "js",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/truncate-reseal.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 10,
+          "tip": "a207d0e545989f0492ad18f406380fa4a7081ed95783ebbad13c83303b1535ea"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:truncate-reseal",
+      "reader": "py-naive",
+      "env": "host",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/home/proart/projects/zword/.scratch/q5-lab/tampered/truncate-reseal.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 10,
+          "tip": "a207d0e545989f0492ad18f406380fa4a7081ed95783ebbad13c83303b1535ea"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    },
+    {
+      "case": "tamper:truncate-reseal",
+      "reader": "py-naive",
+      "env": "sandbox",
+      "rc": 0,
+      "stderr": "",
+      "verdict": {
+        "reader": "python-independent",
+        "mode": "naive",
+        "runtime": "python 3.14.4",
+        "chain_path": "/tmp/work/tampered/truncate-reseal.jsonl",
+        "tier": "open",
+        "rows": 10,
+        "chain": {
+          "ok": true,
+          "why": null,
+          "firstBadIndex": null,
+          "links": 10,
+          "tip": "a207d0e545989f0492ad18f406380fa4a7081ed95783ebbad13c83303b1535ea"
+        },
+        "sig": {
+          "ok": false,
+          "why": "signed tip does not match the chain tip (post-signature chain edit)",
+          "signer": null,
+          "identity": null,
+          "binding_only": true
+        },
+        "key_id_in_row": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_fingerprint_from_file_bytes": "e076d736a807b773b5c2fdc4ac18bfcb9da3d07b0277b9a51f9dc737c762f50e",
+        "key_id_matches_fingerprint": true,
+        "keyring_size": 1,
+        "policy": {
+          "tier": "open",
+          "covers_tip": false,
+          "evidence": false,
+          "attributed": false,
+          "reasons": [
+            "signature not verified: signed tip does not match the chain tip (post-signature chain edit)",
+            "signature does not cover the chain tip"
+          ]
+        }
+      }
+    }
+  ]
+}

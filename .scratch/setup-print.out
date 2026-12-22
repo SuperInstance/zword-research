@@ -1,0 +1,10 @@
+zword-mcp setup (dry run: nothing is written)
+  server:      /home/proart/projects/zword/.scratch/zword-target/release/zword-mcp
+  store        /home/proart/zword/store (would be created)
+  import root  /home/proart/zword/samples (would be created)
+  tools        compact: 22 tools, 32 KB of tool descriptions in the client
+               compact is the default: callees, caller_args, callers, decompile, discover_tools, emulate_function, find_function, find_string, function_at, import_artifact, inspect_artifact, instructions_at, invoke_read_tool, invoke_tool, list_functions, list_store, metadata, read_class, read_decompilation, search_constants, search_instructions, xrefs. Discover specialists with discover_tools and call them with invoke_tool. For every direct tool rerun with --tools all (171 tools, 336 KB of tool descriptions in the client), or select groups with --tools core,apple, --tools core,bytecode, or --tools core,console.
+Claude Code: /home/proart/projects/zword/.scratch/.mcp.json: would add entry zword
+  Claude Code reads /home/proart/projects/zword/.scratch/.mcp.json in that project. For every project, run: claude mcp add --scope user zword -- /home/proart/projects/zword/.scratch/zword-target/release/zword-mcp --store /home/proart/zword/store --import-root /home/proart/zword/samples --tools compact
+Pi: /home/proart/.pi/agent/mcp.json: would add entry zword
+  Pi reads /home/proart/.pi/agent/mcp.json in every project and loads it at start-up (or after /reload). For one project only, add the same entry to .pi/mcp.json there; Pi reads a project's MCP servers after it is granted project trust. `pi mcp list` shows whether the server connected.

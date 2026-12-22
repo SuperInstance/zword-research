@@ -1,0 +1,93 @@
+import os, re, json, collections
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CLONES = ["upstream/zword", "upstream/nomodem"]
+DOCS = []
+for base, dirs, files in os.walk(os.path.join(ROOT, "docs")):
+    for f in files:
+        if f.endswith(".md"):
+            DOCS.append(os.path.join(base, f))
+
+by_base = {c: collections.defaultdict(list) for c in CLONES}
+rel_paths = {c: set() for c in CLONES}
+for c in CLONES:
+    croot = os.path.join(ROOT, c)
+    for base, dirs, files in os.walk(croot):
+        if "/.git" in base:
+            continue
+        for f in files:
+            rel = os.path.relpath(os.path.join(base, f), croot)
+            rel_paths[c].add(rel)
+            by_base[c][f].append(rel)
+
+PAT = re.compile(r"([.A-Za-z0-9_][A-Za-z0-9_./-]*\.(?:rs|c|h|S|py|toml|yml|yaml|md|txt|json|ld|cmake|sh|ts|mjs))(?::(\d+)(?:[-–](\d+))?)?")
+
+def preferred(doc):
+    rel = os.path.relpath(doc, ROOT)
+    if rel.startswith("docs/nomodem/"):
+        return ["upstream/nomodem"]
+    if rel.startswith("docs/zword/"):
+        return ["upstream/zword"]
+    return CLONES
+
+def resolve(path, clones):
+    for c in clones:
+        if path in rel_paths[c]:
+            return c, path
+    base = os.path.basename(path)
+    for c in clones:
+        cands = by_base[c].get(base, [])
+        if len(cands) == 1:
+            return c, cands[0]
+        if len(cands) > 1:
+            for rel in cands:
+                if rel.endswith(path):
+                    return c, rel
+            return ("AMBIGUOUS", base)
+    return (None, None)
+
+out = {}
+for doc in sorted(DOCS):
+    clones = preferred(doc)
+    text = open(doc, encoding="utf-8").read()
+    cites = PAT.findall(text)
+    stats = collections.Counter()
+    problems = []
+    for path, l1, l2 in cites:
+        if not l1:
+            stats["no_line"] += 1
+            continue
+        c, rel = resolve(path, clones)
+        if c is None:
+            stats["remote_or_unresolved"] += 1
+            continue
+        if c == "AMBIGUOUS":
+            stats["ambiguous"] += 1
+            problems.append(["AMBIGUOUS", path, l1])
+            continue
+        full = os.path.join(ROOT, c, rel)
+        try:
+            lines = open(full, encoding="utf-8", errors="replace").read().split("\n")
+        except Exception:
+            stats["unreadable"] += 1
+            problems.append(["UNREADABLE", path, l1])
+            continue
+        n = len(lines)
+        a = int(l1); b = int(l2) if l2 else a
+        if a < 1 or b > n:
+            stats["out_of_range"] += 1
+            problems.append(["OUT_OF_RANGE", f"{c}/{rel}", f"{l1}-{l2} (file has {n} lines)", lines[min(a, n) - 1].strip()[:80] if n else ""])
+            continue
+        stats["ok"] += 1
+    out[os.path.relpath(doc, ROOT)] = {"citations": len(cites), "stats": dict(stats), "problems": problems}
+
+totals = collections.Counter()
+for d, v in out.items():
+    for k, n in v["stats"].items():
+        totals[k] += n
+print("TOTALS", dict(totals))
+for d, v in out.items():
+    if v["problems"]:
+        print("\n==", d, v["stats"])
+        for p in v["problems"][:10]:
+            print("   ", p)

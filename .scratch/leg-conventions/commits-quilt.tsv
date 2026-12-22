@@ -1,0 +1,30 @@
+2026-11-26	1eaf45ec3b	ci: bump actions/checkout from 4 to 7 in the github-actions group (#44)
+2026-11-23	108909debe	version: unified 0.4.0 across all five packages (NOT published)
+2026-11-23	7a9452855b	publish prep: prepublishOnly builds, package READMEs and LICENSEs
+2026-11-23	ab1a84dc66	hygiene: license fields, range alignment, error contract pinned; rubygems workflow fixed
+2026-11-23	52c28dcc57	ci: hardening bundle — current actions, unmasked steps, node 22/24
+2026-11-23	7c654371f9	front door: one true install path, working examples, TUI bin fix
+2026-11-23	0ec22c31ee	ci: move to incredibuild-ubuntu-latest — incredibuild-runner retired Oct 19 (mapping from Yossi Eliaz, Incredibuild)
+2026-10-18	f58e9e0ee1	publish under a scope we own; give it a real dependency
+2026-10-15	33b5d810d4	deps: bump patch-and-minor group with 5 updates (#38)
+2026-10-05	85bcb1febd	Merge pull request #36 from SuperInstance/dependabot/npm_and_yarn/patch-and-minor-dfbf1c9dde
+2026-10-05	28981b7ea4	deps: bump the patch-and-minor group with 6 updates
+2026-09-29	4f2f30cc41	fix(license): ship the full Apache-2.0 text, not the short notice
+2026-09-29	05ec134fc5	Merge pull request #34 from SuperInstance/fix/quilt-33-typescript-downgrade
+2026-09-29	f3fbcbd8a4	fix: resolve install ERESOLVE on quilt — downgrade typescript ^7.0.2 → ^6.0.3
+2026-09-28	c9b5e9f6a3	Merge pull request #32 from SuperInstance/hooks-53/key-scan
+2026-09-28	5bec4da37d	seed: fail-closed credential key-scan pre-commit (fleet-hooks, wave 53)
+2026-09-28	8072f34689	Merge pull request #31 from SuperInstance/dependabot/npm_and_yarn/major-b7ceb5d816
+2026-09-28	8a2097614d	deps: bump typescript in the major group across 1 directory
+2026-09-28	f454597dc4	Merge pull request #30 from SuperInstance/dependabot/npm_and_yarn/patch-and-minor-7cf30c4023
+2026-09-28	5f7fb96645	deps: bump the patch-and-minor group with 7 updates
+2026-09-26	2438d94d7b	examples: play-test fixes — listener condition edge-firing, io cells replaced by program actions where effects were silently dropped (engine patches landed upstream via classes 10-12)
+2026-09-25	c89a12877b	Merge pull request #29 from SuperInstance/effectful-deps-version-key
+2026-09-25	0ccb514639	playtest class 12 (welded): read-set state version in the effectful cache key
+2026-09-25	6892ab4946	Merge pull request #27 from SuperInstance/playtest-gold-r2
+2026-09-25	7fad2839fa	Merge pull request #28 from SuperInstance/playtest-classes-10-11
+2026-09-25	8fb4225da3	playtest classes 10-11: input-aware memo key (callKey) + context-bound program runtime
+2026-09-24	2076e447df	docs(core): cite z.ai patch-9 symptom statement in prev-source comment
+2026-09-24	a601c7d9b3	fix(core): loud failures for listener wiring and condition typos (playtest class 9)
+2026-09-24	f3578cb55c	fix(core): forward schema fields on ai cells to the provider (playtest class 8)
+2026-09-24	9e5867be29	fix(core): invalidate program/router caches on propagate (playtest class 7)

@@ -1,0 +1,3 @@
+{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"q5-probe","version":"0.1"}}}
+{"jsonrpc":"2.0","method":"notifications/initialized"}
+{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"read_decompilation","arguments":{"binary_id":"5f38b5ed469e7b3c11ab75230de360651268d983260b5c9cea36f81a5a8ed842","address":"0xf4000","artifact_id":"5b8fb6519382c2a23560fa0383bdb15b1ff573fb83f73639f47e4553f753363e","limit":4}}}

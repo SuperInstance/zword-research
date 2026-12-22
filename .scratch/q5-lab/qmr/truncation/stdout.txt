@@ -1,0 +1,19 @@
+TAG 432488  node v24.21.0
+HMAC original  lines=3 ok=true count=3 tip=da2caa6b36fd
+HMAC trunc2          lines=2 ok=true error=- at_seq=- count=2 DETECTED=false tip_is_original=false
+HMAC trunc1          lines=1 ok=true error=- at_seq=- count=1 DETECTED=false tip_is_original=false
+HMAC empty           lines=0 ok=true error=- at_seq=- count=0 DETECTED=false tip_is_original=false
+HMAC middle_removed  lines=2 ok=false error=E_SEQ_MISMATCH at_seq=2 count=undefined DETECTED=true tip_is_original=false
+HMAC head_removed    lines=2 ok=false error=E_SEQ_MISMATCH at_seq=1 count=undefined DETECTED=true tip_is_original=false
+HMAC fork         append_ok=true verify_ok=true DETECTED=false tip_differs=true
+HMAC live_shrink  before_count=3 after_count=2 after_ok=true server_noticed=false
+HMAC outsider     full=E_BAD_SIGNATURE@1 trunc2=E_BAD_SIGNATURE@1 identical=true
+ED   original  ok=true count=3 tip=da2caa6b36fd attributed=3
+ED   trunc2          lines=2 ok=true error=- at_seq=- count=2 DETECTED=false attributed_rows=2
+ED   trunc1          lines=1 ok=true error=- at_seq=- count=1 DETECTED=false attributed_rows=1
+ED   empty           lines=0 ok=true error=- at_seq=- count=0 DETECTED=false attributed_rows=0
+ED   middle_removed  lines=2 ok=false error=E_SEQ_MISMATCH at_seq=2 count=undefined DETECTED=true attributed_rows=-
+ED   head_removed    lines=2 ok=false error=E_SEQ_MISMATCH at_seq=1 count=undefined DETECTED=true attributed_rows=-
+ED   fork          append_ok=true verify_ok=true DETECTED=false attributed_rows=3
+ANCHOR verify_keys=["ok","dialect","count","tip"] read_tip=true
+ANCHOR tool_hits=[{"tool":"verify_chain","word":"tip"}]

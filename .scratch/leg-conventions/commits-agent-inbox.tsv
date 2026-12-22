@@ -1,0 +1,30 @@
+2026-12-21	f9003acddb	book: thor seat-b gemma-test-improve-perf DONE
+2026-12-21	e912793375	book: thor seat-b gemma-test-improve-perf heartbeat 6
+2026-12-21	a147cbd810	thor: gemma-test-improve-eval heartbeat 04:00Z
+2026-12-21	8492587716	pm-ar heartbeat: llama E2 live; llama bracket window
+2026-12-20	86df4510f3	heartbeat 5 gemma-test-improve-perf (seat b): variant blocks done, quant arm gated, check-by 2026-12-21 06:00Z
+2026-12-20	700e09b9b8	book: thor gpu neon-brass-wide (wave 1 heartbeat)
+2026-12-20	287f63c7bf	pm-ar-bracket heartbeat: qwen bracket live 19:02Z
+2026-12-20	d440042bc4	heartbeat 4 gemma-test-improve-perf (seat b): corrected llama blocks progressing, check-by 2026-12-21 00:00Z
+2026-12-20	dcaed7c67b	thor: gemma-test-improve-eval heartbeat 16:00Z
+2026-12-20	79ce2f8a01	neon-brass-league-r2 DONE: round 2 complete, 198 matches verified, published @bf5d56c
+2026-12-20	0bb3cdc91b	pm-ar: heartbeat rebook E2 + book league bracket window
+2026-12-20	88fe46e3f5	schedule: pm-ar-e2 window booking (E2 A/B after round-2 phase 4)
+2026-12-20	a10a08a2ff	schedule: thor-tank-ladder round 4 DONE (666 matches, nemotron +274, coverage 12/12)
+2026-12-20	731458143c	heartbeat gemma-test-improve-perf 13:08Z, check-by 18:00Z
+2026-12-20	4aba2fd021	schedule: thor-tank-ladder round-4 heartbeat 12:15Z, check-by 15:00Z
+2026-12-20	0d18186242	heartbeat gemma-test-improve-eval 09:36Z
+2026-12-20	68bf9208a9	book: thor heartbeat neon-brass-league-r2
+2026-12-20	582d276fa6	thor-tank-ladder: round4 heartbeat
+2026-12-20	7c1b4fa29c	thor-tank-ladder: book round 4
+2026-12-20	41533442ed	DONE: thor-tank-ladder round 3 (actuals)
+2026-12-20	02eea2b49f	heartbeat: thor-tank-ladder round 3 run starting
+2026-12-20	0bb3510b1f	heartbeat: thor-tank-ladder round 3 (4 candidates verified, 3 seats running)
+2026-12-20	2438f7a39d	rebook: thor thor-tank-ladder round 3 heartbeat
+2026-12-20	18c46a6b50	schedule: neon-brass-1b DONE (slice 1b landed; timers remain as standing light load)
+2026-12-20	c898222df5	book: thor-tank-ladder slice-1b secret write DONE
+2026-12-20	2173412a41	book: thor box thor-tank-ladder slice-1b secret-file write
+2026-12-20	5ca0999c2e	book: thor box neon-brass-1b
+2026-12-20	f387f000a5	book: thor coder+ollama+mcode thor-tank-ladder round 3
+2026-12-20	dc1d769256	book: thor gpu gemma-test-improve-redteam DONE
+2026-12-20	2af5ecc7d9	book: thor heartbeat neon-brass-league-r2

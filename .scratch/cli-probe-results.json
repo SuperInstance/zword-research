@@ -1,0 +1,399 @@
+[
+  {
+    "label": "version",
+    "cmd": "--version",
+    "wall_s": 0.003,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 60,
+    "stderr_bytes": 0,
+    "mode": "plain",
+    "output_preview": "zword 0.2.3 (commit 1d2f55fbc66b, x86_64-unknown-linux-gnu)\n"
+  },
+  {
+    "label": "help",
+    "cmd": "--help",
+    "wall_s": 0.006,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 19143,
+    "stderr_bytes": 0,
+    "mode": "plain",
+    "output_preview": "Fast, low-resource reverse engineering for agents: inspect, find, decompile and cross-reference binaries\n\nUsage: zword <COMMAND>\n\nCommands:\n  inspect                         Inspect an artifact or list archive members without extracting them\n  i64-inspect                     Inspect read-only IDA database functions, names, types, records, ranges, or flags\n  dyld-image                      Inspect Mach-O metadata at one dyld cache image index\n  dyld-select                     Pin a dyld cache image and its verified companions for native analysis\n  dyld-cache                      Ask about a dyl"
+  },
+  {
+    "label": "inspect /bin/ls",
+    "cmd": "inspect /bin/ls",
+    "wall_s": 0.003,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 790,
+    "stderr_bytes": 0,
+    "mode": "json",
+    "json_top_keys": [
+      "image",
+      "kind",
+      "path",
+      "segments_page",
+      "size"
+    ],
+    "json_preview": "{\n  \"image\": {\n    \"architecture\": \"x86_64\",\n    \"entry\": \"0x107fe0\",\n    \"format\": \"elf\",\n    \"segments\": [\n      {\n        \"address\": \"0x0\",\n        \"executable\": false,\n        \"file_offset\": 0,\n        \"file_size\": 987344,\n        \"memory_size\": 987344,\n        \"name\": \"LOAD_2\",\n        \"readable\": true,\n        \"writable\": false\n      },\n      {\n        \"address\": \"0xf2000\",\n        \"executable\": true,\n        \"file_offset\": 991232,\n        \"file_size\": 4945597,\n        \"memory_size\": 4945597,\n        \"name\": \"LOAD_3\",\n        \"readable\": true,\n        \"writable\": false\n      },\n      {\n        \"address\": \"0x5aa000\",\n        \"executable\": false,\n        \"file_offset\": 5939200,\n        \"file_size\": 3924768,\n        \"memory_size\": 3924768,\n        \"name\": \"LOAD_4\",\n        \"readable\": true,\n        \"writable\": false\n      },\n      {\n        \"address\": \"0x9696d0\",\n        \"executable\": false,\n        \"file_offset\": 9864912,\n        \"file_size\": 1484872,\n        \"memory_size\": 1485920,\n        \"name\": \"LOAD_5\",\n        \"readable\": true,\n        \"writable\": true\n      }\n    ]\n  },\n  \"kind\": \"elf\",\n  \"path\": \"/bin/ls\",\n  \"segments_page\": {\n    \"next_offset\": null,\n    \"offset\": 0,\n "
+  },
+  {
+    "label": "find-function /bin/ls main",
+    "cmd": "find-function /bin/ls main --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.235,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 1287,
+    "stderr_bytes": 0,
+    "mode": "json",
+    "json_top_keys": [
+      "binary_id",
+      "detail",
+      "inferred",
+      "match",
+      "matches",
+      "next",
+      "partial",
+      "partial_reasons",
+      "status",
+      "total"
+    ],
+    "json_preview": "{\n  \"binary_id\": \"48893b0fb21436b54619db80486e83ef39dfccaf1aefe83dfa00c02d6146e8c0\",\n  \"detail\": \"brief\",\n  \"inferred\": [\n    \"decompilable\",\n    \"pointee.kind\",\n    \"pointee.to\"\n  ],\n  \"match\": \"exact\",\n  \"matches\": [\n    {\n      \"address\": \"0x1d0480\",\n      \"confidence\": \"unwind_table\",\n      \"decompilable\": true,\n      \"kind\": \"function\",\n      \"name\": \"main\",\n      \"name_confidence\": \"inferred\",\n      \"name_inferred_from\": \"first argument of the entry point's call to __libc_start_main\",\n      \"section\": \".text\"\n    }\n  ],\n  \"next\": \"Pass the address or name of a row with decompilable true to decompile, xrefs, callers, or callees.\",\n  \"partial\": [\n    \"function_index\"\n  ],\n  \"partial_reasons\": {\n    \"function_index\": {\n      \"reasons\": [\n        {\n          \"reason\": \"warning\",\n          \"warning\": \"control flow has unresolved successors\"\n        },\n        {\n          \"reason\": \"warning\",\n          \"warning\": \"direct call target is outside executable mappings or unrepresentable\"\n        },\n        {\n          \"reason\": \"warning\",\n          \"warning\": \"indirect calls have unresolved targets\"\n        },\n        {\n          \"reason\": \"warning\",\n          \"warning\": \"instruction ov"
+  },
+  {
+    "label": "decompile /bin/ls main --text",
+    "cmd": "decompile /bin/ls main --text --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.202,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 254,
+    "stderr_bytes": 0,
+    "mode": "text",
+    "output_line_count": 5,
+    "output_preview": [
+      "// assumes: sysv_amd64 at 1 call with inferred arguments; saves of rbp not shown",
+      "// name: main (inferred)",
+      "uint64_t sub_1d0480(uint32_t rdi, uint64_t rsi) {",
+      "    return sub_17e1dc(0x1c31a2, (int32_t)rdi, rsi, 0) /* arguments inferred */; /* tail call */",
+      "}"
+    ]
+  },
+  {
+    "label": "decompile /bin/ls 0x107fe0 --text",
+    "cmd": "decompile /bin/ls 0x107fe0 --text --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.21,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 455,
+    "stderr_bytes": 0,
+    "mode": "text",
+    "output_line_count": 10,
+    "output_preview": [
+      "// assumes: sysv_amd64 at 1 call with inferred arguments",
+      "uint64_t sub_107fe0(uint64_t rdi, uint64_t rsi, void (*)(void) rdx) {",
+      "    uint64_t v1 = ((rsp + 8) & 0xfffffffffffffff0) - 8;",
+      "    uint64_t v2 = *(uint64_t*)rsp;",
+      "    *(uint64_t*)v1 = rax;",
+      "    *(uint64_t*)(((rsp + 8) & 0xfffffffffffffff0) - 0x10) = v1;",
+      "    __libc_start_main(0x1d0480, v2, rsp + 8, 0, 0, rdx /* , more arguments unknown */);",
+      "    __x86_system_halt();"
+    ]
+  },
+  {
+    "label": "callers /bin/ls main",
+    "cmd": "callers /bin/ls main --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.131,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 688,
+    "stderr_bytes": 0,
+    "mode": "json",
+    "json_top_keys": [
+      "binary_id",
+      "callers",
+      "detail",
+      "inferred",
+      "note",
+      "partial",
+      "partial_reasons",
+      "status",
+      "subject",
+      "total"
+    ],
+    "json_preview": "{\n  \"binary_id\": \"48893b0fb21436b54619db80486e83ef39dfccaf1aefe83dfa00c02d6146e8c0\",\n  \"callers\": [],\n  \"detail\": \"brief\",\n  \"inferred\": [\n    \"callers\"\n  ],\n  \"note\": \"No direct call, jump, or conditional branch to the entry was found, and none through a named import slot. Transfers through registers, virtual tables, and jump tables are not covered, so this is not evidence of no caller or callee.\",\n  \"partial\": [\n    \"reference_index\"\n  ],\n  \"partial_reasons\": {\n    \"reference_index\": {\n      \"reasons\": [\n        {\n          \"reason\": \"function_index_partial\"\n        }\n      ],\n      \"state\": \"incomplete\"\n    }\n  },\n  \"status\": \"partial\",\n  \"subject\": {\n    \"function\": {\n      \"address\": \"0x1d0480\",\n      \"name\": \"main\",\n      \"name_inferred_from\": \"first argument of the entry point's call to __libc_start_main\"\n    }\n  },\n  \"total\": 0\n}"
+  },
+  {
+    "label": "find-string /bin/ls Usage:",
+    "cmd": "find-string /bin/ls Usage: --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.134,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 808,
+    "stderr_bytes": 0,
+    "mode": "json",
+    "json_top_keys": [
+      "binary_id",
+      "detail",
+      "inferred",
+      "partial",
+      "partial_reasons",
+      "status",
+      "strings",
+      "total"
+    ],
+    "json_preview": "{\n  \"binary_id\": \"48893b0fb21436b54619db80486e83ef39dfccaf1aefe83dfa00c02d6146e8c0\",\n  \"detail\": \"brief\",\n  \"inferred\": [\n    \"strings.functions\"\n  ],\n  \"partial\": [\n    \"reference_index\"\n  ],\n  \"partial_reasons\": {\n    \"reference_index\": {\n      \"reasons\": [\n        {\n          \"reason\": \"function_index_partial\"\n        }\n      ],\n      \"state\": \"incomplete\"\n    }\n  },\n  \"status\": \"partial\",\n  \"strings\": [\n    {\n      \"address\": \"0x5ab90f\",\n      \"functions\": [],\n      \"references_total\": 0,\n      \"text\": \"Usage:\"\n    },\n    {\n      \"address\": \"0x5ab978\",\n      \"functions\": [],\n      \"references_total\": 0,\n      \"text\": \"Usage:\"\n    },\n    {\n      \"address\": \"0x5d7d0b\",\n      \"functions\": [],\n      \"references_total\": 0,\n      \"text\": \" (multi-call binary)\\n\\nUsage: \"\n    },\n    {\n      \"address\": \"0x7e0b25\",\n      \"evidence\": \"reference_anchored\",\n      \"extent\": \"next_reference\",\n      \"functions\": [\n        {\n          \"address\": \"0x540fb3\",\n          \"confidence\": \"unwind_table\",\n          \"end\": \"0x5428ec\",\n          \"extent\": \"next_start\"\n        }\n      ],\n      \"inside_longer_run\": true,\n      \"references_total\": 2,\n      \"text\": \"Usage:\"\n    }\n  ],\n  \"total\": 4\n}"
+  },
+  {
+    "label": "inspect /bin/bash",
+    "cmd": "inspect /bin/bash",
+    "wall_s": 0.003,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 784,
+    "stderr_bytes": 0,
+    "mode": "json",
+    "json_top_keys": [
+      "image",
+      "kind",
+      "path",
+      "segments_page",
+      "size"
+    ],
+    "json_preview": "{\n  \"image\": {\n    \"architecture\": \"x86_64\",\n    \"entry\": \"0x35210\",\n    \"format\": \"elf\",\n    \"segments\": [\n      {\n        \"address\": \"0x0\",\n        \"executable\": false,\n        \"file_offset\": 0,\n        \"file_size\": 199208,\n        \"memory_size\": 199208,\n        \"name\": \"LOAD_2\",\n        \"readable\": true,\n        \"writable\": false\n      },\n      {\n        \"address\": \"0x31000\",\n        \"executable\": true,\n        \"file_offset\": 200704,\n        \"file_size\": 1059233,\n        \"memory_size\": 1059233,\n        \"name\": \"LOAD_3\",\n        \"readable\": true,\n        \"writable\": false\n      },\n      {\n        \"address\": \"0x134000\",\n        \"executable\": false,\n        \"file_offset\": 1261568,\n        \"file_size\": 225092,\n        \"memory_size\": 225092,\n        \"name\": \"LOAD_4\",\n        \"readable\": true,\n        \"writable\": false\n      },\n      {\n        \"address\": \"0x16b8f0\",\n        \"executable\": false,\n        \"file_offset\": 1489136,\n        \"file_size\": 49048,\n        \"memory_size\": 96064,\n        \"name\": \"LOAD_5\",\n        \"readable\": true,\n        \"writable\": true\n      }\n    ]\n  },\n  \"kind\": \"elf\",\n  \"path\": \"/bin/bash\",\n  \"segments_page\": {\n    \"next_offset\": null,\n    \"offset\": 0,\n    \"t"
+  },
+  {
+    "label": "find-function /bin/bash maybe_make_export_env",
+    "cmd": "find-function /bin/bash maybe_make_export_env --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.08,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 1022,
+    "stderr_bytes": 0,
+    "mode": "json",
+    "json_top_keys": [
+      "binary_id",
+      "detail",
+      "inferred",
+      "match",
+      "matches",
+      "next",
+      "partial",
+      "partial_reasons",
+      "status",
+      "total"
+    ],
+    "json_preview": "{\n  \"binary_id\": \"3efccc187bafa75ff1e37d246270ab3e7aa559f242c7a52bf3ec2a1b5450bdbd\",\n  \"detail\": \"brief\",\n  \"inferred\": [\n    \"decompilable\",\n    \"pointee.kind\",\n    \"pointee.to\"\n  ],\n  \"match\": \"exact\",\n  \"matches\": [\n    {\n      \"address\": \"0x5bf30\",\n      \"confidence\": \"symbol_table\",\n      \"decompilable\": true,\n      \"kind\": \"function\",\n      \"name\": \"maybe_make_export_env\",\n      \"named_by\": [\n        \"symbol\"\n      ],\n      \"section\": \".text\"\n    }\n  ],\n  \"next\": \"Pass the address or name of a row with decompilable true to decompile, xrefs, callers, or callees.\",\n  \"partial\": [\n    \"function_index\"\n  ],\n  \"partial_reasons\": {\n    \"function_index\": {\n      \"reasons\": [\n        {\n          \"reason\": \"warning\",\n          \"warning\": \"control flow has unresolved successors\"\n        },\n        {\n          \"reason\": \"warning\",\n          \"warning\": \"indirect calls have unresolved targets\"\n        },\n        {\n          \"reason\": \"warning\",\n          \"warning\": \"undecoded gaps that decode as code were decoded speculatively\"\n        },\n        {\n          \"bytes\": 58433,\n          \"reason\": \"unreached_executable_bytes\",\n          \"why\": \"no decoded control flow, symbol or table reaches"
+  },
+  {
+    "label": "decompile /bin/bash maybe_make_export_env --text",
+    "cmd": "decompile /bin/bash maybe_make_export_env --text --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.076,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 337,
+    "stderr_bytes": 0,
+    "mode": "text",
+    "output_line_count": 6,
+    "output_preview": [
+      "// assumes: sysv_amd64 at 1 call with inferred arguments",
+      "uint64_t maybe_make_export_env(uint64_t rdi, uint64_t rsi, uint64_t rdx, uint64_t rcx) {",
+      "    uint32_t v1 = *(uint32_t*)&array_needs_making /* 0x16f474 */;",
+      "    if (v1 == 0) return v1;",
+      "    return sub_6d3e0(rdi, /*?*/ rsi, /*?*/ rdx, rcx) /* arguments inferred */; /* tail call */",
+      "}"
+    ]
+  },
+  {
+    "label": "decompile /bin/bash 0x35210 --text",
+    "cmd": "decompile /bin/bash 0x35210 --text --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.071,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 461,
+    "stderr_bytes": 0,
+    "mode": "text",
+    "output_line_count": 10,
+    "output_preview": [
+      "// assumes: sysv_amd64 at 1 call with inferred arguments",
+      "uint64_t _start(uint64_t rdi, uint64_t rsi, void (*)(void) rdx) {",
+      "    uint64_t v1 = ((rsp + 8) & 0xfffffffffffffff0) - 8;",
+      "    uint64_t v2 = *(uint64_t*)rsp;",
+      "    *(uint64_t*)v1 = rax;",
+      "    *(uint64_t*)(((rsp + 8) & 0xfffffffffffffff0) - 0x10) = v1;",
+      "    __libc_start_main(main /* 0x33700 */, v2, rsp + 8, 0, 0, rdx /* , more arguments unknown */);",
+      "    __x86_system_halt();"
+    ]
+  },
+  {
+    "label": "callers /bin/bash maybe_make_export_env",
+    "cmd": "callers /bin/bash maybe_make_export_env --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.03,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 619,
+    "stderr_bytes": 0,
+    "mode": "json",
+    "json_top_keys": [
+      "binary_id",
+      "callers",
+      "detail",
+      "inferred",
+      "note",
+      "partial",
+      "partial_reasons",
+      "status",
+      "subject",
+      "total"
+    ],
+    "json_preview": "{\n  \"binary_id\": \"3efccc187bafa75ff1e37d246270ab3e7aa559f242c7a52bf3ec2a1b5450bdbd\",\n  \"callers\": [],\n  \"detail\": \"brief\",\n  \"inferred\": [\n    \"callers\"\n  ],\n  \"note\": \"No direct call, jump, or conditional branch to the entry was found, and none through a named import slot. Transfers through registers, virtual tables, and jump tables are not covered, so this is not evidence of no caller or callee.\",\n  \"partial\": [\n    \"reference_index\"\n  ],\n  \"partial_reasons\": {\n    \"reference_index\": {\n      \"reasons\": [\n        {\n          \"reason\": \"function_index_partial\"\n        }\n      ],\n      \"state\": \"incomplete\"\n    }\n  },\n  \"status\": \"partial\",\n  \"subject\": {\n    \"function\": {\n      \"address\": \"0x5bf30\",\n      \"name\": \"maybe_make_export_env\"\n    }\n  },\n  \"total\": 0\n}"
+  },
+  {
+    "label": "find-string /bin/bash usage:",
+    "cmd": "find-string /bin/bash usage: --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.03,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 519,
+    "stderr_bytes": 0,
+    "mode": "json",
+    "json_top_keys": [
+      "binary_id",
+      "detail",
+      "inferred",
+      "partial",
+      "partial_reasons",
+      "status",
+      "strings",
+      "total"
+    ],
+    "json_preview": "{\n  \"binary_id\": \"3efccc187bafa75ff1e37d246270ab3e7aa559f242c7a52bf3ec2a1b5450bdbd\",\n  \"detail\": \"brief\",\n  \"inferred\": [\n    \"strings.functions\"\n  ],\n  \"partial\": [\n    \"reference_index\"\n  ],\n  \"partial_reasons\": {\n    \"reference_index\": {\n      \"reasons\": [\n        {\n          \"reason\": \"function_index_partial\"\n        }\n      ],\n      \"state\": \"incomplete\"\n    }\n  },\n  \"status\": \"partial\",\n  \"strings\": [\n    {\n      \"address\": \"0x1362ea\",\n      \"functions\": [\n        {\n          \"address\": \"0xc4f00\",\n          \"confidence\": \"symbol_table\",\n          \"end\": \"0xc4f93\",\n          \"extent\": \"declared\",\n          \"name\": \"builtin_usage\",\n          \"sites\": [\n            \"0xc4f67\"\n          ]\n        }\n      ],\n      \"references_total\": 1,\n      \"text\": \"%s: usage: \"\n    }\n  ],\n  \"total\": 1\n}"
+  },
+  {
+    "label": "inspect /usr/bin/python3",
+    "cmd": "inspect /usr/bin/python3",
+    "wall_s": 0.003,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 803,
+    "stderr_bytes": 0,
+    "mode": "json",
+    "json_top_keys": [
+      "image",
+      "kind",
+      "path",
+      "segments_page",
+      "size"
+    ],
+    "json_preview": "{\n  \"image\": {\n    \"architecture\": \"x86_64\",\n    \"entry\": \"0x672c20\",\n    \"format\": \"elf\",\n    \"segments\": [\n      {\n        \"address\": \"0x400000\",\n        \"executable\": false,\n        \"file_offset\": 0,\n        \"file_size\": 136272,\n        \"memory_size\": 136272,\n        \"name\": \"LOAD_2\",\n        \"readable\": true,\n        \"writable\": false\n      },\n      {\n        \"address\": \"0x422000\",\n        \"executable\": true,\n        \"file_offset\": 139264,\n        \"file_size\": 3690497,\n        \"memory_size\": 3690497,\n        \"name\": \"LOAD_3\",\n        \"readable\": true,\n        \"writable\": false\n      },\n      {\n        \"address\": \"0x7a8000\",\n        \"executable\": false,\n        \"file_offset\": 3833856,\n        \"file_size\": 3005392,\n        \"memory_size\": 3005392,\n        \"name\": \"LOAD_4\",\n        \"readable\": true,\n        \"writable\": false\n      },\n      {\n        \"address\": \"0xa86db8\",\n        \"executable\": false,\n        \"file_offset\": 6839736,\n        \"file_size\": 634320,\n        \"memory_size\": 1101464,\n        \"name\": \"LOAD_5\",\n        \"readable\": true,\n        \"writable\": true\n      }\n    ]\n  },\n  \"kind\": \"elf\",\n  \"path\": \"/usr/bin/python3\",\n  \"segments_page\": {\n    \"next_offset\": null,\n    "
+  },
+  {
+    "label": "find-function /usr/bin/python3 PyUnicode_EncodeFSDefault",
+    "cmd": "find-function /usr/bin/python3 PyUnicode_EncodeFSDefault --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.224,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 1027,
+    "stderr_bytes": 0,
+    "mode": "json",
+    "json_top_keys": [
+      "binary_id",
+      "detail",
+      "inferred",
+      "match",
+      "matches",
+      "next",
+      "partial",
+      "partial_reasons",
+      "status",
+      "total"
+    ],
+    "json_preview": "{\n  \"binary_id\": \"52e0a13e60a981d8c4b6478be2ba5176f69da07948a056bf49cf6f077e30cb41\",\n  \"detail\": \"brief\",\n  \"inferred\": [\n    \"decompilable\",\n    \"pointee.kind\",\n    \"pointee.to\"\n  ],\n  \"match\": \"exact\",\n  \"matches\": [\n    {\n      \"address\": \"0x5f2a20\",\n      \"confidence\": \"symbol_table\",\n      \"decompilable\": true,\n      \"kind\": \"function\",\n      \"name\": \"PyUnicode_EncodeFSDefault\",\n      \"named_by\": [\n        \"symbol\"\n      ],\n      \"section\": \".text\"\n    }\n  ],\n  \"next\": \"Pass the address or name of a row with decompilable true to decompile, xrefs, callers, or callees.\",\n  \"partial\": [\n    \"function_index\"\n  ],\n  \"partial_reasons\": {\n    \"function_index\": {\n      \"reasons\": [\n        {\n          \"reason\": \"warning\",\n          \"warning\": \"control flow has unresolved successors\"\n        },\n        {\n          \"reason\": \"warning\",\n          \"warning\": \"indirect calls have unresolved targets\"\n        },\n        {\n          \"reason\": \"warning\",\n          \"warning\": \"undecoded gaps that decode as code were decoded speculatively\"\n        },\n        {\n          \"bytes\": 65478,\n          \"reason\": \"unreached_executable_bytes\",\n          \"why\": \"no decoded control flow, symbol or table re"
+  },
+  {
+    "label": "decompile /usr/bin/python3 PyUnicode_EncodeFSDefault --text",
+    "cmd": "decompile /usr/bin/python3 PyUnicode_EncodeFSDefault --text --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.358,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 964,
+    "stderr_bytes": 0,
+    "mode": "text",
+    "output_line_count": 22,
+    "output_preview": [
+      "struct s_5f2a20_1 {",
+      "    uint8_t pad_0[0x1fa0];",
+      "    uint64_t field_1fa0;",
+      "    uint8_t pad_1fa8[0xe28];",
+      "    uint64_t field_2dd0;",
+      "    uint32_t field_2dd8;",
+      "    uint8_t pad_2ddc[4];",
+      "    uint64_t field_2de0;"
+    ]
+  },
+  {
+    "label": "decompile /usr/bin/python3 0x672c20 --text",
+    "cmd": "decompile /usr/bin/python3 0x672c20 --text --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.319,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 443,
+    "stderr_bytes": 0,
+    "mode": "text",
+    "output_line_count": 10,
+    "output_preview": [
+      "// assumes: sysv_amd64 at 1 call with inferred arguments",
+      "int _start(uint64_t rdi, uint64_t rsi, void (*)(void) rdx) {",
+      "    uint64_t v1 = ((rsp + 8) & 0xfffffffffffffff0) - 8;",
+      "    uint64_t v2 = *(uint64_t*)rsp;",
+      "    *(uint64_t*)v1 = rax;",
+      "    *(uint64_t*)(((rsp + 8) & 0xfffffffffffffff0) - 0x10) = v1;",
+      "    uint64_t v3 = __libc_start_main(0x673830, v2, rsp + 8, 0, 0, rdx /* , more arguments unknown */);",
+      "    __x86_system_halt();"
+    ]
+  },
+  {
+    "label": "callers /usr/bin/python3 PyUnicode_EncodeFSDefault",
+    "cmd": "callers /usr/bin/python3 PyUnicode_EncodeFSDefault --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.185,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 1116,
+    "stderr_bytes": 0,
+    "mode": "json",
+    "json_top_keys": [
+      "binary_id",
+      "callers",
+      "detail",
+      "inferred",
+      "partial",
+      "partial_reasons",
+      "status",
+      "subject",
+      "total"
+    ],
+    "json_preview": "{\n  \"binary_id\": \"52e0a13e60a981d8c4b6478be2ba5176f69da07948a056bf49cf6f077e30cb41\",\n  \"callers\": [\n    {\n      \"address\": \"0x475f91\",\n      \"call_sites\": [\n        \"0x476102\"\n      ],\n      \"fragment_of\": {\n        \"address\": \"0x6ed490\",\n        \"basis\": \"single_branching_function\"\n      },\n      \"via\": \"call\"\n    },\n    {\n      \"address\": \"0x4b27a5\",\n      \"call_sites\": [\n        \"0x4b2834\"\n      ],\n      \"via\": \"call\"\n    },\n    {\n      \"address\": \"0x4b347e\",\n      \"call_sites\": [\n        \"0x4b34c0\"\n      ],\n      \"via\": \"call\"\n    },\n    {\n      \"address\": \"0x500099\",\n      \"call_sites\": [\n        \"0x5000ab\"\n      ],\n      \"name\": \"_Py_stat\",\n      \"via\": \"call\"\n    },\n    {\n      \"address\": \"0x6cbee0\",\n      \"call_sites\": [\n        \"0x6cbfee\"\n      ],\n      \"via\": \"call\"\n    },\n    {\n      \"address\": \"0x6ce9b0\",\n      \"call_sites\": [\n        \"0x6ceb67\"\n      ],\n      \"via\": \"call\"\n    },\n    {\n      \"address\": \"0x6d5000\",\n      \"call_sites\": [\n        \"0x6d563c\"\n      ],\n      \"via\": \"call\"\n    },\n    {\n      \"address\": \"0x6ed490\",\n      \"call_sites\": [\n        \"0x6ed886\"\n      ],\n      \"via\": \"call\"\n    },\n    {\n      \"address\": \"0x709430\",\n      \"call_sites\": [\n        \"0x70"
+  },
+  {
+    "label": "find-string /usr/bin/python3 EX_USAGE",
+    "cmd": "find-string /usr/bin/python3 EX_USAGE --store /home/proart/projects/zword/.scratch/zword-store",
+    "wall_s": 0.174,
+    "exit_code": 0,
+    "timed_out": false,
+    "stdout_bytes": 498,
+    "stderr_bytes": 0,
+    "mode": "json",
+    "json_top_keys": [
+      "binary_id",
+      "detail",
+      "inferred",
+      "partial",
+      "partial_reasons",
+      "status",
+      "strings",
+      "total"
+    ],
+    "json_preview": "{\n  \"binary_id\": \"52e0a13e60a981d8c4b6478be2ba5176f69da07948a056bf49cf6f077e30cb41\",\n  \"detail\": \"brief\",\n  \"inferred\": [\n    \"strings.functions\"\n  ],\n  \"partial\": [\n    \"reference_index\"\n  ],\n  \"partial_reasons\": {\n    \"reference_index\": {\n      \"reasons\": [\n        {\n          \"reason\": \"function_index_partial\"\n        }\n      ],\n      \"state\": \"incomplete\"\n    }\n  },\n  \"status\": \"partial\",\n  \"strings\": [\n    {\n      \"address\": \"0x7aeaff\",\n      \"functions\": [\n        {\n          \"address\": \"0x6ad030\",\n          \"confidence\": \"unwind_table\",\n          \"end\": \"0x6ae3d0\",\n          \"extent\": \"next_start\",\n          \"sites\": [\n            \"0x6ad452\"\n          ]\n        }\n      ],\n      \"references_total\": 1,\n      \"text\": \"EX_USAGE\"\n    }\n  ],\n  \"total\": 1\n}"
+  }
+]

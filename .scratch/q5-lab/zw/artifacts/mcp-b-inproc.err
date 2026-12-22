@@ -1,0 +1,4 @@
+zword-mcp: no --import-root: tools that take a file path are refused; binary IDs of the store still work. Pass --import-root DIR (a directory holding only the files to analyse; repeat it for more directories).
+zword-mcp: the store /home/proart/projects/zword/.scratch/q5-lab/zw/store-b was not written by this installation: its records are integrity-checked only, and replies say so in store_provenance. For a store or capsule received from someone else, set ZWORD_FULL_VERIFY=1 and pass --recompute-unauthenticated.
+zword-mcp: --in-process: tools run in the server process, without isolation
+Error: connection closed: initialize request

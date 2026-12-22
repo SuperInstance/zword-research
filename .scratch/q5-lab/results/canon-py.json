@@ -1,0 +1,437 @@
+[
+  {
+    "i": 0,
+    "text": "{\"a\":1}",
+    "js": {
+      "canonical": "{\"a\":1}",
+      "sha256": "015abd7f5cc57a2dd94b7590f04ad8084273905ee33ec5cebeae62276a97f862",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"a\":1}",
+      "sha256": "015abd7f5cc57a2dd94b7590f04ad8084273905ee33ec5cebeae62276a97f862",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"a\":1}",
+      "sha256": "015abd7f5cc57a2dd94b7590f04ad8084273905ee33ec5cebeae62276a97f862",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"a\":1}",
+      "sha256": "015abd7f5cc57a2dd94b7590f04ad8084273905ee33ec5cebeae62276a97f862",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": true,
+      "naive": true
+    }
+  },
+  {
+    "i": 1,
+    "text": "{\"b\":1.0}",
+    "js": {
+      "canonical": "{\"b\":1}",
+      "sha256": "eb8ed3ccb5023093b56f490a46501e88d09736687e609fdbc1c71b3df8b9ccd3",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"b\":1.0}",
+      "sha256": "018e16fa8057581481bb895374bfce6042fa1088cfddd1b9070e1477f2312c22",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"b\":1.0}",
+      "sha256": "018e16fa8057581481bb895374bfce6042fa1088cfddd1b9070e1477f2312c22",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"b\":1}",
+      "sha256": "eb8ed3ccb5023093b56f490a46501e88d09736687e609fdbc1c71b3df8b9ccd3",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": false,
+      "naive": false
+    }
+  },
+  {
+    "i": 2,
+    "text": "{\"c\":9007199254740993}",
+    "js": {
+      "canonical": "{\"c\":9007199254740992}",
+      "sha256": "5a6017350a2ae1e5aaf11e546a948ce6f609fbafb7e39c532162628c033b4dd3",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"c\":9007199254740993}",
+      "sha256": "5c086a2e222d7d74980b80c43f0c1c7f2d48d94ffb2212aa13c1113de51aefa9",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"c\":9007199254740993}",
+      "sha256": "5c086a2e222d7d74980b80c43f0c1c7f2d48d94ffb2212aa13c1113de51aefa9",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"c\":9007199254740992}",
+      "sha256": "5a6017350a2ae1e5aaf11e546a948ce6f609fbafb7e39c532162628c033b4dd3",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": false,
+      "naive": false
+    }
+  },
+  {
+    "i": 3,
+    "text": "{\"d\":1e-7}",
+    "js": {
+      "canonical": "{\"d\":1e-7}",
+      "sha256": "736ecfeaef29e65c723f54aff40c500184c5614f2c3a9460cf05973382a23dc7",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"d\":1e-7}",
+      "sha256": "736ecfeaef29e65c723f54aff40c500184c5614f2c3a9460cf05973382a23dc7",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"d\":1e-07}",
+      "sha256": "d90e6f7ff9299423aafb4441601413b27ac188521f00e672c9f9da1d80e653cf",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"d\":1e-7}",
+      "sha256": "736ecfeaef29e65c723f54aff40c500184c5614f2c3a9460cf05973382a23dc7",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": true,
+      "naive": false
+    }
+  },
+  {
+    "i": 4,
+    "text": "{\"e\":1e21}",
+    "js": {
+      "canonical": "{\"e\":1e+21}",
+      "sha256": "ce1ef5a79951ca3e33b94205ec635ba140b23a1a4db490a7f3f88d744a5b77d6",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"e\":1e21}",
+      "sha256": "410e58f9c1d5286fd26cca7fd5991d56c0e538753fd930fd642b359b111abf6f",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"e\":1e+21}",
+      "sha256": "ce1ef5a79951ca3e33b94205ec635ba140b23a1a4db490a7f3f88d744a5b77d6",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"e\":1e+21}",
+      "sha256": "ce1ef5a79951ca3e33b94205ec635ba140b23a1a4db490a7f3f88d744a5b77d6",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": false,
+      "naive": true
+    }
+  },
+  {
+    "i": 5,
+    "text": "{\"f\":123456789012345678901234567890}",
+    "js": {
+      "canonical": "{\"f\":1.2345678901234568e+29}",
+      "sha256": "a2c2b426d48d863b6dcbf52f38fac0d0928475bae06fa13b370f4194db4e1e07",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"f\":123456789012345678901234567890}",
+      "sha256": "2d94b51bda0e5c4ba9192b8c0a0070913bc7b0ecf83c24c1fe5c8f5b5bc720e1",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"f\":123456789012345678901234567890}",
+      "sha256": "2d94b51bda0e5c4ba9192b8c0a0070913bc7b0ecf83c24c1fe5c8f5b5bc720e1",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"f\":1.2345678901234568e+29}",
+      "sha256": "a2c2b426d48d863b6dcbf52f38fac0d0928475bae06fa13b370f4194db4e1e07",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": false,
+      "naive": false
+    }
+  },
+  {
+    "i": 6,
+    "text": "{\"\\uFF5E\":1,\"\\uD800\\uDC00\":2,\"a\":3}",
+    "js": {
+      "canonical": "{\"a\":3,\"\ud800\udc00\":2,\"\uff5e\":1}",
+      "sha256": "11fbf5a129da97bfead6fe14ad3bb25c57f511910f90283c5033193750b0ac34",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"a\":3,\"\ud800\udc00\":2,\"\uff5e\":1}",
+      "sha256": "11fbf5a129da97bfead6fe14ad3bb25c57f511910f90283c5033193750b0ac34",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"a\":3,\"\uff5e\":1,\"\ud800\udc00\":2}",
+      "sha256": "fcca9ca6db0e9b6a773c319f6815b2b7d7aa1e7661da654b1b0e11e3093c5b71",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"a\":3,\"\ud800\udc00\":2,\"\uff5e\":1}",
+      "sha256": "11fbf5a129da97bfead6fe14ad3bb25c57f511910f90283c5033193750b0ac34",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": true,
+      "naive": false
+    }
+  },
+  {
+    "i": 7,
+    "text": "{\"s\":\"caf\\u00e9 \\u0394 \\u65e5\\u672c\\u8a9e\"}",
+    "js": {
+      "canonical": "{\"s\":\"caf\u00e9 \u0394 \u65e5\u672c\u8a9e\"}",
+      "sha256": "15ab666b7e57944a17ffc66b59dbdbd43803414b371194ccc196a78eeb193a76",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"s\":\"caf\u00e9 \u0394 \u65e5\u672c\u8a9e\"}",
+      "sha256": "15ab666b7e57944a17ffc66b59dbdbd43803414b371194ccc196a78eeb193a76",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"s\":\"caf\u00e9 \u0394 \u65e5\u672c\u8a9e\"}",
+      "sha256": "15ab666b7e57944a17ffc66b59dbdbd43803414b371194ccc196a78eeb193a76",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"s\":\"caf\u00e9 \u0394 \u65e5\u672c\u8a9e\"}",
+      "sha256": "15ab666b7e57944a17ffc66b59dbdbd43803414b371194ccc196a78eeb193a76",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": true,
+      "naive": true
+    }
+  },
+  {
+    "i": 8,
+    "text": "{\"t\":\"del\\u007f\"}",
+    "js": {
+      "canonical": "{\"t\":\"del\u007f\"}",
+      "sha256": "f039844dc54eed9fd129327dd720c7b47552733e8ab6e9127915fb5b7929fa4e",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"t\":\"del\u007f\"}",
+      "sha256": "f039844dc54eed9fd129327dd720c7b47552733e8ab6e9127915fb5b7929fa4e",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"t\":\"del\u007f\"}",
+      "sha256": "f039844dc54eed9fd129327dd720c7b47552733e8ab6e9127915fb5b7929fa4e",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"t\":\"del\u007f\"}",
+      "sha256": "f039844dc54eed9fd129327dd720c7b47552733e8ab6e9127915fb5b7929fa4e",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": true,
+      "naive": true
+    }
+  },
+  {
+    "i": 9,
+    "text": "{\"u\":\"quote\\\" backslash\\\\\"}",
+    "js": {
+      "canonical": "{\"u\":\"quote\\\" backslash\\\\\"}",
+      "sha256": "6c0502c319532117907fa6f86d7d6a3474e4491c3e8498f5d533e437d486102c",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"u\":\"quote\\\" backslash\\\\\"}",
+      "sha256": "6c0502c319532117907fa6f86d7d6a3474e4491c3e8498f5d533e437d486102c",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"u\":\"quote\\\" backslash\\\\\"}",
+      "sha256": "6c0502c319532117907fa6f86d7d6a3474e4491c3e8498f5d533e437d486102c",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"u\":\"quote\\\" backslash\\\\\"}",
+      "sha256": "6c0502c319532117907fa6f86d7d6a3474e4491c3e8498f5d533e437d486102c",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": true,
+      "naive": true
+    }
+  },
+  {
+    "i": 10,
+    "text": "{\"v\":[1,2,{\"z\":null}]}",
+    "js": {
+      "canonical": "{\"v\":[1,2,{\"z\":null}]}",
+      "sha256": "2f41c2b409548d893d74d26da228218cd734670fda03607a2d1a64aa1e7bf378",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"v\":[1,2,{\"z\":null}]}",
+      "sha256": "2f41c2b409548d893d74d26da228218cd734670fda03607a2d1a64aa1e7bf378",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"v\":[1,2,{\"z\":null}]}",
+      "sha256": "2f41c2b409548d893d74d26da228218cd734670fda03607a2d1a64aa1e7bf378",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"v\":[1,2,{\"z\":null}]}",
+      "sha256": "2f41c2b409548d893d74d26da228218cd734670fda03607a2d1a64aa1e7bf378",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": true,
+      "naive": true
+    }
+  },
+  {
+    "i": 11,
+    "text": "{\"w\":true,\"x\":null}",
+    "js": {
+      "canonical": "{\"w\":true,\"x\":null}",
+      "sha256": "c0ca7c80cab994ca4dd9fb0af40f2461a84fe845602f4e2ac120924b9d107425",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"w\":true,\"x\":null}",
+      "sha256": "c0ca7c80cab994ca4dd9fb0af40f2461a84fe845602f4e2ac120924b9d107425",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"w\":true,\"x\":null}",
+      "sha256": "c0ca7c80cab994ca4dd9fb0af40f2461a84fe845602f4e2ac120924b9d107425",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"w\":true,\"x\":null}",
+      "sha256": "c0ca7c80cab994ca4dd9fb0af40f2461a84fe845602f4e2ac120924b9d107425",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": true,
+      "naive": true
+    }
+  },
+  {
+    "i": 12,
+    "text": "{\"lone\":\"\\uD800\"}",
+    "js": {
+      "canonical": "{\"lone\":\"\\ud800\"}",
+      "sha256": "dfde59801b80547e9ca56bd2fa7199b73366ccdaee9b5bcbb935a057e9fe80c2",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"lone\":\"\\ud800\"}",
+      "sha256": "dfde59801b80547e9ca56bd2fa7199b73366ccdaee9b5bcbb935a057e9fe80c2",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"lone\":\"\ud800\"}",
+      "sha256": "5c3973de4a0556bdf8b85747322ff5c1f73f1501e4e30606a0d9a615e976a7f8",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"lone\":\"\\ud800\"}",
+      "sha256": "dfde59801b80547e9ca56bd2fa7199b73366ccdaee9b5bcbb935a057e9fe80c2",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": true,
+      "naive": false
+    }
+  },
+  {
+    "i": 13,
+    "text": "{\"neg\":-0}",
+    "js": {
+      "canonical": "{\"neg\":0}",
+      "sha256": "062261d46ba54081734af3488a4c5a428a857a2f6682081ea4fa5612bc3fe538",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"neg\":-0}",
+      "sha256": "9629d300726a4539afd57e68f2dc0f583dbfbd8f0d5b728225960db2ee00c332",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"neg\":0}",
+      "sha256": "062261d46ba54081734af3488a4c5a428a857a2f6682081ea4fa5612bc3fe538",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"neg\":0}",
+      "sha256": "062261d46ba54081734af3488a4c5a428a857a2f6682081ea4fa5612bc3fe538",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": false,
+      "naive": true
+    }
+  },
+  {
+    "i": 14,
+    "text": "{\"n\":[1.5,2.25,1e-6,1e-5]}",
+    "js": {
+      "canonical": "{\"n\":[1.5,2.25,0.000001,0.00001]}",
+      "sha256": "d2eb8ea49b8175aa898c5aedc67099014cbfe0436b0ff8b696916b0309c32033",
+      "error": null
+    },
+    "lexeme": {
+      "canonical": "{\"n\":[1.5,2.25,1e-6,1e-5]}",
+      "sha256": "e2c8a1d8c7bf57b6b332d67e124dd69a4b0eff5278ad5423672210286d461e73",
+      "error": null
+    },
+    "naive": {
+      "canonical": "{\"n\":[1.5,2.25,1e-06,1e-05]}",
+      "sha256": "58fd7661c218c7044db05335c6a76bfe9e86d62ff2010d5c721747b8717953e5",
+      "error": null
+    },
+    "stone": {
+      "canonical": "{\"n\":[1.5,2.25,0.000001,0.00001]}",
+      "sha256": "d2eb8ea49b8175aa898c5aedc67099014cbfe0436b0ff8b696916b0309c32033",
+      "error": null
+    },
+    "agree": {
+      "js": true,
+      "lexeme": false,
+      "naive": false
+    }
+  }
+]
