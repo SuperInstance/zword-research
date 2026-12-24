@@ -28,6 +28,7 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 | `docs/strategy/36-false-complete-challenge.md` | What happens when a receipt chain lies: a validly re-sealed forgery, two readers, and the over-claim it produces |
 | `docs/strategy/37-format-layer-and-blind-spot-receipt.md` | The receipt format as a pluggable layer with four dialects and conformance vectors, and the blind-spot receipt as a row the format cannot omit |
 | `docs/strategy/38-receipt-chain-over-mcp.md` | The receipt chain over MCP: read, verify and append, the two chains that make the exit test true, and the interoperability check against the upstream client |
+| `docs/strategy/39-chain-graph.md` | The graph rule 2.2 asks for, as an index over the receipts — and the measurement that settled what one edge is |
 
 ## The four findings that matter most
 

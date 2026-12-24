@@ -1,0 +1,422 @@
+{
+ "chains": {
+  "arm32-qmr1.jsonl": {
+   "rows": 14,
+   "sha256": "21084a23884c56618d903df85395f9993dcb740f5b88bdfec3eab0279a67dd34"
+  },
+  "arm32-stone-v1.jsonl": {
+   "rows": 15,
+   "sha256": "b0d4c0b6cc259f95648e9cedd9f41bb8c59b47b96dbb559cb97b0a64f6a7660c"
+  }
+ },
+ "models": {
+  "A_fact_edges": {
+   "arm32-qmr1.jsonl": {
+    "answers": {
+     "artifacts_of": {
+      "edges_visited": 4,
+      "found": 2
+     },
+     "blind_spots": {
+      "edges_visited": 14,
+      "found": 2
+     },
+     "calls_of": {
+      "edges_visited": 4,
+      "found": 1
+     },
+     "claims_about": {
+      "edges_visited": 4,
+      "found": 1
+     },
+     "complete_functions": {
+      "edges_visited": 14,
+      "found": 7
+     },
+     "evidence_for": {
+      "edges_visited": 4,
+      "found": 1
+     },
+     "related_to": {
+      "edges_visited": 4,
+      "found": 4
+     },
+     "uncovered_bytes": {
+      "edges_visited": 7,
+      "found": 6
+     }
+    },
+    "edges": 48,
+    "edges_per_receipt": 3.43,
+    "edges_visited_total": 55,
+    "hops_of_8": 8,
+    "index_bytes": 29400,
+    "index_sha256": "2bb8f75c256c84cd5bf367bd74e0259da571591df70c7a6f7e25c417f9c4ca61",
+    "nodes": 44,
+    "properties": {
+     "edge_ids_unique": true,
+     "endpoints_are_nodes": true,
+     "every_edge_has_a_receipt": true,
+     "every_receipt_is_reachable": true,
+     "facts_not_in_the_chain": 0
+    }
+   },
+   "arm32-stone-v1.jsonl": {
+    "answers": {
+     "artifacts_of": {
+      "edges_visited": 4,
+      "found": 2
+     },
+     "blind_spots": {
+      "edges_visited": 15,
+      "found": 2
+     },
+     "calls_of": {
+      "edges_visited": 4,
+      "found": 1
+     },
+     "claims_about": {
+      "edges_visited": 4,
+      "found": 1
+     },
+     "complete_functions": {
+      "edges_visited": 15,
+      "found": 7
+     },
+     "evidence_for": {
+      "edges_visited": 4,
+      "found": 1
+     },
+     "related_to": {
+      "edges_visited": 4,
+      "found": 4
+     },
+     "uncovered_bytes": {
+      "edges_visited": 7,
+      "found": 6
+     }
+    },
+    "edges": 49,
+    "edges_per_receipt": 3.27,
+    "edges_visited_total": 57,
+    "hops_of_8": 8,
+    "index_bytes": 30124,
+    "index_sha256": "ea60d732f9bf7e7141c4083058711dbde9f03ec09341cc54677a2c195cfec40a",
+    "nodes": 45,
+    "properties": {
+     "edge_ids_unique": true,
+     "endpoints_are_nodes": true,
+     "every_edge_has_a_receipt": true,
+     "every_receipt_is_reachable": true,
+     "facts_not_in_the_chain": 0
+    }
+   }
+  },
+  "B_row_edges": {
+   "arm32-qmr1.jsonl": {
+    "answers": {
+     "artifacts_of": {
+      "edges_visited": 14,
+      "found": 0
+     },
+     "blind_spots": {
+      "edges_visited": 14,
+      "found": 2
+     },
+     "calls_of": {
+      "edges_visited": 14,
+      "found": 0
+     },
+     "claims_about": {
+      "edges_visited": 1,
+      "found": 1
+     },
+     "complete_functions": {
+      "edges_visited": 14,
+      "found": 7
+     },
+     "evidence_for": {
+      "edges_visited": 1,
+      "found": 1
+     },
+     "related_to": {
+      "edges_visited": 1,
+      "found": 1
+     },
+     "uncovered_bytes": {
+      "edges_visited": 14,
+      "found": 0
+     }
+    },
+    "edges": 14,
+    "edges_per_receipt": 1.0,
+    "edges_visited_total": 73,
+    "hops_of_8": 3,
+    "index_bytes": 16769,
+    "index_sha256": "48fcf9ad665d1fe1beef4704bef311128403913b0480e05e4915d1c4aafbbc09",
+    "nodes": 15,
+    "properties": {
+     "edge_ids_unique": true,
+     "endpoints_are_nodes": true,
+     "every_edge_has_a_receipt": true,
+     "every_receipt_is_reachable": true,
+     "facts_not_in_the_chain": 0
+    }
+   },
+   "arm32-stone-v1.jsonl": {
+    "answers": {
+     "artifacts_of": {
+      "edges_visited": 15,
+      "found": 0
+     },
+     "blind_spots": {
+      "edges_visited": 15,
+      "found": 2
+     },
+     "calls_of": {
+      "edges_visited": 15,
+      "found": 0
+     },
+     "claims_about": {
+      "edges_visited": 1,
+      "found": 1
+     },
+     "complete_functions": {
+      "edges_visited": 15,
+      "found": 7
+     },
+     "evidence_for": {
+      "edges_visited": 1,
+      "found": 1
+     },
+     "related_to": {
+      "edges_visited": 1,
+      "found": 1
+     },
+     "uncovered_bytes": {
+      "edges_visited": 15,
+      "found": 0
+     }
+    },
+    "edges": 15,
+    "edges_per_receipt": 1.0,
+    "edges_visited_total": 78,
+    "hops_of_8": 3,
+    "index_bytes": 17591,
+    "index_sha256": "21d80cc7b2ac79871bc31dd82dc1662b7f75ea8f28dc32313289dab3769731cf",
+    "nodes": 16,
+    "properties": {
+     "edge_ids_unique": true,
+     "endpoints_are_nodes": true,
+     "every_edge_has_a_receipt": true,
+     "every_receipt_is_reachable": true,
+     "facts_not_in_the_chain": 0
+    }
+   }
+  },
+  "C_row_plus_calls": {
+   "arm32-qmr1.jsonl": {
+    "answers": {
+     "artifacts_of": {
+      "edges_visited": 19,
+      "found": 0
+     },
+     "blind_spots": {
+      "edges_visited": 14,
+      "found": 2
+     },
+     "calls_of": {
+      "edges_visited": 2,
+      "found": 1
+     },
+     "claims_about": {
+      "edges_visited": 2,
+      "found": 1
+     },
+     "complete_functions": {
+      "edges_visited": 14,
+      "found": 7
+     },
+     "evidence_for": {
+      "edges_visited": 2,
+      "found": 1
+     },
+     "related_to": {
+      "edges_visited": 2,
+      "found": 2
+     },
+     "uncovered_bytes": {
+      "edges_visited": 19,
+      "found": 0
+     }
+    },
+    "edges": 19,
+    "edges_per_receipt": 1.36,
+    "edges_visited_total": 74,
+    "hops_of_8": 6,
+    "index_bytes": 18904,
+    "index_sha256": "244c30e0e82642f8cdf6f457b14344d176c0fedba4201b797d1040213702339b",
+    "nodes": 15,
+    "properties": {
+     "edge_ids_unique": true,
+     "endpoints_are_nodes": true,
+     "every_edge_has_a_receipt": true,
+     "every_receipt_is_reachable": true,
+     "facts_not_in_the_chain": 0
+    }
+   },
+   "arm32-stone-v1.jsonl": {
+    "answers": {
+     "artifacts_of": {
+      "edges_visited": 20,
+      "found": 0
+     },
+     "blind_spots": {
+      "edges_visited": 15,
+      "found": 2
+     },
+     "calls_of": {
+      "edges_visited": 2,
+      "found": 1
+     },
+     "claims_about": {
+      "edges_visited": 2,
+      "found": 1
+     },
+     "complete_functions": {
+      "edges_visited": 15,
+      "found": 7
+     },
+     "evidence_for": {
+      "edges_visited": 2,
+      "found": 1
+     },
+     "related_to": {
+      "edges_visited": 2,
+      "found": 2
+     },
+     "uncovered_bytes": {
+      "edges_visited": 20,
+      "found": 0
+     }
+    },
+    "edges": 20,
+    "edges_per_receipt": 1.33,
+    "edges_visited_total": 78,
+    "hops_of_8": 6,
+    "index_bytes": 19726,
+    "index_sha256": "91c23275499b626fd34b4819b96e23d4a425a08bf40b2f9211f0209b0edc596b",
+    "nodes": 16,
+    "properties": {
+     "edge_ids_unique": true,
+     "endpoints_are_nodes": true,
+     "every_edge_has_a_receipt": true,
+     "every_receipt_is_reachable": true,
+     "facts_not_in_the_chain": 0
+    }
+   }
+  },
+  "D_fact_edges_no_props": {
+   "arm32-qmr1.jsonl": {
+    "answers": {
+     "artifacts_of": {
+      "edges_visited": 4,
+      "found": 2
+     },
+     "blind_spots": {
+      "edges_visited": 14,
+      "found": 2
+     },
+     "calls_of": {
+      "edges_visited": 4,
+      "found": 1
+     },
+     "claims_about": {
+      "edges_visited": 4,
+      "found": 1
+     },
+     "complete_functions": {
+      "edges_visited": 14,
+      "found": 7
+     },
+     "evidence_for": {
+      "edges_visited": 4,
+      "found": 1
+     },
+     "related_to": {
+      "edges_visited": 4,
+      "found": 4
+     },
+     "uncovered_bytes": {
+      "edges_visited": 7,
+      "found": 6
+     }
+    },
+    "edges": 48,
+    "edges_per_receipt": 3.43,
+    "edges_visited_total": 55,
+    "hops_of_8": 8,
+    "index_bytes": 25771,
+    "index_sha256": "d479c0497f046f7aba35c1c055a10bf3b91856c869ac919c6caa1b2db07f8a10",
+    "nodes": 44,
+    "properties": {
+     "edge_ids_unique": true,
+     "endpoints_are_nodes": true,
+     "every_edge_has_a_receipt": true,
+     "every_receipt_is_reachable": true,
+     "facts_not_in_the_chain": 0
+    }
+   },
+   "arm32-stone-v1.jsonl": {
+    "answers": {
+     "artifacts_of": {
+      "edges_visited": 4,
+      "found": 2
+     },
+     "blind_spots": {
+      "edges_visited": 15,
+      "found": 2
+     },
+     "calls_of": {
+      "edges_visited": 4,
+      "found": 1
+     },
+     "claims_about": {
+      "edges_visited": 4,
+      "found": 1
+     },
+     "complete_functions": {
+      "edges_visited": 15,
+      "found": 7
+     },
+     "evidence_for": {
+      "edges_visited": 4,
+      "found": 1
+     },
+     "related_to": {
+      "edges_visited": 4,
+      "found": 4
+     },
+     "uncovered_bytes": {
+      "edges_visited": 7,
+      "found": 6
+     }
+    },
+    "edges": 49,
+    "edges_per_receipt": 3.27,
+    "edges_visited_total": 57,
+    "hops_of_8": 8,
+    "index_bytes": 26302,
+    "index_sha256": "47fae06b7e0ca929638fedb07722aa1057654457c292dd241d60afa3afc2bbe6",
+    "nodes": 45,
+    "properties": {
+     "edge_ids_unique": true,
+     "endpoints_are_nodes": true,
+     "every_edge_has_a_receipt": true,
+     "every_receipt_is_reachable": true,
+     "facts_not_in_the_chain": 0
+    }
+   }
+  }
+ }
+}
