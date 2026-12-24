@@ -73,14 +73,15 @@ rebuild the zword side. CI runs the same script on every push.
 
 ## Status
 
-28 documents on disk. Every leg has landed. The build phase opened 2026-12-23: the owner's three
-gated decisions are settled (`docs/strategy/33-join-design.md`) and steps 0–2 of the next-phase brief are
-under way outside this workspace.
+31 documents on disk. Every leg has landed. The build phase opened 2026-12-23: the owner's three
+gated decisions are settled (`docs/strategy/33-join-design.md`), and steps 0–5 of the next-phase brief are
+built outside this workspace: the format layer and the MCP server are in `SuperInstance/zword-receipts`
+(`docs/strategy/37-...`, `docs/strategy/38-...`), and their publish awaits the owner.
 
 Every document is citation-tagged, and `python3 .scratch/cite_check2.py` machine-checks them. Current state:
-**1,687 resolvable citations point at the cited file and line, and none is out of range.** 189 point at Quilt
-repositories that are not cloned here — their load-bearing lines were verified through the GitHub API instead.
-33 are ambiguous (a bare filename that matches several files and cannot be resolved), and **44 are
+**1,802 resolvable citations point at the cited file and line, and none is out of range.** 139 point at
+repositories that are not cloned here — their load-bearing lines were verified through the GitHub API
+instead. 19 are ambiguous (a bare filename that matches several files and cannot be resolved), and **44 are
 `BASENAME_GUESS`**: a citation written as a bare filename that happens to match one candidate, so it resolved
 but was under-specified. Those are listed by the auditor and should be written out in full.
 
