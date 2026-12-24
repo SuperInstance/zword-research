@@ -253,3 +253,53 @@ saw the old index reported as drifted against the longer chain. [VERIFIED]
 reports them as unaddressed; the fix belongs to the server crate, not to this layer. And where the
 index is hosted — beside the chain or in the substrate store — is still the fleet question this
 document does not answer. [UNVERIFIED]
+
+
+## 9. The graph, served
+
+The layer builds the index; the server hands it out (`SuperInstance/zword-receipts` @ `e7e1f9e`,
+pushed 2026-12-24): a fourth MCP tool, `read_graph`, over the same stdio JSON-RPC 2.0 and with no
+SDK. [VERIFIED]
+
+The tool answers a question about the chain and says what the question cost:
+
+| asked | answered | cost |
+|---|---|---|
+| `{"address": "0x1bc"}` | 4 edges — `asserts`, `calls`, `produced_graph`, `produced_decompilation` | 4 edges: a **hop** |
+| `{"kind": "calls"}` | 5 edges | 48 edges: a **scan** |
+| `{}` | all 48 edges, over 44 nodes and 14 receipts | 48 edges: a scan |
+
+The cost is in the answer, because the cost is what the reader is buying: a hop is the edges
+touching the node the question named, and a scan is the whole index. [VERIFIED]
+
+Three things come with it:
+
+- **The two verdicts.** The graph says what it is an index of: `chain_ok` and `signature_ok`,
+  never one. [VERIFIED]
+- **The honest report.** `unaddressed` names the receipts that named no stable identifier. Over
+  the published `stone-v1` subject it names exactly one: the seal row, which is an annotation and
+  not a claim. [VERIFIED]
+- **Nothing written.** Reading the graph leaves the store byte for byte what it was, and the tool
+  never records a verdict — the law that holds for `verify_chain` holds here too. [VERIFIED]
+
+With `{"index": true}` the whole `graph-1` document comes back, so a client can carry the index
+and query it itself. [VERIFIED]
+
+**The surface stays the upstream's.** The graph is additive, and a server that has to present the
+upstream's exact three tools runs with `--no-graph`. The interoperability check runs that way, so
+the upstream's own client still passes all ten checks **unmodified**: there is no fourth edit to
+the vendored client, and no assertion was weakened. [VERIFIED]
+
+The server's crate therefore needs the layer that has the graph: `zword-receipts-mcp` 0.2.0
+depends on `zword-receipts` >= 0.3.0. The published 0.1.0 still rides the 0.2 layer and keeps
+working. [VERIFIED]
+
+**What the tests say.** Twelve tests in `mcp/tests/graph.rs` — the measured shape, the hop, the
+scan, the named node, the refused node, the refused limit, the corrupt store, the index taken
+away, the unchanged store, the two verdicts, the receipts that named nothing, and the tool list in
+both modes — plus the exit test's graph check over the published `stone-v1` subject and the
+protocol test's four-tool list: fifty-five tests in the workspace, green. [VERIFIED]
+
+**What this does not settle.** The server now serves the graph, which is an answer of convenience
+rather than of record: where the fleet stores a graph is still the substrate question this document
+does not answer. [UNVERIFIED]
