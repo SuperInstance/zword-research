@@ -199,8 +199,9 @@ byte for byte. [INFERRED]
 ## 8. Results
 
 *Built, measured, published. The crate is `zword-receipts` 0.1.0 on crates.io (MIT, created 2026-12-24), with
-its source at `SuperInstance/zword-receipts`; the bridge that binds quilt-rust's ledger is the second crate in
-that repository, `zword-receipts-cellledger`, marked `publish = false` for the reason in §8.4.*
+its source at `SuperInstance/zword-receipts` @ `4a2785f` (CI green: format, clippy, tests, and a publish dry
+run); the bridge that binds quilt-rust's ledger is the second crate in that repository,
+`zword-receipts-cellledger`, marked `publish = false` for the reason in §8.4.*
 
 ### 8.1 The exit test for step 3 — the same slice, two formats, one call each
 
