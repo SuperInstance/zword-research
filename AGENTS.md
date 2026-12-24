@@ -71,9 +71,13 @@ not code. Nothing in this workspace is a product.
 
 ## What is still open
 
-- Every leg has landed. The open work is Casey's decisions in `docs/strategy/24-open-questions.md`.
+- Every leg has landed. The build phase opened 2026-12-23; steps 0–2 of `docs/strategy/27-next-phase-brief.md` are under way, outside this workspace.
 - **Next phase prepared 2026-12-21:** `docs/strategy/27-next-phase-brief.md` — settled constraints, the
   measured design rules, an ordered plan with exit tests, and the three decisions (Q3, Q4, Q6) that gate it.
+- **Settled 2026-12-23.** Q3, Q4 and Q6 — the substrate is a **format**, not a runtime: any runtime, swapped
+  modularly, Rust the mainline default. zword's work is **graphed live in Quilt**, with patterns encoded in
+  pincher and lever-runner, and decision models such as jev able to take the place of an engine in part of a run.
+  NoModem is a **paradigm study**, not the join's worked target. The rules: `docs/strategy/33-join-design.md`.
 - **Settled 2026-12-21.** Q5 — anyone holding the chain file and the producer's public key must be able to
   re-derive it; verification must itself write a row; a clean-room project may stay sealed. Evidence is
   therefore tier-relative. Specification: `docs/strategy/28-verification-spec.md`; measured across four systems
@@ -103,4 +107,5 @@ not code. Nothing in this workspace is a product.
   host-personal probe files. `bash scripts/verify-all.sh` re-checks every measured claim from published
   artefacts; CI runs it on every push.
 - No doc has been reviewed by Casey yet. Treat every published conclusion as provisional until he says otherwise.
-- The remaining open decisions for Casey are `docs/strategy/24-open-questions.md` §1 Q3, Q4 and Q6.
+- No open decision blocks the build phase. Q3, Q4 and Q6 were answered on 2026-12-23; the rules they imply are
+  in `docs/strategy/33-join-design.md` §2.

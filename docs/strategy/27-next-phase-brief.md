@@ -24,6 +24,8 @@ What remains is build work, and one thread of decisions that gate it (`24-open-q
 | Licensing | Substrate is **MIT / Apache-2.0**. `quilt-stone`, `quilt-mcp-receipts`, `quilt-chrono` are MIT. An Apache-2.0 project may depend on them | 243 commits, all verified |
 | The gap | zword's receipts are **unchained** — 0 matches for `hash_chain\|prev_hash\|chain_hash\|merkle` in `src/`. By the fleet's own law they are rumors | `src/capsule.rs:1167`; `quilt-stone/STONE-SPEC.md:28` |
 | The join | Option **B, receipts first**, then A. It is the smallest experiment that could falsify the thesis | `20-zword-as-prize-quilt-as-substrate.md` §8 |
+| The substrate | **Not a runtime: a format.** Any runtime, swapped modularly; Rust the mainline default; other-language implementations for portability, compatibility and understandability | Casey, 2026-12-23; `33-join-design.md` §2.1 |
+| The output | **A live graph**, not a pile of rows: zword's work graphed in Quilt, patterns encoded in pincher and lever-runner, decision models such as jev able to take the place of an engine in part of a run | Casey, 2026-12-23; `33-join-design.md` §2.2, §2.3 |
 | Delivery route | **Fork-or-patch, not PR.** zword has been idle since 2026-12-16, 6 of 13 issues unanswered, Discussions disabled, no CONTRIBUTING | `25-not-quite-best.md` §8 |
 | Verification | **Anyone with the chain file + the producer's public key**; verification writes a row; sealed is a valid tier. Evidence is tier-relative | Casey, 2026-12-21; `28-verification-spec.md` |
 
@@ -62,10 +64,13 @@ directory and no network, re-derives genesis→tip and reports chain ok **and** 
 covers-tip, from two independent readers that agree (`28-verification-spec.md` §7).
 
 **Step 3 — make the format a layer, not a choice.** One trait or enum with four implementations — stone,
-`qmr1`/`qmr2`, `CellLedger`, clean-room — selected per project by configuration. *Exit test:* the same
+`qmr1`/`qmr2`, `CellLedger`, clean-room — selected per project by configuration. The layer is specified in bytes
+and fields, not in types, so an implementation in another language is a reading of the same spec and not a port
+of one implementation; the format ships with conformance vectors. *Exit test:* the same
 sweep slice emits valid rows in two different formats from the same call, selected by config alone.
 
 **Step 4 — expose it over MCP.** Three tools mirroring `quilt-mcp-receipts`: read, verify, append.
+The rows are addressable, so a decision model can take part in a run and say what it did not see.
 *Exit test:* a second process verifies and writes a verification row into **its own** chain, and the
 subject chain's digest is unchanged afterwards.
 
@@ -77,10 +82,10 @@ with a known coverage hole emits the hole as a row.
 
 | Question | Gates | Why |
 |---|---|---|
-| Q3 — which Quilt runtime is the substrate: the TypeScript core that runs, or `quilt-rust` which owns the ledger? | Step 3 | They disagree on cell kinds (9 vs 8) and only one has a ledger |
-| Q4 — product direction: zword as a Quilt capability, or Quilt as zword's evidence layer? | Steps 3–4 | Decides whether the row format is zword's or Quilt's |
+| ~~Q3 — which Quilt runtime is the substrate: the TypeScript core that runs, or `quilt-rust` which owns the ledger?~~ **Settled 2026-12-23: neither — the format is the substrate.** Any runtime, swapped modularly; Rust the mainline default | — | `33-join-design.md` §2.1 |
+| ~~Q4 — product direction: zword as a Quilt capability, or Quilt as zword's evidence layer?~~ **Settled 2026-12-23: zword's work is graphed live in Quilt**, and a decision model may take the place of an engine in part of a run | — | `33-join-design.md` §2.2, §2.3 |
 | ~~Q5 — who consumes the receipts: human, agent, or auditor?~~ **Resolved 2026-12-21** | Step 2 | Anyone with the chain file + the producer's public key; verification writes a row; sealed is a valid tier (`28-verification-spec.md`) |
-| Q6 — is NoModem in scope as a worked target? | Step 5 | It cannot be built or run on this machine |
+| ~~Q6 — is NoModem in scope as a worked target?~~ **Settled 2026-12-23: no.** It is studied for the paradigms it holds, not built as the join's target | — | `33-join-design.md` §2.4 |
 
 Q5 was the sharpest, and it is now settled: portability across installations is exactly the property zword
 lacks today — measured, a copied store reads `origin unknown` and no stored row carries a key id, an

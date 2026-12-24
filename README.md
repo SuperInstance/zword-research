@@ -21,6 +21,7 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 | `docs/strategy/27-next-phase-brief.md` | Everything the build phase needs, in one place |
 | `docs/strategy/28-verification-spec.md` | Who must be able to verify a receipt chain, and what that forces |
 | `docs/strategy/29-verification-conformance.md` | What happened when a stranger actually tried — measured across four systems |
+| `docs/strategy/33-join-design.md` | What the owner's three decisions mean for the build, and what each rule forbids |
 
 ## The four findings that matter most
 
@@ -51,7 +52,8 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 
 **Strategy** — `20` the thesis · `21` the method · `23` the reversing plan · `24` open questions ·
 `25` the not-quite-best critique with build, test, experiment and research lists ·
-`28` the verification specification · `29` the verification conformance measurements
+`28` the verification specification · `29` the verification conformance measurements ·
+`33` the join design, from the owner's three decisions
 
 ## Reproduce
 
@@ -61,7 +63,9 @@ rebuild the zword side. CI runs the same script on every push.
 
 ## Status
 
-27 documents on disk. Every leg has landed; nothing is in flight.
+28 documents on disk. Every leg has landed. The build phase opened 2026-12-23: the owner's three
+gated decisions are settled (`docs/strategy/33-join-design.md`) and steps 0–2 of the next-phase brief are
+under way outside this workspace.
 
 Every document is citation-tagged, and `python3 .scratch/cite_check2.py` machine-checks them. Current state:
 **1,687 resolvable citations point at the cited file and line, and none is out of range.** 189 point at Quilt
