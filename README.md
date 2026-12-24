@@ -24,6 +24,7 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 | `docs/strategy/33-join-design.md` | What the owner's three decisions mean for the build, and what each rule forbids |
 | `docs/zword/19-ir-contract.md` | What a lifted function *is*: the IR, the schema ladder, the profile's bit space |
 | `docs/strategy/34-join-first-receipt.md` | The first receipt row, and two readers that verify it |
+| `docs/strategy/35-emulation-and-data-science.md` | What the on-chip-training and memristor work changes about the join, and what it does not |
 
 ## The four findings that matter most
 
