@@ -285,10 +285,12 @@ Three things come with it:
 With `{"index": true}` the whole `graph-1` document comes back, so a client can carry the index
 and query it itself. [VERIFIED]
 
-**The surface stays the upstream's.** The graph is additive, and a server that has to present the
-upstream's exact three tools runs with `--no-graph`. The interoperability check runs that way, so
-the upstream's own client still passes all ten checks **unmodified**: there is no fourth edit to
-the vendored client, and no assertion was weakened. [VERIFIED]
+**The surface stays the upstream's.** The graph is additive, and it is versioned the way the
+upstream versions its own extra tools (`--qmr2` in `quilt-mcp-receipts/server.mjs:441-445`): the
+default surface is the upstream's exact three, and `--graph` (or `GRAPH=1`) adds the fourth. The
+interoperability check runs the default, so the upstream's own client still passes all ten checks
+**unmodified**: there is no fourth edit to the vendored client, and no assertion was weakened.
+[VERIFIED]
 
 The server's crate therefore needs the layer that has the graph: `zword-receipts-mcp` 0.2.0
 depends on `zword-receipts` >= 0.3.0. The published 0.1.0 still rides the 0.2 layer and keeps
