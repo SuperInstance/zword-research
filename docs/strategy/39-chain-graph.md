@@ -242,6 +242,13 @@ Neither measured chain holds a verification row, so the measured shapes are unch
 row, which is an annotation and not a claim. The graph lists it under `unaddressed()` rather than
 inventing an id for it. [VERIFIED]
 
+**Published.** `zword-receipts` 0.3.0 is on crates.io (53 files, 393.6 KiB packaged, MIT,
+rust-version 1.76, not yanked, published 2026-12-24) and docs.rs builds the layer. A fresh consumer
+that depends only on the published 0.3.0 emitted a chain, indexed it (44 nodes, 48 edges), asked it
+about one function (four edges, all four relations), wrote the index out, checked it against its chain
+(matches), broke it (the verdict says which edge moved), appended a client row (45 nodes, 49 edges) and
+saw the old index reported as drifted against the longer chain. [VERIFIED]
+
 **What is still open.** The server's verification rows name their subject by label, so the graph
 reports them as unaddressed; the fix belongs to the server crate, not to this layer. And where the
 index is hosted — beside the chain or in the substrate store — is still the fleet question this
