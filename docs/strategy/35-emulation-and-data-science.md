@@ -120,7 +120,7 @@ changed; §7 explains the changes.
 
 | # | Proposal | Evidence that settles it | Cost | Review |
 |---|---|---|---|---|
-| 1 | **Blind-spot rows first-class.** A row naming the block that stopped a function reaching "complete", carrying zword's `unexplored_range_count` and `unexplored_bytes` unchanged | the blind-spot set is non-empty and stable across runs; if it is empty, the mechanism is untested | small | kept; the field really exists (`src/code_index.rs:163`, `@ 1d2f55f`) |
+| 1 | **Blind-spot rows first-class.** A row naming the block that stopped a function reaching "complete", carrying zword's `unexplored_range_count` and `unexplored_bytes` unchanged | the blind-spot set is non-empty and stable across runs; if it is empty, the mechanism is untested | small | kept; the field really exists (`zword/src/code_index.rs:163`, `@ 1d2f55f`) |
 | 2 | **Lifter digest in the header** — a digest of the lifter build, not a version string | two builds that lift identical bytes yield different header digests | small | **changed**: the digest must also name the analysis profile and IR schema version (§7.2) |
 | 3 | **One row per instruction-status transition** between two builds | the diff is legible on one screen and the row count stays small | hours | **changed**: needs an axis and an instruction identity, because zword's status is plural (§7.2) |
 | 4 | **A second-language verifier** (the Python reader this workspace already has) exposed over MCP | the independent implementation accepts and rejects the same rows as the reference reader | small | **changed**: the Python reader already exists and agrees on stone-v1 (step 2); what remains is MCP exposure plus differential conformance over all 14 dialects, not a second reader written from scratch |
@@ -128,7 +128,7 @@ changed; §7 explains the changes.
 | 6 | **Select the next sweep target from the graph** — the densest opaque region first | selection reduces the opaque count faster than a fixed order | medium | kept, but it must be shown to predict decision value first (§7.3) |
 | 7 | **Replay versus re-measure field**, with the decision model refusing to treat them as interchangeable | a mixed chain fails a check a pure-lift chain passes | medium | kept |
 | 8 | **Reject a device row that lacks full pulse history** | an early-cycle row and a settled-cycle row of the same protocol are different facts | medium-low, needs device data | kept; the paper's own overlap warning (§2) is the reason |
-| 9 | Differential replay of a lift against the real machine | mismatch rate on exact versus partial instructions | — | **changed**: the harness is not missing; zword ships an emulator and recompiles more than 300 decompiled functions against the originals on every gate run. What is missing is an **independent** oracle, and zword's own emulator cannot be one (`README.md:39`, `docs/agent-workflow.md:129`, `@ 1d2f55f`) |
+| 9 | Differential replay of a lift against the real machine | mismatch rate on exact versus partial instructions | — | **changed**: the harness is not missing; zword ships an emulator and recompiles more than 300 decompiled functions against the originals on every gate run. What is missing is an **independent** oracle, and zword's own emulator cannot be one (`zword/README.md:39`, `zword/docs/agent-workflow.md:129`, `@ 1d2f55f`) |
 | 10 | Array-level device lift | a simulated crossbar answers whether hundreds of levels survive array parasitics and IR drop | small, no hardware — a simulation only | **changed**: not "infeasible" but "not measured" — the paper reports no array measurement and defers a network-level demonstration to future work, while a *simulated* crossbar is feasible and is exactly what would test whether hundreds of levels survive parasitics. Keep only if a live decision depends on it |
 
 An asset this workspace has and no proposal used: a second, independent decompiler is reachable from this
@@ -181,9 +181,8 @@ A fifth leg (DeepSeek-Flash) read the three memos' proposals and the format's ow
 break them. It did not read the local files, so every claim below was re-checked against this workspace's own
 copies before being written down; the line references are the ones in the local copies, and the quilt-stone
 line numbers were confirmed identical at upstream `48edf03`. zword paths here are relative to the
-read-only clone `upstream/zword` @ `1d2f55f`; `quilt-stone/` paths are relative to `SuperInstance/quilt-stone` @
-`48edf03`, a remote repository that is **not** cloned in this workspace, so the citation audit reports those as
-unresolved — their lines were read over the network at that SHA. [VERIFIED]
+read-only clone `upstream/zword` @ `1d2f55f`; `quilt-stone/` paths are relative to `SuperInstance/quilt-stone` @ `48edf03`, now cloned read-only at
+`upstream/quilt-stone` so the citation audit resolves them against the pinned checkout. [VERIFIED]
 
 ### 7.1 The verdict
 
@@ -199,12 +198,12 @@ annotation outside the hashed prefix (`quilt-stone/design/STONE-V2-PILOTS.md:45`
 
 | Proposal | The wrong premise | What the sources say |
 |---|---|---|
-| 2 — lifter digest in the header | the lifter build is the reproducibility unit | zword versions its *discovery rules* separately: "change to either is a new profile and a new file; older files stay valid" (`src/function_index.rs:45`, `@ 1d2f55f`), with profiles running `function-index-v6` … `function-index-v19` and their own schema version. A digest of the build alone does not reproduce the index |
-| 3 — one row per instruction-status transition | there is one status per function | zword's status is **plural**: `decompilation.status` (pseudocode coverage), `decompilation.ir_status`, `decompilation.ssa_status` and `graph.status` (`docs/quickstart-agents.md:331`). "Complete" is also profile-relative: "static analysis cannot prove it found every instruction in an arbitrary artifact" (`docs/architecture.md:11`) |
-| 3 — blind-spot row naming "the block that stopped complete" | the blocker is a block | the blocker may be an unresolved indirect edge, an unsupported effect or an undiscovered candidate, so the row needs the axis and the identity, not a block index. `diff_binaries` already exists as a command (`README.md:192`) |
+| 2 — lifter digest in the header | the lifter build is the reproducibility unit | zword versions its *discovery rules* separately: "change to either is a new profile and a new file; older files stay valid" (`zword/src/function_index.rs:45`, `@ 1d2f55f`), with profiles running `function-index-v6` … `function-index-v19` and their own schema version. A digest of the build alone does not reproduce the index |
+| 3 — one row per instruction-status transition | there is one status per function | zword's status is **plural**: `decompilation.status` (pseudocode coverage), `decompilation.ir_status`, `decompilation.ssa_status` and `graph.status` (`zword/docs/quickstart-agents.md:331`). "Complete" is also profile-relative: "static analysis cannot prove it found every instruction in an arbitrary artifact" (`zword/docs/architecture.md:11`) |
+| 3 — blind-spot row naming "the block that stopped complete" | the blocker is a block | the blocker may be an unresolved indirect edge, an unsupported effect or an undiscovered candidate, so the row needs the axis and the identity, not a block index. `diff_binaries` already exists as a command (`zword/README.md:192`) |
 | 4 — a second-language verifier | a second verifier is missing | the Python reader already exists and already agrees with the reference reader on stone-v1 (step 2's exit test). The risk is not writing it but believing it: the reference implementation's own census records **14 dialects** with ryu-vs-JCS float rendering (`40.0` vs `40`), UTF-16 code-unit hashing and pipe-joined signed bytes (`SuperInstance/quilt-stone` @ `48edf03`, `quilt-stone/README.md:29, 59, 62, 81`). A happy-path second reader manufactures confidence |
-| 9 — differential replay | the execution harness is missing | zword ships `emulate_function` with a fixed list of stop reasons and `partial_reasons` (`docs/agent-workflow.md:129`), and "on every gate run, more than 300 decompiled functions are recompiled and executed against the original binaries" (`README.md:39`). What is missing is an **independent** oracle; zword's emulator shares its assumptions, so it cannot be the ground truth |
-| — cross-process ordering | one chain, one order | separate processes can claim different candidates concurrently and resume after restart (`docs/cli-reference.md:109`). With no wall-clock allowed and `seq` positional, chain order is *write* order, not observation order, and differs across runs |
+| 9 — differential replay | the execution harness is missing | zword ships `emulate_function` with a fixed list of stop reasons and `partial_reasons` (`zword/docs/agent-workflow.md:129`), and "on every gate run, more than 300 decompiled functions are recompiled and executed against the original binaries" (`zword/README.md:39`). What is missing is an **independent** oracle; zword's emulator shares its assumptions, so it cannot be the ground truth |
+| — cross-process ordering | one chain, one order | separate processes can claim different candidates concurrently and resume after restart (`zword/docs/cli-reference.md:109`). With no wall-clock allowed and `seq` positional, chain order is *write* order, not observation order, and differs across runs |
 
 ### 7.3 What is missing, and one experiment that settles it
 
