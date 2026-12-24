@@ -198,5 +198,89 @@ byte for byte. [INFERRED]
 
 ## 8. Results
 
-*Filled in after the build. This section will carry the measured numbers, the verification verdicts from the
-independent readers, the crate's publication, and anything the build contradicted.*
+*Built, measured, published. The crate is `zword-receipts` 0.1.0 on crates.io (MIT, created 2026-12-24), with
+its source at `SuperInstance/zword-receipts`; the bridge that binds quilt-rust's ledger is the second crate in
+that repository, `zword-receipts-cellledger`, marked `publish = false` for the reason in §8.4.*
+
+### 8.1 The exit test for step 3 — the same slice, two formats, one call each
+
+One measured input: the ARM32 fixture's sweep page, coverage report, range report and eleven graphs. Two
+config files, two calls, two formats. [VERIFIED]
+
+| Dialect | Rows | Tip | Verified by |
+|---|---|---|---|
+| `stone-v1` | 15 | `41491348fafa69d32852af09a13efb6b22eb1bf1ea3065ebac2470cd06dea593` | **two** independent readers: `quilt-stone`'s own `stone.mjs`, and the join lab's independent Python reader |
+| `qmr1` | 14 | `ffbe4cd1dfe8f3e08809c7f9a085b0a4f4be8505c9c386a7332145501c0b2777` | an independent Python reader written from the byte spec |
+| `cellledger` | 13 | `f103f4e889c69d5cf7449da4b274f090cb936b0198458659717ba16479184f75` | **quilt-rust's own** `verify_chain()`: intact, 13 entries, and the tip is the chain hash |
+| `cleanroom-v1` | 14 | (sealed; not exported) | the chain is not exportable by design |
+
+Every verdict was `chain_ok` **and** `signature_ok` **and** `covers_tip`, in a sandbox with no zword on PATH
+and no network. [VERIFIED]
+
+### 8.2 The exit test for step 5 — the hole is a row
+
+The layer derives the blind-spot rows from the sweep's own reports, so a producer cannot drop them by
+forgetting. [VERIFIED]
+
+| Row | Carries |
+|---|---|
+| `result.blindspot` (gap `unexplored_ranges`) | 6 ranges, 516 bytes, and each range's start, end and size — including `0x1c0–0x1f4`, the exception vector table the upstream fixture documents (`zword/tests/fixtures/arm32_modes/README.md:12`) |
+| `result.blindspot` (gap `coverage_attribution`) | 284 attributed bytes, 444 unattributed, 728 file-backed executable bytes, the scope, and the status |
+
+### 8.3 Two independent implementations, three differences
+
+The layer (Rust) and the challenge's producer (JavaScript) were run over the same measurement and their rows
+compared field by field. Every field of every row agrees **except three**, each with a stated reason. [VERIFIED]
+
+| Field | The layer | The challenge's producer | Why |
+|---|---|---|---|
+| `producer` | `zword-receipts-lab` | `zword-join-lab` | the lab's name |
+| `claim_digest` | the digest of the claim **as carried** | the digest of the claim **before** the null-valued fields were dropped | see below |
+| `attributed_percent` | the decimal **string** `"39.010989010989015"` | the float `39.010989010989015` | a float in hashed content is forbidden (`quilt-stone/STONE-SPEC.md:224`), and two of the fleet's readers render a whole float differently |
+
+**A defect the comparison found.** The challenge's producer computed each `claim_digest` over a claim that
+still carried `ir_status: null`, and then dropped that field from the row. So the stored digest does not
+verify the claim the row carries: recomputing it over the claim as carried gives a different digest for all
+eleven function rows. [VERIFIED] The layer digests the claim as carried, which is what makes the digest
+meaningful; the challenge's chains are affected, and `36-false-complete-challenge.md` reports them as they
+are.
+
+### 8.4 What the crates.io publish forced
+
+The first design had the layer depend on quilt-rust's ledger package directly, by git. Cargo refuses to
+publish a git dependency without a version, and adding one would have pointed the published crate at
+`quilt-core 0.1.0` on crates.io — which is a **different crate from the same family** (the polyformalism core
+traits, from `SuperInstance/quilt-core`), with no ledger module at all. [VERIFIED]
+
+So the delegation went behind an explicit `CellLedgerBridge`: the layer asks the bridge to start the chain,
+record the double entries and report the chain hash, and the bridge that binds quilt-rust's own
+`CellLedger` is a second crate in the same repository, marked `publish = false`. The published crate
+carries no ledger dependency, and the conformance vector for the dialect ships with it anyway, so the
+delegation is checkable without building quilt-rust. [INFERRED]
+
+### 8.5 Published and verified from a fresh consumer
+
+`zword-receipts` 0.1.0 is on crates.io under MIT (2026-12-24), 44 files, 266.7 KiB packaged, rust-version
+1.76. A fresh consumer crate that depends only on the published crate read the same slice, emitted a
+`stone-v1` chain, and got `chain_ok`, `signature_ok`, `covers_tip` and both blind-spot rows back. [VERIFIED]
+
+### 8.6 What this does not settle
+
+- **The graph.** The layer is a chain. Rule 2.2 wants a live graph over it, and where the index lives is still
+  open (`33-join-design.md` §5). [UNVERIFIED]
+- **A decision model's rows.** A model may stand in for an engine (rule 2.3), and the append path's authority
+  for model-written rows is still unwritten (`33-join-design.md` §5). [UNVERIFIED]
+- **The null-canonicalisation defect is still upstream.** The layer follows the *keep nulls* rule, and omits
+  null-valued fields when it writes, so its rows never trigger it; the divergence between `quilt-stone` and
+  the independent reader is a defect in those two, and needs an owner decision. [UNVERIFIED]
+- **One input.** The vectors are one measured sweep of one fixture. The formats are specified in bytes, but
+  the specifications have been exercised against one artifact. [UNVERIFIED]
+- **The bridge is local.** `zword-receipts-cellledger` is in the repository but not on crates.io, because
+  quilt-rust's ledger package is not published under a name of its own. Publishing it under a new name is the
+  owner's call. [UNVERIFIED]
+
+## 9. What the next step is
+
+Step 4 of the plan — read, verify and append over MCP — and the graph that rule 2.2 asks for, now that the
+chain underneath it exists and can be checked by more than one reader. The blind-spot rows are in place, so
+the model that reads them can be told what it did not see. [INFERRED]

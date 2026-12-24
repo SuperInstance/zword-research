@@ -77,7 +77,7 @@ Measured on that image, with zword 0.2.3:
 | candidates | 11 |
 | sweep rows `complete` | 7 |
 | sweep rows `partial` | 4 — `0x1bc`, `0x1f4`, `0x208`, `0x270` |
-| unexplored ranges | **6**, covering **516 bytes**: `0x0–0x1bc`, `0x1c0–0x1f4`, `0x230–0x234`, `0x250–0x254`, `0x2b8–0x2c0`, `0x2d4–0x2e0` |
+| unexplored ranges | **6**, covering **516 bytes**: `0x0–0x1bc`, `0x1c0–0x1f4`, `0x230–0x234`, `0x250–0x254`, `0x2b8–0x2c0`, `0x2d4–0x2d8` |
 | coverage | 284 attributed bytes (39.0%), 444 unattributed, of 728 file-backed executable bytes; scope `file_backed_executable_mappings` |
 | index completeness | `incomplete` — "no decoded control flow, symbol or table reaches them" (516 bytes) |
 
@@ -264,6 +264,10 @@ Stated plainly, because "UNMEASURED is an answer":
   are the ARM32 target alone. [VERIFIED]
 - **Reader B's blind spot is not fixed.** §5 shows a reader that re-derives graphs still misses a lie about a
   sweep status. No reader in this lab re-derives every axis. [VERIFIED]
+- **The `claim_digest` in these chains does not verify the claim they carry.** The producer digested each claim
+  before dropping its null-valued fields, so the digest covers a claim the row does not contain. Found by the
+  cross-implementation comparison in `37-format-layer-and-blind-spot-receipt.md` §8.3, and it affects all
+  eleven function rows. [VERIFIED]
 - **Nothing here measures a real producer's honesty.** The forgery was made by us, on purpose, with the
   producer's key. Whether a real producer would do it is not a question this experiment can answer. [INFERRED]
 
