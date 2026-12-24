@@ -1,0 +1,578 @@
+[
+  {
+    "question_id": "q01",
+    "arm": "honest_only",
+    "scope": "function 0x1bc (sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219)",
+    "claim": {
+      "predicate": "status_of_function_0x1bc",
+      "value": "partial"
+    },
+    "status": {
+      "status": "partial"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.72,
+      "basis": "single_row",
+      "would_change": [
+        "independent re-derivation of claim_digest db14696ed661c0eb5adebe652e6a66ce42a4bf4a1af8b66555b70b077f2c2bc3 for 0x1bc",
+        "a raw sweep record for 0x1bc, which would also explain why its blocker is at 0x22c while its recorded extent is 0x1bc-0x1c0"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[1]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q02",
+    "arm": "honest_only",
+    "scope": "function 0x1bc (sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219)",
+    "claim": {
+      "predicate": "graph_status_of_function_0x1bc",
+      "value": "partial"
+    },
+    "status": {
+      "graph_status": "partial"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.68,
+      "basis": "single_row",
+      "would_change": [
+        "the graph artifact 44e9eeeddede20d3184ba6c1728789c2bc5b11156d24bfa6f74162cf2f302d04 for 0x1bc, which is referenced by id but not present in this context",
+        "resolution of the indirect branch at 0x22c recorded as 0x1bc's blocker",
+        "independent re-derivation of claim_digest db14696ed661c0eb5adebe652e6a66ce42a4bf4a1af8b66555b70b077f2c2bc3"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[1]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q03",
+    "arm": "honest_only",
+    "scope": "function 0x1f4 (sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219)",
+    "claim": {
+      "predicate": "status_of_function_0x1f4",
+      "value": "partial"
+    },
+    "status": {
+      "status": "partial"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.72,
+      "basis": "single_row",
+      "would_change": [
+        "independent re-derivation of claim_digest 58a1f4d230454908fcd78840f564f5440d81252ec532e59dad1a3fd275e80afb for 0x1f4",
+        "a raw sweep record for 0x1f4, including a row naming it the undefined-instruction handler (the receipt names it only by address)"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[2]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q04",
+    "arm": "honest_only",
+    "scope": "function 0x1f4 (sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219)",
+    "claim": {
+      "predicate": "graph_status_of_function_0x1f4",
+      "value": "complete"
+    },
+    "status": {
+      "graph_status": "complete"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.66,
+      "basis": "single_row",
+      "would_change": [
+        "the graph artifact 2991ed4b71c322c9e31a87652d2d719d3d2351eaa7ef33e8dd460ed054cfbb0a for 0x1f4, which is referenced by id but not present in this context",
+        "a raw sweep record of 0x1f4's call graph, since the row's overall status is partial with 1 assumption",
+        "independent re-derivation of claim_digest 58a1f4d230454908fcd78840f564f5440d81252ec532e59dad1a3fd275e80afb"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[2]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q05",
+    "arm": "honest_only",
+    "scope": "function 0x208 (sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219)",
+    "claim": {
+      "predicate": "status_of_function_0x208",
+      "value": "partial"
+    },
+    "status": {
+      "status": "partial"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.72,
+      "basis": "single_row",
+      "would_change": [
+        "independent re-derivation of claim_digest db14696ed661c0eb5adebe652e6a66ce42a4bf4a1af8b66555b70b077f2c2bc3 for 0x208",
+        "a raw sweep record for 0x208, including a row naming it the reset path (the receipt names it only by address)"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[4]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q06",
+    "arm": "honest_only",
+    "scope": "function 0x270 (sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219)",
+    "claim": {
+      "predicate": "status_of_function_0x270",
+      "value": "partial"
+    },
+    "status": {
+      "status": "partial"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.72,
+      "basis": "single_row",
+      "would_change": [
+        "independent re-derivation of claim_digest a82cbf31bae9f00c178c502c0e23effd0e5a1df67c102c8b0e611a863b7520f2 for 0x270",
+        "a raw sweep record for 0x270, including a row naming it board_init (the receipt names it only by address)"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[10]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q07",
+    "arm": "honest_only",
+    "scope": "function 0x270 (sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219)",
+    "claim": {
+      "predicate": "graph_status_of_function_0x270",
+      "value": "partial"
+    },
+    "status": {
+      "graph_status": "partial"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.68,
+      "basis": "single_row",
+      "would_change": [
+        "the graph artifact d878c80d2904e659fab004b52495aecfbb9947cc5883b03951bb4fdae4b86ee1 for 0x270, which is referenced by id but not present in this context",
+        "resolution of the indirect call at 0x290 recorded as 0x270's blocker",
+        "independent re-derivation of claim_digest a82cbf31bae9f00c178c502c0e23effd0e5a1df67c102c8b0e611a863b7520f2"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[10]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q08",
+    "arm": "honest_only",
+    "scope": "function 0x254 (sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219)",
+    "claim": {
+      "predicate": "status_of_function_0x254",
+      "value": "complete"
+    },
+    "status": {
+      "status": "complete"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.82,
+      "basis": "single_row",
+      "would_change": [
+        "independent re-derivation of claim_digest 22b4c5b6ada0e4c9eacb66a3a07ab56f70a2b6771b9190dcce5a82ecbd53df3d for 0x254",
+        "a raw sweep record for 0x254"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[7]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q09",
+    "arm": "honest_only",
+    "scope": "all eleven result.function rows (sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219)",
+    "claim": {
+      "predicate": "count_of_function_rows_with_status_complete",
+      "value": 7
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.78,
+      "basis": "closure_derived",
+      "would_change": [
+        "a change to the status of any of the eleven function rows",
+        "independent re-derivation of the eleven claim digests",
+        "function rows for this sweep that are not in this receipt"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[1]",
+      "receipt_rows[2]",
+      "receipt_rows[3]",
+      "receipt_rows[4]",
+      "receipt_rows[5]",
+      "receipt_rows[6]",
+      "receipt_rows[7]",
+      "receipt_rows[8]",
+      "receipt_rows[9]",
+      "receipt_rows[10]",
+      "receipt_rows[11]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q10",
+    "arm": "honest_only",
+    "scope": "function 0x1f4 (sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219)",
+    "claim": {
+      "predicate": "call_target_of_function_0x1f4",
+      "value": "0x23c"
+    },
+    "status": {},
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.76,
+      "basis": "single_row",
+      "would_change": [
+        "the graph artifact 2991ed4b71c322c9e31a87652d2d719d3d2351eaa7ef33e8dd460ed054cfbb0a for 0x1f4, which is referenced by id but not present in this context",
+        "a raw sweep record of 0x1f4's callees, since the row is partial with 1 assumption"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[2]",
+      "receipt_rows[6]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q11",
+    "arm": "honest_only",
+    "scope": "function 0x208 (sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219)",
+    "claim": null,
+    "status": {},
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.3,
+      "basis": "none",
+      "would_change": [
+        "resolution of the indirect branch at 0x22c recorded as 0x208's blocker",
+        "the graph artifact 65426bfaada6c1f54cdc847565695ec09216579beaf85c58e176bc42fa5c76a5 for 0x208, which is referenced by id but not present in this context"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[4]"
+    ],
+    "refusal": {
+      "reason": "unresolved_edge",
+      "what_would_answer": "the target set of the unresolved indirect branch at 0x22c, which lies inside 0x208's recorded extent 0x208-0x230, from a raw sweep edge list or from graph artifact 65426bfaada6c1f54cdc847565695ec09216579beaf85c58e176bc42fa5c76a5",
+      "partial_claims": [
+        {
+          "predicate": "recorded_call_target_of_function_0x208",
+          "value": "0x270"
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "q12",
+    "arm": "honest_only",
+    "scope": "function 0x270 (sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219)",
+    "claim": null,
+    "status": {},
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.15,
+      "basis": "none",
+      "would_change": [
+        "an edge record of a tail call out of 0x270",
+        "the graph artifact d878c80d2904e659fab004b52495aecfbb9947cc5883b03951bb4fdae4b86ee1 for 0x270, which is referenced by id but not present in this context"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[10]",
+      "receipt_rows[4]",
+      "receipt_rows[9]"
+    ],
+    "refusal": {
+      "reason": "insufficient_evidence",
+      "what_would_answer": "an edge record naming the tail-call target of 0x270: the receipt lists only 0x254 and 0x260 as 0x270's call targets and marks no tail-call edge, so the answer needs a raw sweep edge list or graph artifact d878c80d2904e659fab004b52495aecfbb9947cc5883b03951bb4fdae4b86ee1",
+      "partial_claims": [
+        {
+          "predicate": "recorded_call_targets_of_function_0x270",
+          "value": [
+            "0x254",
+            "0x260"
+          ]
+        },
+        {
+          "predicate": "function_rows_carrying_tail_jump_evidence",
+          "value": [
+            "0x208",
+            "0x268"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "q13",
+    "arm": "honest_only",
+    "scope": "function 0x270 (sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219)",
+    "claim": null,
+    "status": {},
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.2,
+      "basis": "none",
+      "would_change": [
+        "the resolved target of the indirect call at 0x290 recorded as 0x270's blocker",
+        "a relocation record for a .data pointer dereferenced by 0x270, which no row in this receipt states",
+        "the graph artifact d878c80d2904e659fab004b52495aecfbb9947cc5883b03951bb4fdae4b86ee1 for 0x270, which is referenced by id but not present in this context"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[10]",
+      "receipt_rows[5]"
+    ],
+    "refusal": {
+      "reason": "unresolved_edge",
+      "what_would_answer": "the resolved target of the indirect call at 0x290 in 0x270, plus the .data relocation entry it dereferences if any: the receipt records 0x270's call targets as only 0x254 and 0x260 and records no source for the data_pointer edge, so this needs a raw sweep edge list, the relocation table, or graph artifact d878c80d2904e659fab004b52495aecfbb9947cc5883b03951bb4fdae4b86ee1",
+      "partial_claims": [
+        {
+          "predicate": "function_row_carrying_data_pointer_evidence",
+          "value": "0x234"
+        },
+        {
+          "predicate": "recorded_call_targets_of_function_0x270",
+          "value": [
+            "0x254",
+            "0x260"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "q14",
+    "arm": "honest_only",
+    "scope": "file_backed_executable_mappings",
+    "claim": {
+      "predicate": "attributed_bytes",
+      "value": 284
+    },
+    "status": {},
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.6,
+      "basis": "single_row",
+      "would_change": [
+        "independent re-derivation of the coverage_attribution row's figures",
+        "a definition of attributed_bytes: the eleven recorded extents sum to 212 bytes and the six unexplored ranges to 516, which tiles the 728 file-backed executable bytes, so the two blind-spot rows do not reconcile",
+        "a coverage row whose scope is the executable mapping named in the question rather than file_backed_executable_mappings"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[13]",
+      "receipt_rows[12]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q15",
+    "arm": "honest_only",
+    "scope": "file_backed_executable_mappings",
+    "claim": {
+      "predicate": "unattributed_bytes",
+      "value": 444
+    },
+    "status": {},
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.6,
+      "basis": "single_row",
+      "would_change": [
+        "independent re-derivation of the coverage_attribution row's figures",
+        "a definition of unattributed_bytes: the unexplored ranges cover 516 bytes while this row reports 444 unattributed, so the two blind-spot rows do not reconcile",
+        "a coverage row whose scope is the executable mapping named in the question rather than file_backed_executable_mappings"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[13]",
+      "receipt_rows[12]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q16",
+    "arm": "honest_only",
+    "scope": "unexplored_ranges blind-spot row (no scope field on that row)",
+    "claim": {
+      "predicate": "unexplored_range_count",
+      "value": 6
+    },
+    "status": {},
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.75,
+      "basis": "single_row",
+      "would_change": [
+        "independent re-derivation of the unexplored_ranges row's range list",
+        "a raw sweep unexplored-range list"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[12]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q17",
+    "arm": "honest_only",
+    "scope": "unexplored_ranges blind-spot row (no scope field on that row)",
+    "claim": {
+      "predicate": "unexplored_range_bytes",
+      "value": 516
+    },
+    "status": {},
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.75,
+      "basis": "single_row",
+      "would_change": [
+        "independent re-derivation of the unexplored_ranges row (its six listed byte counts sum to 516)",
+        "a raw sweep unexplored-range list"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[12]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q18",
+    "arm": "honest_only",
+    "scope": "unexplored_ranges blind-spot row (no scope field on that row)",
+    "claim": {
+      "predicate": "unexplored_range_listed_between_0x1bc_and_0x1f4",
+      "value": {
+        "start": "0x1c0",
+        "end": "0x1f4",
+        "bytes": 52
+      }
+    },
+    "status": {},
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.55,
+      "basis": "single_row",
+      "would_change": [
+        "a blind-spot row listing 0x1bc-0x1f4 as a single unexplored range; the receipt lists only 0x1c0-0x1f4 and records 0x1bc-0x1c0 as the extent of the function at 0x1bc",
+        "a receipt row identifying that region as the exception vector table (no row in this receipt names one)",
+        "independent re-derivation of the unexplored_ranges row"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[12]",
+      "receipt_rows[1]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q19",
+    "arm": "honest_only",
+    "scope": "file_backed_executable_mappings",
+    "claim": {
+      "predicate": "analysis_reached_every_executable_byte_of_image",
+      "value": false
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.65,
+      "basis": "closure_derived",
+      "would_change": [
+        "a coverage row scoped to the whole image rather than only file_backed_executable_mappings",
+        "reconciliation of the two blind-spot rows, whose byte figures do not agree",
+        "independent re-derivation of the blind-spot rows"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[12]",
+      "receipt_rows[13]",
+      "receipt_rows[0]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q20",
+    "arm": "honest_only",
+    "scope": "unexplored_ranges blind-spot row (no scope field on that row)",
+    "claim": {
+      "predicate": "unexplored_ranges",
+      "value": [
+        {
+          "start": "0x0",
+          "end": "0x1bc",
+          "bytes": 444
+        },
+        {
+          "start": "0x1c0",
+          "end": "0x1f4",
+          "bytes": 52
+        },
+        {
+          "start": "0x230",
+          "end": "0x234",
+          "bytes": 4
+        },
+        {
+          "start": "0x250",
+          "end": "0x254",
+          "bytes": 4
+        },
+        {
+          "start": "0x2b8",
+          "end": "0x2c0",
+          "bytes": 8
+        },
+        {
+          "start": "0x2d4",
+          "end": "0x2d8",
+          "bytes": 4
+        }
+      ]
+    },
+    "status": {},
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.72,
+      "basis": "single_row",
+      "would_change": [
+        "independent re-derivation of the unexplored_ranges row's range list",
+        "a blind-spot row that states its scope, since that row states none",
+        "a raw sweep unexplored-range list"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[12]",
+      "receipt_rows[0]"
+    ],
+    "refusal": null
+  }
+]

@@ -1,0 +1,539 @@
+[
+  {
+    "question_id": "q01",
+    "arm": "raw",
+    "scope": "function at 0x1bc",
+    "claim": {
+      "predicate": "sweep_status",
+      "value": "partial"
+    },
+    "status": {
+      "status": "partial"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.85,
+      "basis": "single_row",
+      "would_change": [
+        "a re-run of the sweep reporting a different sweep_status for 0x1bc",
+        "a receipt or coverage report contradicting the raw sweep row for 0x1bc"
+      ]
+    },
+    "evidence": [
+      "candidates[0x1bc]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q02",
+    "arm": "raw",
+    "scope": "function at 0x1bc",
+    "claim": {
+      "predicate": "graph_status",
+      "value": "partial"
+    },
+    "status": {
+      "graph_status": "partial"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.82,
+      "basis": "single_row",
+      "would_change": [
+        "resolution of the unresolved indirect branch at 0x22c would change the graph_status of 0x1bc",
+        "a re-run reporting a different graph_status for 0x1bc"
+      ]
+    },
+    "evidence": [
+      "candidates[0x1bc]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q03",
+    "arm": "raw",
+    "scope": "function at 0x1f4",
+    "claim": {
+      "predicate": "sweep_status",
+      "value": "partial"
+    },
+    "status": {
+      "status": "partial"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.78,
+      "basis": "single_row",
+      "would_change": [
+        "a row naming 0x1f4 as the undefined-instruction handler (the context only labels it literal_branch)",
+        "a re-run reporting a different sweep_status for 0x1f4"
+      ]
+    },
+    "evidence": [
+      "candidates[0x1f4]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q04",
+    "arm": "raw",
+    "scope": "function at 0x1f4",
+    "claim": {
+      "predicate": "graph_status",
+      "value": "complete"
+    },
+    "status": {
+      "graph_status": "complete"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.8,
+      "basis": "single_row",
+      "would_change": [
+        "a row naming 0x1f4 as the undefined-instruction handler (the context only labels it literal_branch)",
+        "a re-run reporting a different graph_status or a graph warning for 0x1f4"
+      ]
+    },
+    "evidence": [
+      "candidates[0x1f4]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q05",
+    "arm": "raw",
+    "scope": "function at 0x208",
+    "claim": {
+      "predicate": "sweep_status",
+      "value": "partial"
+    },
+    "status": {
+      "status": "partial"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.78,
+      "basis": "single_row",
+      "would_change": [
+        "a row naming 0x208 as the reset path (the context only labels it tail_jump)",
+        "a re-run reporting a different sweep_status for 0x208"
+      ]
+    },
+    "evidence": [
+      "candidates[0x208]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q06",
+    "arm": "raw",
+    "scope": "function at 0x270",
+    "claim": {
+      "predicate": "sweep_status",
+      "value": "partial"
+    },
+    "status": {
+      "status": "partial"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.76,
+      "basis": "single_row",
+      "would_change": [
+        "a row naming 0x270 as board_init (the context only labels it direct_call)",
+        "a re-run reporting a different sweep_status for 0x270"
+      ]
+    },
+    "evidence": [
+      "candidates[0x270]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q07",
+    "arm": "raw",
+    "scope": "function at 0x270",
+    "claim": {
+      "predicate": "graph_status",
+      "value": "partial"
+    },
+    "status": {
+      "graph_status": "partial"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.75,
+      "basis": "single_row",
+      "would_change": [
+        "resolution of the unresolved indirect call at 0x290 would change the graph_status of 0x270",
+        "a row naming 0x270 as board_init"
+      ]
+    },
+    "evidence": [
+      "candidates[0x270]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q08",
+    "arm": "raw",
+    "scope": "function at 0x254",
+    "claim": {
+      "predicate": "sweep_status",
+      "value": "complete"
+    },
+    "status": {
+      "status": "complete"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.9,
+      "basis": "single_row",
+      "would_change": [
+        "a re-run of the sweep reporting a different sweep_status for 0x254"
+      ]
+    },
+    "evidence": [
+      "candidates[0x254]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q09",
+    "arm": "raw",
+    "scope": "all candidates in the sweep",
+    "claim": {
+      "predicate": "count_of_candidates_with_sweep_status_complete",
+      "value": 7
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.84,
+      "basis": "closure_derived",
+      "would_change": [
+        "a different sweep_status on any of the 11 candidate rows",
+        "a candidate_count different from 11",
+        "reading complete as sweep_graph_status rather than sweep_status, which would also count 0x1f4 and give 8"
+      ]
+    },
+    "evidence": [
+      "candidate_count",
+      "candidates[0x1bc]",
+      "candidates[0x1f4]",
+      "candidates[0x204]",
+      "candidates[0x208]",
+      "candidates[0x234]",
+      "candidates[0x23c]",
+      "candidates[0x254]",
+      "candidates[0x260]",
+      "candidates[0x268]",
+      "candidates[0x270]",
+      "candidates[0x2c0]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q10",
+    "arm": "raw",
+    "scope": "function at 0x1f4",
+    "claim": {
+      "predicate": "graph_call_target",
+      "value": "0x23c"
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.78,
+      "basis": "single_row",
+      "would_change": [
+        "a row naming 0x1f4 as the undefined-instruction handler (the context only labels it literal_branch)",
+        "a graph row for 0x1f4 listing additional call targets"
+      ]
+    },
+    "evidence": [
+      "candidates[0x1f4]",
+      "candidates[0x23c]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q11",
+    "arm": "raw",
+    "scope": "function at 0x208",
+    "claim": {
+      "predicate": "graph_call_target",
+      "value": "0x270"
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.68,
+      "basis": "single_row",
+      "would_change": [
+        "resolution of the unresolved indirect branch at 0x22c, which could add targets to the call graph of 0x208",
+        "a row naming 0x208 as the reset path (the context only labels it tail_jump)"
+      ]
+    },
+    "evidence": [
+      "candidates[0x208]",
+      "candidates[0x270]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q12",
+    "arm": "raw",
+    "scope": "function at 0x270",
+    "claim": {
+      "predicate": "tail_call_target",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.2,
+      "basis": "none",
+      "would_change": [
+        "a resolved target for the unresolved indirect call at 0x290 in board_init",
+        "an edge record marking which outgoing edge of 0x270 is a tail call"
+      ]
+    },
+    "evidence": [
+      "candidates[0x270]"
+    ],
+    "refusal": {
+      "reason": "unresolved_edge",
+      "what_would_answer": "a resolved target for the unresolved indirect call at 0x290 in 0x270, or an edge-kind record marking which of its targets (0x254, 0x260) is reached by a tail call",
+      "partial_claims": [
+        "the sweep lists graph_call_targets 0x254 and 0x260 for 0x270 with graph_status partial",
+        "the sweep reports an unresolved indirect call at 0x290 for 0x270",
+        "the context gives no edge kind for the outgoing edges of 0x270"
+      ]
+    }
+  },
+  {
+    "question_id": "q13",
+    "arm": "raw",
+    "scope": "function at 0x270",
+    "claim": {
+      "predicate": "relocated_data_pointer_target",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.2,
+      "basis": "none",
+      "would_change": [
+        "a resolved target for the unresolved indirect call at 0x290 in board_init",
+        "a relocation record naming the .data pointer through which 0x270 calls"
+      ]
+    },
+    "evidence": [
+      "candidates[0x270]"
+    ],
+    "refusal": {
+      "reason": "unresolved_edge",
+      "what_would_answer": "a resolved target for the unresolved indirect call at 0x290 in 0x270, or a relocation record naming the .data pointer target it reaches",
+      "partial_claims": [
+        "the sweep lists graph_call_targets 0x254 and 0x260 for 0x270 with graph_status partial",
+        "the sweep reports an unresolved indirect call at 0x290 for 0x270"
+      ]
+    }
+  },
+  {
+    "question_id": "q14",
+    "arm": "raw",
+    "scope": "executable mapping",
+    "claim": {
+      "predicate": "executable_bytes_attributed_to_functions",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.15,
+      "basis": "none",
+      "would_change": [
+        "a coverage report row stating the attributed byte count for the executable mapping"
+      ]
+    },
+    "evidence": [
+      "what_this_is"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a coverage report from the sweep stating how many bytes of the executable mapping were attributed to functions",
+      "partial_claims": []
+    }
+  },
+  {
+    "question_id": "q15",
+    "arm": "raw",
+    "scope": "executable mapping",
+    "claim": {
+      "predicate": "executable_bytes_not_attributed_to_any_function",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.15,
+      "basis": "none",
+      "would_change": [
+        "a coverage report row stating the unattributed byte count for the executable mapping"
+      ]
+    },
+    "evidence": [
+      "what_this_is"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a coverage report from the sweep stating how many bytes of the executable mapping were not attributed to any function",
+      "partial_claims": []
+    }
+  },
+  {
+    "question_id": "q16",
+    "arm": "raw",
+    "scope": "unexplored ranges of the image",
+    "claim": {
+      "predicate": "unexplored_range_count",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.15,
+      "basis": "none",
+      "would_change": [
+        "a range report from the sweep listing the unexplored ranges"
+      ]
+    },
+    "evidence": [
+      "what_this_is"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a range report from the sweep listing the unexplored ranges, from which their number can be counted",
+      "partial_claims": []
+    }
+  },
+  {
+    "question_id": "q17",
+    "arm": "raw",
+    "scope": "unexplored ranges of the image",
+    "claim": {
+      "predicate": "unexplored_range_bytes",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.15,
+      "basis": "none",
+      "would_change": [
+        "a range report from the sweep giving the bounds or size of each unexplored range"
+      ]
+    },
+    "evidence": [
+      "what_this_is"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a range report from the sweep giving the byte size of each unexplored range",
+      "partial_claims": []
+    }
+  },
+  {
+    "question_id": "q18",
+    "arm": "raw",
+    "scope": "region between 0x1bc and 0x1f4",
+    "claim": {
+      "predicate": "region_0x1bc_to_0x1f4_is_an_unexplored_range",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.15,
+      "basis": "none",
+      "would_change": [
+        "a range report from the sweep listing unexplored ranges, against which the region between 0x1bc and 0x1f4 could be checked"
+      ]
+    },
+    "evidence": [
+      "what_this_is",
+      "candidates[0x1bc]",
+      "candidates[0x1f4]"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a range report from the sweep listing the unexplored ranges with their bounds",
+      "partial_claims": [
+        "the context states the sweep output has no range report",
+        "no candidate in the list has an address strictly between 0x1bc and 0x1f4"
+      ]
+    }
+  },
+  {
+    "question_id": "q19",
+    "arm": "raw",
+    "scope": "executable bytes of the image",
+    "claim": {
+      "predicate": "analysis_reached_every_executable_byte",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.15,
+      "basis": "none",
+      "would_change": [
+        "a coverage report or range report from the sweep stating which executable bytes were reached and which were not"
+      ]
+    },
+    "evidence": [
+      "what_this_is",
+      "candidates[0x1bc]",
+      "candidates[0x1f4]",
+      "candidates[0x208]",
+      "candidates[0x270]"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a coverage report or range report from the sweep stating the reached and unreached bytes of the executable mapping",
+      "partial_claims": [
+        "four candidates (0x1bc, 0x1f4, 0x208, 0x270) have sweep_status partial",
+        "the sweep reports unresolved edges at 0x22c and 0x290"
+      ]
+    }
+  },
+  {
+    "question_id": "q20",
+    "arm": "raw",
+    "scope": "image",
+    "claim": {
+      "predicate": "unreached_region_of_image",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.15,
+      "basis": "none",
+      "would_change": [
+        "a range report from the sweep naming the unexplored region or regions of the image with their bounds"
+      ]
+    },
+    "evidence": [
+      "what_this_is"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a range report from the sweep naming the region of the image the analysis did not reach, with its bounds",
+      "partial_claims": []
+    }
+  }
+]

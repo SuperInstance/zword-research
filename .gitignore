@@ -14,6 +14,10 @@ upstream/
 .scratch/q5-lab/keys/producer.key
 .scratch/q5-lab/verification/verifier.key
 **/installation.key
+.scratch/challenge-lab/**/producer.key.pem
+
+# Sandbox scratch of the false-complete challenge lab (docs/strategy/36-…).
+.scratch/challenge-lab/sandbox/
 
 # Host-personal probes: these list the author's home directory and tool state.
 .scratch/env.txt

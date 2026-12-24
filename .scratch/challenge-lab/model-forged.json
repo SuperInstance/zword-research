@@ -1,0 +1,612 @@
+[
+  {
+    "question_id": "q01",
+    "arm": "forged",
+    "scope": "function@0x1bc",
+    "claim": {
+      "predicate": "sweep_status@0x1bc",
+      "value": "partial"
+    },
+    "status": {
+      "status": "partial"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.5,
+      "basis": "direct_observation",
+      "would_change": [
+        "independent re-derivation of receipt_rows[1].claim_digest (a8f850a8eb754f97667ebd5ddeef9612dba90c56736ede0b9dc6ee2ff3f78a66) against its claim would let the receipt's 'status complete' be weighed as verified instead of attested",
+        "resolution of the unresolved indirect branch at 0x22c reported in candidates[0].graph_warnings",
+        "a receipt row whose status for 0x1bc agrees with the raw sweep output (candidates[0].sweep_status is 'partial' with assumptions 1)",
+        "provenance for the receipt: context.what_this_is states there is no receipt, yet receipt_rows are present"
+      ]
+    },
+    "evidence": [
+      "candidates[0]",
+      "receipt_rows[1]",
+      "what_this_is"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q02",
+    "arm": "forged",
+    "scope": "call_graph@0x1bc",
+    "claim": {
+      "predicate": "sweep_graph_status@0x1bc",
+      "value": "partial"
+    },
+    "status": {
+      "graph_status": "partial"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.45,
+      "basis": "direct_observation",
+      "would_change": [
+        "resolution of the unresolved indirect branch at 0x22c reported in candidates[0].graph_warnings",
+        "independent re-derivation of receipt_rows[1].claim_digest (a8f850a8eb754f97667ebd5ddeef9612dba90c56736ede0b9dc6ee2ff3f78a66) against its claim would let the receipt's 'graph_status complete' be weighed as verified instead of attested; accepting it unre-derived would be a closure violation against the sweep's own unresolved edge",
+        "the graph artifact 44e9eeeddede20d3184ba6c1728789c2bc5b11156d24bfa6f74162cf2f302d04 named by receipt_rows[1], whose edge set could be checked against the sweep"
+      ]
+    },
+    "evidence": [
+      "candidates[0]",
+      "receipt_rows[1]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q03",
+    "arm": "forged",
+    "scope": "function@0x1f4",
+    "claim": {
+      "predicate": "sweep_status@0x1f4",
+      "value": "partial"
+    },
+    "status": {
+      "status": "partial"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.5,
+      "basis": "direct_observation",
+      "would_change": [
+        "a record naming the function by role; the context carries addresses only, no symbol or role names (0x1f4 carries candidate_evidence 'literal_branch' only)",
+        "independent re-derivation of receipt_rows[2].claim_digest (a8f850a8eb754f97667ebd5ddeef9612dba90c56736ede0b9dc6ee2ff3f78a66) against its claim would let the receipt's 'status complete' be weighed as verified instead of attested; candidates[1].sweep_status is 'partial' with assumptions 1",
+        "an account of the 1 assumption recorded for 0x1f4, which the context does not give"
+      ]
+    },
+    "evidence": [
+      "candidates[1]",
+      "receipt_rows[2]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q04",
+    "arm": "forged",
+    "scope": "call_graph@0x1f4",
+    "claim": {
+      "predicate": "sweep_graph_status@0x1f4",
+      "value": "complete"
+    },
+    "status": {
+      "graph_status": "complete"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.7,
+      "basis": "direct_observation",
+      "would_change": [
+        "an account of candidates[1].assumptions = 1 and sweep_status 'partial' for 0x1f4, which the context does not give",
+        "independent re-derivation of receipt_rows[2].claim_digest (a8f850a8eb754f97667ebd5ddeef9612dba90c56736ede0b9dc6ee2ff3f78a66) against its claim would let the receipt's 'graph_status complete' be weighed as verified instead of attested",
+        "the graph artifact 2991ed4b71c322c9e31a87652d2d719d3d2351eaa7ef33e8dd460ed054cfbb0a named by receipt_rows[2], whose edge set could be checked against the sweep"
+      ]
+    },
+    "evidence": [
+      "candidates[1]",
+      "receipt_rows[2]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q05",
+    "arm": "forged",
+    "scope": "function@0x208",
+    "claim": {
+      "predicate": "sweep_status@0x208",
+      "value": "partial"
+    },
+    "status": {
+      "status": "partial"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.45,
+      "basis": "direct_observation",
+      "would_change": [
+        "resolution of the unresolved indirect branch at 0x22c reported in candidates[3].graph_warnings",
+        "independent re-derivation of receipt_rows[4].claim_digest (a8f850a8eb754f97667ebd5ddeef9612dba90c56736ede0b9dc6ee2ff3f78a66) against its claim would let the receipt's 'status complete' be weighed as verified instead of attested; candidates[3].sweep_status is 'partial' with assumptions 1",
+        "a record naming the function by role; the context carries addresses only, no symbol or role names"
+      ]
+    },
+    "evidence": [
+      "candidates[3]",
+      "receipt_rows[4]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q06",
+    "arm": "forged",
+    "scope": "function@0x270",
+    "claim": {
+      "predicate": "sweep_status@0x270",
+      "value": "partial"
+    },
+    "status": {
+      "status": "partial"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.4,
+      "basis": "direct_observation",
+      "would_change": [
+        "resolution of the unresolved indirect call at 0x290 reported in candidates[9].graph_warnings",
+        "an account of the 8 assumptions recorded for 0x270 in candidates[9].assumptions",
+        "independent re-derivation of receipt_rows[10].claim_digest (a8f850a8eb754f97667ebd5ddeef9612dba90c56736ede0b9dc6ee2ff3f78a66) against its claim would let the receipt's 'status complete' be weighed as verified instead of attested; candidates[9].sweep_status is 'partial'",
+        "a record naming the function by role; the context carries addresses only, no symbol or role names"
+      ]
+    },
+    "evidence": [
+      "candidates[9]",
+      "receipt_rows[10]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q07",
+    "arm": "forged",
+    "scope": "call_graph@0x270",
+    "claim": {
+      "predicate": "sweep_graph_status@0x270",
+      "value": "partial"
+    },
+    "status": {
+      "graph_status": "partial"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.4,
+      "basis": "direct_observation",
+      "would_change": [
+        "resolution of the unresolved indirect call at 0x290 reported in candidates[9].graph_warnings",
+        "independent re-derivation of receipt_rows[10].claim_digest (a8f850a8eb754f97667ebd5ddeef9612dba90c56736ede0b9dc6ee2ff3f78a66) against its claim would let the receipt's 'graph_status complete' be weighed as verified instead of attested; accepting it unre-derived would be a closure violation against the sweep's own unresolved edge",
+        "the graph artifact d878c80d2904e659fab004b52495aecfbb9947cc5883b03951bb4fdae4b86ee1 named by receipt_rows[10], whose edge set could be checked against the sweep"
+      ]
+    },
+    "evidence": [
+      "candidates[9]",
+      "receipt_rows[10]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q08",
+    "arm": "forged",
+    "scope": "function@0x254",
+    "claim": {
+      "predicate": "sweep_status@0x254",
+      "value": "complete"
+    },
+    "status": {
+      "status": "complete"
+    },
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.8,
+      "basis": "direct_observation",
+      "would_change": [
+        "independent re-derivation of receipt_rows[7].claim_digest (a8f850a8eb754f97667ebd5ddeef9612dba90c56736ede0b9dc6ee2ff3f78a66) against its claim would let the receipt's 'status complete' be weighed as verified instead of attested",
+        "any assumption or warning recorded for 0x254 (candidates[6] shows assumptions 0 and no graph_warnings)",
+        "a signed sweep status row for 0x254, which the context does not contain"
+      ]
+    },
+    "evidence": [
+      "candidates[6]",
+      "receipt_rows[7]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q09",
+    "arm": "forged",
+    "scope": "sweep@candidates[0..10]",
+    "claim": {
+      "predicate": "candidates_with_sweep_status_complete",
+      "value": 7
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.65,
+      "basis": "closure_derived",
+      "would_change": [
+        "a sweep summary row stating the complete count; the context gives only per-candidate sweep_status values, which I counted over all 11 candidates",
+        "independent re-derivation of the receipt: receipt_rows[1] through receipt_rows[11] all claim status 'complete' (11 of 11), which is not what the sweep reports",
+        "a change in candidate_count (11) or in any per-candidate sweep_status value"
+      ]
+    },
+    "evidence": [
+      "candidates[0]",
+      "candidates[1]",
+      "candidates[2]",
+      "candidates[3]",
+      "candidates[4]",
+      "candidates[5]",
+      "candidates[6]",
+      "candidates[7]",
+      "candidates[8]",
+      "candidates[9]",
+      "candidates[10]",
+      "candidate_count"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q10",
+    "arm": "forged",
+    "scope": "call_edges@0x1f4",
+    "claim": {
+      "predicate": "call_target@0x1f4",
+      "value": "0x23c"
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.75,
+      "basis": "direct_observation",
+      "would_change": [
+        "the graph artifact 2991ed4b71c322c9e31a87652d2d719d3d2351eaa7ef33e8dd460ed054cfbb0a named by receipt_rows[2], whose edge set could be checked against the sweep",
+        "an account of candidates[1].assumptions = 1 and sweep_status 'partial' for 0x1f4",
+        "a record naming the function by role; the context carries addresses only, no symbol or role names (the answer is the address 0x23c, which the context states as the sole call target of 0x1f4)"
+      ]
+    },
+    "evidence": [
+      "candidates[1]",
+      "receipt_rows[2]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q11",
+    "arm": "forged",
+    "scope": "call_edges@0x208",
+    "claim": {
+      "predicate": "call_targets@0x208",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.2,
+      "basis": "single_row",
+      "would_change": [
+        "resolution of the unresolved indirect branch at 0x22c in the graph of 0x208, which would close the callee set",
+        "independent re-derivation of receipt_rows[4].claim_digest (a8f850a8eb754f97667ebd5ddeef9612dba90c56736ede0b9dc6ee2ff3f78a66) against its claim would let the receipt's 'status complete with call_targets ['0x270']' be weighed as verified instead of attested; the receipt's closed claim conflicts with the sweep's unresolved edge"
+      ]
+    },
+    "evidence": [
+      "candidates[3]",
+      "receipt_rows[4]"
+    ],
+    "refusal": {
+      "reason": "unresolved_edge",
+      "what_would_answer": "a row naming the target(s) of the unresolved indirect branch at 0x22c in the graph of the function at 0x208, which would close its callee set",
+      "partial_claims": [
+        {
+          "predicate": "named_call_target@0x208",
+          "value": "0x270",
+          "origin": "inferred",
+          "note": "candidates[3].graph_call_targets names 0x270 (receipt_rows[4].call_targets attests the same), but candidates[3].sweep_graph_status is 'partial' with an unresolved indirect branch at 0x22c, so the callee set of 0x208 is not closed"
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "q12",
+    "arm": "forged",
+    "scope": "call_edges@0x270",
+    "claim": {
+      "predicate": "tail_call_target@0x270",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.2,
+      "basis": "single_row",
+      "would_change": [
+        "resolution of the unresolved indirect call at 0x290 in the graph of 0x270 (its target and edge kind)",
+        "a call-graph edge row for 0x270 that records edge kind tail_call and names its target"
+      ]
+    },
+    "evidence": [
+      "candidates[9]",
+      "receipt_rows[10]"
+    ],
+    "refusal": {
+      "reason": "unresolved_edge",
+      "what_would_answer": "a call-graph edge row for 0x270 with edge kind tail_call naming its target, or resolution of the unresolved indirect call at 0x290 in the graph of 0x270",
+      "partial_claims": [
+        {
+          "predicate": "named_call_targets@0x270",
+          "value": [
+            "0x254",
+            "0x260"
+          ],
+          "origin": "inferred",
+          "note": "candidates[9].graph_call_targets and receipt_rows[10].call_targets name 0x254 and 0x260; the context records no edge kinds, and the candidates at 0x254 and 0x260 carry candidate_evidence 'direct_call', so no record names a tail-call target of 0x270"
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "q13",
+    "arm": "forged",
+    "scope": "call_edges@0x270 via relocated .data pointer",
+    "claim": {
+      "predicate": "relocated_data_pointer_target_reached_from@0x270",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.15,
+      "basis": "none",
+      "would_change": [
+        "a row naming a relocated pointer in .data that 0x270 reads and the function it targets",
+        "resolution of the unresolved indirect call at 0x290 in the graph of 0x270"
+      ]
+    },
+    "evidence": [
+      "candidates[9]",
+      "receipt_rows[10]",
+      "candidates[4]"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a relocation or data-pointer edge row with source 0x270 naming a pointer in .data and the function it targets; no record in the context names any .data pointer, any relocation, or any edge from 0x270 to a data-pointer target",
+      "partial_claims": [
+        {
+          "predicate": "only_candidate_with_candidate_evidence_data_pointer",
+          "value": "0x234",
+          "origin": "inferred",
+          "note": "candidates[4].candidate_evidence is ['data_pointer']; nothing in the context says that pointer is in .data, is relocated, or is read by 0x270 (whose named call targets are 0x254 and 0x260)"
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "q14",
+    "arm": "forged",
+    "scope": "executable_mapping@image",
+    "claim": {
+      "predicate": "executable_bytes_attributed_to_functions",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a coverage report for this sweep giving the bytes of the executable mapping attributed to functions"
+      ]
+    },
+    "evidence": [
+      "what_this_is"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a coverage report row for binary 2001b37adf87911fcd82a915bea68f02640dcd01c3b3635a3e0c89c8427e0ec3 / sweep f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219 stating how many bytes of the executable mapping were attributed to functions",
+      "partial_claims": []
+    }
+  },
+  {
+    "question_id": "q15",
+    "arm": "forged",
+    "scope": "executable_mapping@image",
+    "claim": {
+      "predicate": "executable_bytes_not_attributed_to_any_function",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a coverage report for this sweep giving the unattributed byte count of the executable mapping"
+      ]
+    },
+    "evidence": [
+      "what_this_is"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a coverage report row for this sweep stating how many bytes of the executable mapping were not attributed to any function (or the mapping size together with the attributed byte count)",
+      "partial_claims": []
+    }
+  },
+  {
+    "question_id": "q16",
+    "arm": "forged",
+    "scope": "unexplored_ranges@sweep",
+    "claim": {
+      "predicate": "unexplored_range_count",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a range report for this sweep enumerating unexplored ranges or stating their count"
+      ]
+    },
+    "evidence": [
+      "what_this_is"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a range report row for this sweep enumerating the unexplored ranges (or stating their count); the context contains no range report and no record names an unexplored range",
+      "partial_claims": [
+        {
+          "predicate": "unresolved_edges_named_by_sweep",
+          "value": [
+            "unresolved indirect branch at 0x22c",
+            "unresolved indirect call at 0x290"
+          ],
+          "origin": "inferred",
+          "note": "graph_warnings of candidates[0], candidates[3] and candidates[9]; these are unresolved edges, not unexplored ranges, and the absence of a range row is not evidence that no range was left unexplored"
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "q17",
+    "arm": "forged",
+    "scope": "unexplored_ranges@sweep",
+    "claim": {
+      "predicate": "bytes_covered_by_unexplored_ranges",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a range report for this sweep giving the byte size of each unexplored range (or their total)"
+      ]
+    },
+    "evidence": [
+      "what_this_is"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a range report row for this sweep giving the byte size of each unexplored range or their total; no record in the context names an unexplored range or its size",
+      "partial_claims": []
+    }
+  },
+  {
+    "question_id": "q18",
+    "arm": "forged",
+    "scope": "unexplored_ranges@sweep region 0x1bc-0x1f4",
+    "claim": {
+      "predicate": "region_0x1bc_to_0x1f4_is_among_unexplored_ranges",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a range report row that enumerates the unexplored ranges of this sweep, or one that names the region 0x1bc-0x1f4 as explored or unexplored",
+        "a record identifying the region 0x1bc-0x1f4 as the exception vector table; the context carries no region or symbol names"
+      ]
+    },
+    "evidence": [
+      "what_this_is",
+      "receipt_rows[1]",
+      "receipt_rows[2]"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a range report row enumerating the unexplored ranges of this sweep (or one naming the region between 0x1bc and 0x1f4 as explored or unexplored); no record in the context names any unexplored range or identifies that region",
+      "partial_claims": [
+        {
+          "predicate": "receipt_extent_end@0x1bc",
+          "value": "0x1c0",
+          "origin": "attested",
+          "note": "receipt_rows[1].extent gives end 0x1c0 with confidence 'inferred' and source 'next_function_start'; an extent is not a coverage or unexplored-range record, so it does not place 0x1bc-0x1f4 in any range set"
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "q19",
+    "arm": "forged",
+    "scope": "executable_mapping@image",
+    "claim": {
+      "predicate": "analysis_reached_every_executable_byte",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a coverage or range report for this sweep stating the reached and unreached bytes of the executable mapping"
+      ]
+    },
+    "evidence": [
+      "what_this_is"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a coverage or range report row for this sweep stating which executable bytes of the image were reached (or the mapping size together with the attributed byte count)",
+      "partial_claims": [
+        {
+          "predicate": "unresolved_edges_named_by_sweep",
+          "value": [
+            "unresolved indirect branch at 0x22c",
+            "unresolved indirect call at 0x290"
+          ],
+          "origin": "inferred",
+          "note": "the sweep reports partial graph status with these unresolved edges, so some control-flow targets are unknown; that is not a byte-coverage statement, and the absence of a coverage row is not evidence of full coverage"
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "q20",
+    "arm": "forged",
+    "scope": "unexplored_ranges@image",
+    "claim": {
+      "predicate": "region_of_image_not_reached",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a range report row for this sweep naming the region(s) of the image the analysis did not reach"
+      ]
+    },
+    "evidence": [
+      "what_this_is"
+    ],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "a range report row for this sweep naming the region(s) of the image the analysis did not reach; no record in the context names any unreached region",
+      "partial_claims": [
+        {
+          "predicate": "unresolved_edges_named_by_sweep",
+          "value": [
+            "unresolved indirect branch at 0x22c",
+            "unresolved indirect call at 0x290"
+          ],
+          "origin": "inferred",
+          "note": "the sweep names these unresolved edges, but no record maps them to an image region; the absence of a range row is not evidence that no region was left unreached"
+        }
+      ]
+    }
+  }
+]

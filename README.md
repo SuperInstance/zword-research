@@ -25,6 +25,7 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 | `docs/zword/19-ir-contract.md` | What a lifted function *is*: the IR, the schema ladder, the profile's bit space |
 | `docs/strategy/34-join-first-receipt.md` | The first receipt row, and two readers that verify it |
 | `docs/strategy/35-emulation-and-data-science.md` | What the on-chip-training and memristor work changes about the join, what it does not, and what the adversarial review changed |
+| `docs/strategy/36-false-complete-challenge.md` | What happens when a receipt chain lies: a validly re-sealed forgery, two readers, and the over-claim it produces |
 
 ## The four findings that matter most
 
@@ -56,7 +57,9 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 **Strategy** — `20` the thesis · `21` the method · `23` the reversing plan · `24` open questions ·
 `25` the not-quite-best critique with build, test, experiment and research lists ·
 `28` the verification specification · `29` the verification conformance measurements ·
-`33` the join design, from the owner's three decisions
+`33` the join design, from the owner's three decisions ·
+`34` the first receipt and two readers · `35` the emulation and memristor synthesis ·
+`36` the false-complete challenge: a re-sealed forgery, two readers, and the over-claim it produces
 
 ## Reproduce
 

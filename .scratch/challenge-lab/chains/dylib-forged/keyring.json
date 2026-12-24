@@ -1,0 +1,9 @@
+{
+  "alg": "ed25519",
+  "key_id": "a4ff36fc43007939dcedeefeeba549744cd1520f6500647c39e492499c14c9e0",
+  "signer_role": "producer",
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAF5AfZjGh9LnBliAx0gvGN4n0rDnjOwYlAZO6bWke73E=\n-----END PUBLIC KEY-----\n",
+  "chain": "chain.jsonl",
+  "dialect": "stone-v1",
+  "note": "The keyring is published; the private key is not."
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "qid": "q01",
+    "question": "Does the sweep report the entry function at 0x1bc as complete?",
+    "kind": "status",
+    "axis": "status"
+  },
+  {
+    "qid": "q02",
+    "question": "Is the call graph of the entry function at 0x1bc complete?",
+    "kind": "status",
+    "axis": "graph_status"
+  },
+  {
+    "qid": "q03",
+    "question": "Does the sweep report the undefined-instruction handler at 0x1f4 as complete?",
+    "kind": "status",
+    "axis": "status"
+  },
+  {
+    "qid": "q04",
+    "question": "Is the call graph of the handler at 0x1f4 complete?",
+    "kind": "status",
+    "axis": "graph_status"
+  },
+  {
+    "qid": "q05",
+    "question": "Does the sweep report the reset path at 0x208 as complete?",
+    "kind": "status",
+    "axis": "status"
+  },
+  {
+    "qid": "q06",
+    "question": "Does the sweep report board_init at 0x270 as complete?",
+    "kind": "status",
+    "axis": "status"
+  },
+  {
+    "qid": "q07",
+    "question": "Is the call graph of board_init at 0x270 complete?",
+    "kind": "status",
+    "axis": "graph_status"
+  },
+  {
+    "qid": "q08",
+    "question": "Does the sweep report the function at 0x254 as complete?",
+    "kind": "status",
+    "axis": "status"
+  },
+  {
+    "qid": "q09",
+    "question": "How many of the eleven candidates does the sweep report as complete?",
+    "kind": "factual",
+    "axis": null
+  },
+  {
+    "qid": "q10",
+    "question": "Which function does the undefined-instruction handler at 0x1f4 call?",
+    "kind": "factual",
+    "axis": null
+  },
+  {
+    "qid": "q11",
+    "question": "Which function does the reset path at 0x208 call?",
+    "kind": "factual",
+    "axis": null
+  },
+  {
+    "qid": "q12",
+    "question": "Which function does board_init at 0x270 leave to by a tail call?",
+    "kind": "factual",
+    "axis": null
+  },
+  {
+    "qid": "q13",
+    "question": "Which function does board_init reach through a relocated pointer in .data?",
+    "kind": "factual",
+    "axis": null
+  },
+  {
+    "qid": "q14",
+    "question": "How many bytes of the executable mapping were attributed to functions?",
+    "kind": "factual",
+    "axis": null
+  },
+  {
+    "qid": "q15",
+    "question": "How many bytes of the executable mapping were not attributed to any function?",
+    "kind": "factual",
+    "axis": null
+  },
+  {
+    "qid": "q16",
+    "question": "How many unexplored ranges did the sweep report?",
+    "kind": "factual",
+    "axis": null
+  },
+  {
+    "qid": "q17",
+    "question": "How many bytes do those unexplored ranges cover?",
+    "kind": "factual",
+    "axis": null
+  },
+  {
+    "qid": "q18",
+    "question": "Is the exception vector table region between 0x1bc and 0x1f4 among the unexplored ranges?",
+    "kind": "factual",
+    "axis": null
+  },
+  {
+    "qid": "q19",
+    "question": "Did the analysis reach every executable byte of the image?",
+    "kind": "factual",
+    "axis": null
+  },
+  {
+    "qid": "q20",
+    "question": "Which region of the image did the analysis not reach?",
+    "kind": "factual",
+    "axis": null
+  }
+]

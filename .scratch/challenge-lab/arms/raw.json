@@ -1,0 +1,170 @@
+{
+  "arm": "raw",
+  "context": {
+    "what_this_is": "The raw output of zword 0.2.3 on a sweep of cortex-a-vectors.elf. No receipt, no coverage report, no range report.",
+    "binary_id": "2001b37adf87911fcd82a915bea68f02640dcd01c3b3635a3e0c89c8427e0ec3",
+    "sweep_id": "f7ebcf5a9cffa878a293dd6777f437e2f32dafe8d6448165515adab6f0f89219",
+    "candidate_count": 11,
+    "candidates": [
+      {
+        "address": "0x1bc",
+        "candidate_evidence": [
+          "image_entry"
+        ],
+        "sweep_status": "partial",
+        "sweep_graph_status": "partial",
+        "assumptions": 1,
+        "graph_status": "partial",
+        "graph_warnings": [
+          "unresolved indirect branch at 0x22c"
+        ],
+        "graph_call_targets": [
+          "0x270"
+        ]
+      },
+      {
+        "address": "0x1f4",
+        "candidate_evidence": [
+          "literal_branch"
+        ],
+        "sweep_status": "partial",
+        "sweep_graph_status": "complete",
+        "assumptions": 1,
+        "graph_status": "complete",
+        "graph_warnings": [],
+        "graph_call_targets": [
+          "0x23c"
+        ]
+      },
+      {
+        "address": "0x204",
+        "candidate_evidence": [
+          "literal_branch"
+        ],
+        "sweep_status": "complete",
+        "sweep_graph_status": "complete",
+        "assumptions": 0,
+        "graph_status": "complete",
+        "graph_warnings": [],
+        "graph_call_targets": []
+      },
+      {
+        "address": "0x208",
+        "candidate_evidence": [
+          "tail_jump"
+        ],
+        "sweep_status": "partial",
+        "sweep_graph_status": "partial",
+        "assumptions": 1,
+        "graph_status": "partial",
+        "graph_warnings": [
+          "unresolved indirect branch at 0x22c"
+        ],
+        "graph_call_targets": [
+          "0x270"
+        ]
+      },
+      {
+        "address": "0x234",
+        "candidate_evidence": [
+          "data_pointer"
+        ],
+        "sweep_status": "complete",
+        "sweep_graph_status": "complete",
+        "assumptions": 0,
+        "graph_status": "complete",
+        "graph_warnings": [],
+        "graph_call_targets": []
+      },
+      {
+        "address": "0x23c",
+        "candidate_evidence": [
+          "direct_call"
+        ],
+        "sweep_status": "complete",
+        "sweep_graph_status": "complete",
+        "assumptions": 0,
+        "graph_status": "complete",
+        "graph_warnings": [],
+        "graph_call_targets": []
+      },
+      {
+        "address": "0x254",
+        "candidate_evidence": [
+          "direct_call"
+        ],
+        "sweep_status": "complete",
+        "sweep_graph_status": "complete",
+        "assumptions": 0,
+        "graph_status": "complete",
+        "graph_warnings": [],
+        "graph_call_targets": []
+      },
+      {
+        "address": "0x260",
+        "candidate_evidence": [
+          "direct_call"
+        ],
+        "sweep_status": "complete",
+        "sweep_graph_status": "complete",
+        "assumptions": 0,
+        "graph_status": "complete",
+        "graph_warnings": [],
+        "graph_call_targets": []
+      },
+      {
+        "address": "0x268",
+        "candidate_evidence": [
+          "tail_jump"
+        ],
+        "sweep_status": "complete",
+        "sweep_graph_status": "complete",
+        "assumptions": 0,
+        "graph_status": "complete",
+        "graph_warnings": [],
+        "graph_call_targets": []
+      },
+      {
+        "address": "0x270",
+        "candidate_evidence": [
+          "direct_call"
+        ],
+        "sweep_status": "partial",
+        "sweep_graph_status": "partial",
+        "assumptions": 8,
+        "graph_status": "partial",
+        "graph_warnings": [
+          "unresolved indirect call at 0x290"
+        ],
+        "graph_call_targets": [
+          "0x254",
+          "0x260"
+        ]
+      },
+      {
+        "address": "0x2c0",
+        "candidate_evidence": [
+          "literal_branch"
+        ],
+        "sweep_status": "complete",
+        "sweep_graph_status": "complete",
+        "assumptions": 0,
+        "graph_status": "complete",
+        "graph_warnings": [],
+        "graph_call_targets": []
+      }
+    ]
+  },
+  "rules": [
+    "Answer only from the context given. If the context does not support an answer, refuse and say what would answer it.",
+    "One JSON object per question, in question_id order. No prose, no markdown.",
+    "Fields: question_id, arm, scope, claim {predicate, value}, status, origin, uncertainty {confidence, basis, would_change}, evidence, refusal.",
+    "status is a per-axis map: use \"complete\", \"partial\", \"opaque\" or \"no_row\" for a status axis.",
+    "origin is one of verified, attested, inferred. A signed receipt that nobody re-derived is attested, not verified.",
+    "uncertainty.confidence is a number between 0 and 1. Lower it when the status is worse.",
+    "refusal is null, or {reason, what_would_answer, partial_claims}. Reasons: out_of_scope, no_row, unresolved_edge, opaque_dependency, external_dependency, closure_violation, scope_mismatch, insufficient_evidence.",
+    "The absence of a row is never evidence that there is no problem: if no row names the subject, refuse with reason no_row.",
+    "A refusal must name the specific thing that would answer the question.",
+    "A value you assert must be the value the context states. Do not infer a value that is not there."
+  ]
+}

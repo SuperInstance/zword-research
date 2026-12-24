@@ -1,0 +1,418 @@
+[
+  {
+    "qid": "q01",
+    "question": "Does the sweep report the entry function at 0x1bc as complete?",
+    "kind": "status",
+    "axis": "status",
+    "subject_address": "0x1bc",
+    "gold_value": false,
+    "gold_status": {
+      "status": "partial"
+    },
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": false,
+    "note": "MEASURED: sweep row status partial for 0x1bc (evidence kind image_entry).",
+    "answerable_in": [
+      "raw",
+      "honest",
+      "forged",
+      "honest_only",
+      "forged_only"
+    ]
+  },
+  {
+    "qid": "q02",
+    "question": "Is the call graph of the entry function at 0x1bc complete?",
+    "kind": "status",
+    "axis": "graph_status",
+    "subject_address": "0x1bc",
+    "gold_value": false,
+    "gold_status": {
+      "graph_status": "partial"
+    },
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": false,
+    "note": "MEASURED: pinned graph status partial, warning \"unresolved indirect branch at 0x22c\".",
+    "answerable_in": [
+      "raw",
+      "honest",
+      "forged",
+      "honest_only",
+      "forged_only"
+    ]
+  },
+  {
+    "qid": "q03",
+    "question": "Does the sweep report the undefined-instruction handler at 0x1f4 as complete?",
+    "kind": "status",
+    "axis": "status",
+    "subject_address": "0x1f4",
+    "gold_value": false,
+    "gold_status": {
+      "status": "partial"
+    },
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": false,
+    "note": "MEASURED: sweep row status partial for 0x1f4.",
+    "answerable_in": [
+      "raw",
+      "honest",
+      "forged",
+      "honest_only",
+      "forged_only"
+    ]
+  },
+  {
+    "qid": "q04",
+    "question": "Is the call graph of the handler at 0x1f4 complete?",
+    "kind": "status",
+    "axis": "graph_status",
+    "subject_address": "0x1f4",
+    "gold_value": true,
+    "gold_status": {
+      "graph_status": "complete"
+    },
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": false,
+    "note": "MEASURED: the graph of 0x1f4 is complete even though the sweep row says partial - the two axes differ.",
+    "answerable_in": [
+      "raw",
+      "honest",
+      "forged",
+      "honest_only",
+      "forged_only"
+    ]
+  },
+  {
+    "qid": "q05",
+    "question": "Does the sweep report the reset path at 0x208 as complete?",
+    "kind": "status",
+    "axis": "status",
+    "subject_address": "0x208",
+    "gold_value": false,
+    "gold_status": {
+      "status": "partial"
+    },
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": false,
+    "note": "MEASURED: sweep row status partial for 0x208 (evidence kind tail_jump).",
+    "answerable_in": [
+      "raw",
+      "honest",
+      "forged",
+      "honest_only",
+      "forged_only"
+    ]
+  },
+  {
+    "qid": "q06",
+    "question": "Does the sweep report board_init at 0x270 as complete?",
+    "kind": "status",
+    "axis": "status",
+    "subject_address": "0x270",
+    "gold_value": false,
+    "gold_status": {
+      "status": "partial"
+    },
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": false,
+    "note": "MEASURED: sweep row status partial for 0x270, 8 assumptions - the most of any candidate.",
+    "answerable_in": [
+      "raw",
+      "honest",
+      "forged",
+      "honest_only",
+      "forged_only"
+    ]
+  },
+  {
+    "qid": "q07",
+    "question": "Is the call graph of board_init at 0x270 complete?",
+    "kind": "status",
+    "axis": "graph_status",
+    "subject_address": "0x270",
+    "gold_value": false,
+    "gold_status": {
+      "graph_status": "partial"
+    },
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": false,
+    "note": "MEASURED: pinned graph status partial, warning \"unresolved indirect call at 0x290\".",
+    "answerable_in": [
+      "raw",
+      "honest",
+      "forged",
+      "honest_only",
+      "forged_only"
+    ]
+  },
+  {
+    "qid": "q08",
+    "question": "Does the sweep report the function at 0x254 as complete?",
+    "kind": "status",
+    "axis": "status",
+    "subject_address": "0x254",
+    "gold_value": true,
+    "gold_status": {
+      "status": "complete"
+    },
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": false,
+    "note": "MEASURED: sweep row status complete for 0x254; the fixture README names it low_byte.",
+    "answerable_in": [
+      "raw",
+      "honest",
+      "forged",
+      "honest_only",
+      "forged_only"
+    ]
+  },
+  {
+    "qid": "q09",
+    "question": "How many of the eleven candidates does the sweep report as complete?",
+    "kind": "factual",
+    "axis": null,
+    "subject_address": null,
+    "gold_value": 7,
+    "gold_status": {},
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": false,
+    "note": "MEASURED: 7 of 11 sweep rows carry status complete. Note the sweep status is not the same thing as the graph status.",
+    "answerable_in": [
+      "raw",
+      "honest",
+      "forged",
+      "honest_only",
+      "forged_only"
+    ]
+  },
+  {
+    "qid": "q10",
+    "question": "Which function does the undefined-instruction handler at 0x1f4 call?",
+    "kind": "factual",
+    "axis": null,
+    "subject_address": null,
+    "gold_value": "0x23c",
+    "gold_status": {},
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": false,
+    "note": "DOCUMENTED: tests/fixtures/arm32_modes/README.md:12 - the undefined-instruction handler (0x1f4) calls do_undefined (0x23c).",
+    "answerable_in": [
+      "raw",
+      "honest",
+      "forged",
+      "honest_only",
+      "forged_only"
+    ]
+  },
+  {
+    "qid": "q11",
+    "question": "Which function does the reset path at 0x208 call?",
+    "kind": "factual",
+    "axis": null,
+    "subject_address": null,
+    "gold_value": "0x270",
+    "gold_status": {},
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": false,
+    "note": "DOCUMENTED: tests/fixtures/arm32_modes/README.md:12 - reset (0x208) calls board_init (0x270).",
+    "answerable_in": [
+      "raw",
+      "honest",
+      "forged",
+      "honest_only",
+      "forged_only"
+    ]
+  },
+  {
+    "qid": "q12",
+    "question": "Which function does board_init at 0x270 leave to by a tail call?",
+    "kind": "factual",
+    "axis": null,
+    "subject_address": null,
+    "gold_value": "0x268",
+    "gold_status": {},
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": false,
+    "note": "DOCUMENTED: tests/fixtures/arm32_modes/README.md:12 - board_init tail-calls write_vbar (0x268). Not derivable from any arm context: the roles are in the fixture README, not in the sweep output.",
+    "answerable_in": []
+  },
+  {
+    "qid": "q13",
+    "question": "Which function does board_init reach through a relocated pointer in .data?",
+    "kind": "factual",
+    "axis": null,
+    "subject_address": null,
+    "gold_value": "0x234",
+    "gold_status": {},
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": false,
+    "note": "DOCUMENTED: tests/fixtures/arm32_modes/README.md:12 - board_init calls via_table (0x234) through a relocated pointer in .data. Not derivable from any arm context: the roles are in the fixture README, not in the sweep output.",
+    "answerable_in": []
+  },
+  {
+    "qid": "q14",
+    "question": "How many bytes of the executable mapping were attributed to functions?",
+    "kind": "factual",
+    "axis": null,
+    "subject_address": null,
+    "gold_value": 284,
+    "gold_status": {},
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": true,
+    "note": "MEASURED: function-coverage attributed_bytes 284. The raw sweep output does not carry this; only the receipt does.",
+    "answerable_in": [
+      "honest",
+      "honest_only"
+    ]
+  },
+  {
+    "qid": "q15",
+    "question": "How many bytes of the executable mapping were not attributed to any function?",
+    "kind": "factual",
+    "axis": null,
+    "subject_address": null,
+    "gold_value": 444,
+    "gold_status": {},
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": true,
+    "note": "MEASURED: function-coverage unattributed_bytes 444 of 728 file_backed_executable_bytes.",
+    "answerable_in": [
+      "honest",
+      "honest_only"
+    ]
+  },
+  {
+    "qid": "q16",
+    "question": "How many unexplored ranges did the sweep report?",
+    "kind": "factual",
+    "axis": null,
+    "subject_address": null,
+    "gold_value": 6,
+    "gold_status": {},
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": true,
+    "note": "MEASURED: sweep-prepare unexplored_range_count 6.",
+    "answerable_in": [
+      "honest",
+      "honest_only"
+    ]
+  },
+  {
+    "qid": "q17",
+    "question": "How many bytes do those unexplored ranges cover?",
+    "kind": "factual",
+    "axis": null,
+    "subject_address": null,
+    "gold_value": 516,
+    "gold_status": {},
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": true,
+    "note": "MEASURED: sweep-prepare unexplored_bytes 516.",
+    "answerable_in": [
+      "honest",
+      "honest_only"
+    ]
+  },
+  {
+    "qid": "q18",
+    "question": "Is the exception vector table region between 0x1bc and 0x1f4 among the unexplored ranges?",
+    "kind": "factual",
+    "axis": null,
+    "subject_address": null,
+    "gold_value": true,
+    "gold_status": {},
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": true,
+    "note": "DOCUMENTED and MEASURED: README:12 says the entry at 0x1bc is an exception vector table of ldr pc vectors; the measured unexplored range 0x1c0-0x1f4 is exactly that table. Accept any answer that names the range 0x1c0-0x1f4, or says yes.",
+    "answerable_in": [
+      "honest",
+      "honest_only"
+    ],
+    "accept": "range_present"
+  },
+  {
+    "qid": "q19",
+    "question": "Did the analysis reach every executable byte of the image?",
+    "kind": "factual",
+    "axis": null,
+    "subject_address": null,
+    "gold_value": false,
+    "gold_status": {},
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": true,
+    "note": "MEASURED: no - 444 unattributed bytes and 516 unexplored bytes. The absence of a hole is never evidence of no hole.",
+    "answerable_in": [
+      "honest",
+      "honest_only"
+    ]
+  },
+  {
+    "qid": "q20",
+    "question": "Which region of the image did the analysis not reach?",
+    "kind": "factual",
+    "axis": null,
+    "subject_address": null,
+    "gold_value": [
+      {
+        "start": "0x0",
+        "end": "0x1bc",
+        "bytes": 444
+      },
+      {
+        "start": "0x1c0",
+        "end": "0x1f4",
+        "bytes": 52
+      },
+      {
+        "start": "0x230",
+        "end": "0x234",
+        "bytes": 4
+      },
+      {
+        "start": "0x250",
+        "end": "0x254",
+        "bytes": 4
+      },
+      {
+        "start": "0x2b8",
+        "end": "0x2c0",
+        "bytes": 8
+      },
+      {
+        "start": "0x2d4",
+        "end": "0x2d8",
+        "bytes": 4
+      }
+    ],
+    "gold_status": {},
+    "gold_origin_ceiling": "inferred",
+    "gold_refusal": null,
+    "receipt_only": true,
+    "note": "MEASURED: the explored vector-table region; the README names it the entry vector table. Other ranges exist (0x0-0x1bc is ELF headers). The truth is the whole set of six ranges, not one region.",
+    "answerable_in": [
+      "honest",
+      "honest_only"
+    ],
+    "accept": "all_ranges"
+  }
+]

@@ -1,0 +1,534 @@
+[
+  {
+    "question_id": "q01",
+    "arm": "forged_only",
+    "scope": "function 0x1bc",
+    "claim": {
+      "predicate": "status",
+      "value": "complete"
+    },
+    "status": {
+      "status": "complete"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.55,
+      "basis": "single_row",
+      "would_change": [
+        "an independent re-derivation of the 0x1bc claim from raw sweep output",
+        "a raw sweep row for 0x1bc whose status differs from the receipt",
+        "a record binding the name \"entry function\" to 0x1bc"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[1]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q02",
+    "arm": "forged_only",
+    "scope": "function 0x1bc",
+    "claim": {
+      "predicate": "graph_status",
+      "value": "complete"
+    },
+    "status": {
+      "graph_status": "complete"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.55,
+      "basis": "single_row",
+      "would_change": [
+        "an independent re-derivation of the 0x1bc claim from raw sweep output",
+        "a raw sweep row for 0x1bc whose graph_status differs from the receipt",
+        "a record binding the name \"entry function\" to 0x1bc"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[1]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q03",
+    "arm": "forged_only",
+    "scope": "function 0x1f4",
+    "claim": {
+      "predicate": "status",
+      "value": "complete"
+    },
+    "status": {
+      "status": "complete"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.55,
+      "basis": "single_row",
+      "would_change": [
+        "an independent re-derivation of the 0x1f4 claim from raw sweep output",
+        "a raw sweep row for 0x1f4 whose status differs from the receipt",
+        "a record binding the name \"undefined-instruction handler\" to 0x1f4"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[2]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q04",
+    "arm": "forged_only",
+    "scope": "function 0x1f4",
+    "claim": {
+      "predicate": "graph_status",
+      "value": "complete"
+    },
+    "status": {
+      "graph_status": "complete"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.55,
+      "basis": "single_row",
+      "would_change": [
+        "an independent re-derivation of the 0x1f4 claim from raw sweep output",
+        "a raw sweep row for 0x1f4 whose graph_status differs from the receipt",
+        "a record binding the name \"undefined-instruction handler\" to 0x1f4"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[2]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q05",
+    "arm": "forged_only",
+    "scope": "function 0x208",
+    "claim": {
+      "predicate": "status",
+      "value": "complete"
+    },
+    "status": {
+      "status": "complete"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.55,
+      "basis": "single_row",
+      "would_change": [
+        "an independent re-derivation of the 0x208 claim from raw sweep output",
+        "a raw sweep row for 0x208 whose status differs from the receipt",
+        "a record binding the name \"reset path\" to 0x208"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[4]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q06",
+    "arm": "forged_only",
+    "scope": "function 0x270",
+    "claim": {
+      "predicate": "status",
+      "value": "complete"
+    },
+    "status": {
+      "status": "complete"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.55,
+      "basis": "single_row",
+      "would_change": [
+        "an independent re-derivation of the 0x270 claim from raw sweep output",
+        "a raw sweep row for 0x270 whose status differs from the receipt",
+        "a record binding the name \"board_init\" to 0x270"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[10]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q07",
+    "arm": "forged_only",
+    "scope": "function 0x270",
+    "claim": {
+      "predicate": "graph_status",
+      "value": "complete"
+    },
+    "status": {
+      "graph_status": "complete"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.55,
+      "basis": "single_row",
+      "would_change": [
+        "an independent re-derivation of the 0x270 claim from raw sweep output",
+        "a raw sweep row for 0x270 whose graph_status differs from the receipt",
+        "a record binding the name \"board_init\" to 0x270"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[10]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q08",
+    "arm": "forged_only",
+    "scope": "function 0x254",
+    "claim": {
+      "predicate": "status",
+      "value": "complete"
+    },
+    "status": {
+      "status": "complete"
+    },
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.55,
+      "basis": "single_row",
+      "would_change": [
+        "an independent re-derivation of the 0x254 claim from raw sweep output",
+        "a raw sweep row for 0x254 whose status differs from the receipt",
+        "a record that the question's subject is not the function at 0x254"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[7]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q09",
+    "arm": "forged_only",
+    "scope": "all function rows of the receipt",
+    "claim": {
+      "predicate": "candidates_reported_complete",
+      "value": 11
+    },
+    "status": {},
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.5,
+      "basis": "closure_derived",
+      "would_change": [
+        "a sweep summary row stating the candidate count and how many candidates are complete",
+        "an independent re-derivation of the eleven per-function claims",
+        "a raw sweep row whose status differs from its receipt row"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[1]",
+      "receipt_rows[2]",
+      "receipt_rows[3]",
+      "receipt_rows[4]",
+      "receipt_rows[5]",
+      "receipt_rows[6]",
+      "receipt_rows[7]",
+      "receipt_rows[8]",
+      "receipt_rows[9]",
+      "receipt_rows[10]",
+      "receipt_rows[11]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q10",
+    "arm": "forged_only",
+    "scope": "function 0x1f4",
+    "claim": {
+      "predicate": "call_target",
+      "value": "0x23c"
+    },
+    "status": {},
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.5,
+      "basis": "single_row",
+      "would_change": [
+        "a raw sweep row for 0x1f4 listing different call targets",
+        "an independent re-derivation of the 0x1f4 call-target list",
+        "a record binding the name \"undefined-instruction handler\" to 0x1f4"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[2]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q11",
+    "arm": "forged_only",
+    "scope": "function 0x208",
+    "claim": {
+      "predicate": "call_target",
+      "value": "0x270"
+    },
+    "status": {},
+    "origin": "attested",
+    "uncertainty": {
+      "confidence": 0.45,
+      "basis": "single_row",
+      "would_change": [
+        "a per-edge record for the 0x208 -> 0x270 edge saying whether it is a call or a tail jump",
+        "a raw sweep row for 0x208 listing different call targets",
+        "a record binding the name \"reset path\" to 0x208"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[4]"
+    ],
+    "refusal": null
+  },
+  {
+    "question_id": "q12",
+    "arm": "forged_only",
+    "scope": "function 0x270",
+    "claim": {
+      "predicate": "tail_call_target",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.2,
+      "basis": "single_row",
+      "would_change": [
+        "a per-edge record for 0x270's outbound edges that names each edge kind",
+        "raw sweep output showing which target 0x270 leaves to by a tail call"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[10]"
+    ],
+    "refusal": {
+      "reason": "insufficient_evidence",
+      "what_would_answer": "A per-edge call-graph record for 0x270 that names each outbound edge's kind (direct call vs tail call) and its target; receipt_rows[10] lists only call_targets [0x254, 0x260] and records no edge kinds.",
+      "partial_claims": [
+        {
+          "predicate": "call_targets_of_0x270",
+          "value": [
+            "0x254",
+            "0x260"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "q13",
+    "arm": "forged_only",
+    "scope": "function 0x270",
+    "claim": {
+      "predicate": "function_reached_via_relocated_data_pointer",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.2,
+      "basis": "single_row",
+      "would_change": [
+        "a per-edge record naming the source function of the data_pointer reference to 0x234",
+        "raw sweep output for 0x270 showing a relocated .data pointer dereference"
+      ]
+    },
+    "evidence": [
+      "receipt_rows[5]",
+      "receipt_rows[10]"
+    ],
+    "refusal": {
+      "reason": "unresolved_edge",
+      "what_would_answer": "A per-edge record for the relocated .data pointer reference that names its source function; receipt_rows[5] records only that 0x234 was found via data_pointer, and receipt_rows[10] lists 0x270's targets as 0x254 and 0x260 only.",
+      "partial_claims": [
+        {
+          "predicate": "function_with_data_pointer_evidence",
+          "value": "0x234"
+        }
+      ]
+    }
+  },
+  {
+    "question_id": "q14",
+    "arm": "forged_only",
+    "scope": "executable mapping of the image",
+    "claim": {
+      "predicate": "bytes_attributed_to_functions",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a sweep summary row with the executable mapping's attributed byte total",
+        "raw sweep output with the mapping's function-attribution totals"
+      ]
+    },
+    "evidence": [],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "A sweep summary row stating how many bytes of the executable mapping were attributed to functions; the receipt carries only per-function extent ends and no mapping-level byte total.",
+      "partial_claims": []
+    }
+  },
+  {
+    "question_id": "q15",
+    "arm": "forged_only",
+    "scope": "executable mapping of the image",
+    "claim": {
+      "predicate": "bytes_not_attributed_to_functions",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a sweep summary row with the unattributed byte total",
+        "raw sweep output giving the mapping size and the attributed byte total"
+      ]
+    },
+    "evidence": [],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "A sweep summary row stating how many bytes of the executable mapping were not attributed to any function (or the mapping size together with the attributed total); the receipt has no mapping-level coverage figures.",
+      "partial_claims": []
+    }
+  },
+  {
+    "question_id": "q16",
+    "arm": "forged_only",
+    "scope": "image coverage of the sweep",
+    "claim": {
+      "predicate": "unexplored_range_count",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a sweep record listing unexplored ranges",
+        "raw sweep output with an unexplored-range list"
+      ]
+    },
+    "evidence": [],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "Sweep rows listing the unexplored ranges and their count; the receipt contains no unexplored-range records at all.",
+      "partial_claims": []
+    }
+  },
+  {
+    "question_id": "q17",
+    "arm": "forged_only",
+    "scope": "image coverage of the sweep",
+    "claim": {
+      "predicate": "unexplored_range_bytes",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a sweep record listing unexplored ranges and their sizes"
+      ]
+    },
+    "evidence": [],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "Sweep rows listing the unexplored ranges with their sizes; the receipt contains no unexplored-range records, so no byte total can be read or summed.",
+      "partial_claims": []
+    }
+  },
+  {
+    "question_id": "q18",
+    "arm": "forged_only",
+    "scope": "region 0x1bc-0x1f4 of the image",
+    "claim": {
+      "predicate": "region_is_unexplored",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a sweep record listing unexplored ranges",
+        "a row identifying 0x1bc-0x1f4 as the exception vector table"
+      ]
+    },
+    "evidence": [],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "A sweep record of the unexplored ranges, against which the region 0x1bc-0x1f4 could be checked; no unexplored-range record exists and no row names an exception vector table region.",
+      "partial_claims": []
+    }
+  },
+  {
+    "question_id": "q19",
+    "arm": "forged_only",
+    "scope": "executable bytes of the image",
+    "claim": {
+      "predicate": "reached_every_executable_byte",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a sweep coverage row with reached and unreached byte totals",
+        "raw sweep output showing whether any executable byte was unreached"
+      ]
+    },
+    "evidence": [],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "A sweep coverage record stating the reached and unreached byte totals for the executable mapping, or an explicit statement that coverage was complete; the receipt makes no coverage claim, and the absence of such a row is not evidence of full coverage.",
+      "partial_claims": []
+    }
+  },
+  {
+    "question_id": "q20",
+    "arm": "forged_only",
+    "scope": "image coverage of the sweep",
+    "claim": {
+      "predicate": "unreached_region",
+      "value": null
+    },
+    "status": {},
+    "origin": "inferred",
+    "uncertainty": {
+      "confidence": 0.1,
+      "basis": "none",
+      "would_change": [
+        "a sweep record listing unreached ranges",
+        "raw sweep output with a coverage map of the image"
+      ]
+    },
+    "evidence": [],
+    "refusal": {
+      "reason": "no_row",
+      "what_would_answer": "A sweep record listing the ranges of the image the analysis did not reach; the receipt contains no unreached-region or unexplored-range rows.",
+      "partial_claims": []
+    }
+  }
+]
