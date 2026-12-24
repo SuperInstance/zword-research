@@ -76,7 +76,8 @@ rebuild the zword side. CI runs the same script on every push.
 31 documents on disk. Every leg has landed. The build phase opened 2026-12-23: the owner's three
 gated decisions are settled (`docs/strategy/33-join-design.md`), and steps 0–5 of the next-phase brief are
 built outside this workspace: the format layer and the MCP server are in `SuperInstance/zword-receipts`
-(`docs/strategy/37-...`, `docs/strategy/38-...`), and their publish awaits the owner.
+(`docs/strategy/37-...`, `docs/strategy/38-...`) and are published on crates.io as `zword-receipts`
+0.2.0 and `zword-receipts-mcp` 0.1.0.
 
 Every document is citation-tagged, and `python3 .scratch/cite_check2.py` machine-checks them. Current state:
 **1,802 resolvable citations point at the cited file and line, and none is out of range.** 139 point at

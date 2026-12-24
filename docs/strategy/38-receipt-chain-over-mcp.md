@@ -134,10 +134,10 @@ the protocol is small. [INFERRED]
 
 ## 8. Results
 
-*Built and measured. The layer gained the append path (`SuperInstance/zword-receipts` @ `816914e`, version
-0.2.0) and the server is in the same repository @ `3e568ea` (crate `zword-receipts-mcp`, version 0.1.0).
-Both are MIT, and CI is green: format, clippy, tests, and a publish dry run. **Neither is on crates.io
-yet** — the publish is the owner call, and §8.5 says exactly what it waits on.*
+*Built, measured, and published. The layer gained the append path and the server is in the same
+repository (`SuperInstance/zword-receipts` @ `a9550b3`: the append path at `816914e`, the server at
+`3e568ea`). Both crates are MIT, both are on crates.io, and CI is green: format, clippy, tests, and a
+publish dry run for each crate.*
 
 ### 8.1 The append path belongs to the layer
 
@@ -235,20 +235,36 @@ The upstream is the reference for the surface, not for the law. Three difference
 | an unnamed signer | an ed25519 row with no `sigKeyFp` is refused outright, `E_MISSING_FIELD` (`quilt-mcp-receipts/server.mjs:379`) | accepted when it verifies under a key the chain trusts, `E_BAD_SIGNATURE` otherwise | the dialect is five fields, no more and no fewer, and the layer own rows are five-field rows |
 | the keyring | the caller passes the keyring with the append (`quilt-mcp-receipts/server.mjs:393`) | the server holds a trust store, and a signer it does not hold is `E_UNKNOWN_SIGNER` | a trust root the server controls is a trust root; a caller-supplied keyring proves nothing to the server |
 
-### 8.5 The publish is waiting on one thing
+### 8.5 Published, and checked from outside
 
-The layer publish dry run passes: 48 files, 307.0 KiB packaged. The server dry run cannot run yet, and
-the reason is exact — the server depends on the layer by version, and the layer is not on crates.io yet:
+Both crates are on crates.io under MIT, published 2026-12-24: `zword-receipts` 0.2.0 (48 files, 307.0 KiB
+packaged) and `zword-receipts-mcp` 0.1.0 (14 files, 77.3 KiB packaged), rust-version 1.76, neither yanked.
+[VERIFIED]
+
+The server dry run could not run until the layer was live — the server depends on the layer by version,
+and the error said so exactly:
 
 ```
-error: failed to prepare local package for uploading
-
-Caused by:
-  failed to select a version for the requirement `zword-receipts = "^0.2.0"`
-  candidate versions found which didn't match: 0.1.0
+failed to select a version for the requirement `zword-receipts = "^0.2.0"`
+candidate versions found which didn't match: 0.1.0
 ```
 
-Publishing the layer first unblocks it. Both publishes are MIT, and both are the owner call. [VERIFIED]
+With the layer published, both dry runs pass, and two checks from outside confirm the published
+artefacts and nothing else: [VERIFIED]
+
+- **A fresh consumer** that depends only on `zword-receipts = "0.2.0"` emitted a `qmr1` chain from the
+  ARM32 fixture — 14 rows, tip
+  `ffbe4cd1dfe8f3e08809c7f9a085b0a4f4be8505c9c386a7332145501c0b2777`, the same tip as
+  `37-format-layer-and-blind-spot-receipt.md` §8.1, because the id covers the body and not the
+  signature — verified it (`chain_ok`, `signature_ok`, `covers_tip`), appended a row signed by a second
+  key through the published append path, and re-verified the 15-row chain under both signers. A forged
+  row was refused with `E_HASH_MISMATCH`.
+- **The server installed from the registry** (`cargo install zword-receipts-mcp --version 0.1.0`) and
+  driven by the upstream own client code: `ALL CHECKS PASSED`.
+
+The layer docs are on docs.rs (`zword-receipts` 0.2.0, HTTP 200). The server crate is a binary with no
+library target, so docs.rs has nothing to render for it: its contract is its README, the protocol, and
+`spec/append.md`. [VERIFIED]
 
 ### 8.6 What this does not settle
 
@@ -267,7 +283,8 @@ Publishing the layer first unblocks it. Both publishes are MIT, and both are the
 
 ## 9. What the next step is
 
-The chain is now addressable, auditable and appendable over MCP, and the audit itself writes a row — in
-its own chain, so the subject is provably untouched. What is left of step 4 is the publish and the owner
-decisions about the keyring; and what is left of the plan is the graph over the chain
-(`33-join-design.md` §5), which now has a chain to hang from. [INFERRED]
+The chain is now addressable, auditable and appendable over MCP, the audit itself writes a row — in its
+own chain, so the subject is provably untouched, and both crates are published. What is left of step 4 is
+the owner decision about the keyring — who may append, and what a model row is worth against an engine
+row; and what is left of the plan is the graph over the chain (`33-join-design.md` §5), which now has a
+chain to hang from. [INFERRED]
