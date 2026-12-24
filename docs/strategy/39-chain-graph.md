@@ -1,6 +1,6 @@
 # The chain graph: an index over the receipts
 
-> Author: lead (Mavis) · Date: 2026-12-24 · Status: **design settled by measurement; not built**
+> Author: lead (Mavis) · Date: 2026-12-24 · Status: **built: the layer ships it as `zword-receipts` 0.3.0**
 > Purpose: specify the graph rule 2.2 asks for — a receipt is an edge in a live graph, not a row in a file
 > (`33-join-design.md` §2.2) — as a capability of the receipts layer.
 > Method: four candidate edge models, built over the measured ARM32 chains and scored by the questions a
@@ -148,6 +148,11 @@ One relation per asserted fact. The relations the layer derives, per row kind:
 | `receipt.verification` | `chain --verifies--> chain` |
 | anything else | `chain --<kind>--> receipt:<id>` — the fallback |
 
+A verification row names its subject by `subject.chain_id` when it carries one. When it carries
+only a label — `subject.chain`, a path or a name — the graph does **not** invent an id for it: the
+edge points at the fallback node `receipt:<id>`, and the receipt is listed by `unaddressed()`.
+Rule 2.2 asks for a stable identifier, and a label is not one. [INFERRED]
+
 ### 5.3 The properties on an edge
 
 The facts the edge asserts, minus the envelope (the sequence, the ids, the hashes, the signature). A property
@@ -198,10 +203,46 @@ the lab — an independent implementation, written in another language — check
   is served is the fleet question `33-join-design.md` §5 leaves open. [UNVERIFIED]
 - **Whether a graph is a thing the fleet stores, or a view every consumer derives.** The layer supports both —
   the index is derived, serialisable, and checkable against the chain — and the choice is the substrate
-  question. [UNVERRED]
+  question. [UNVERIFIED]
 - **The pattern vocabulary.** This step answers *the graph is queryable by pattern*; it does not define the
   patterns pincher and lever-runner would query. That is the fleet question, and the open one in
   `33-join-design.md` §5. [UNVERIFIED]
 - **The verification rows name their subject by label, not by a stable id.** The server writes
   `subject.chain` as `run` or a path; rule 2.2 asks for a stable identifier. The graph reports these rows as
   unaddressed rather than inventing an id, and the fix belongs to the server crate. [VERIFIED]
+
+
+## 8. What was built, and what it measured
+
+The layer grew the graph in version 0.3.0 (`SuperInstance/zword-receipts` @ `24ab11d`, pushed
+2026-12-24): `src/graph.rs` (the module), `spec/graph.md` (the byte contract), `tests/graph.rs`
+(thirteen tests), `vectors/graph.json` (the index of the published ARM32 chain) and
+`conformance/verify_graph.py` (the independent reader). [VERIFIED]
+
+| the exit test | what it measured |
+|---|---|
+| 1. the shape | 44 nodes, 48 edges, 3.43 edges per receipt, over the published `qmr1` chain (14 receipts) |
+| 2. the rule properties | all five hold: every edge cites a receipt that is in the chain, every receipt is reachable, the edge ids are unique, both endpoints of every edge are nodes, and no edge carries a fact the chain does not carry |
+| 3. the eight questions | each answered from the edges touching the node it names — 4, 4, 4, 14, 7, 4, 14, 4 edges, 55 in all, and no question costs a walk of the 48-edge index |
+| 4. determinism | two builds give the same bytes, and the document survives the round trip through `to_index` and `from_index` |
+| 5. drift | a moved target or a dropped edge is detected by `verify_against`, and the verdict says which node or edge moved |
+| 6. the other dialect | the same code indexes the `stone-v1` chain — 45 nodes, 49 edges |
+| 7. the independent reader | the Python reader, written from the spec and not from the Rust, reproduces `vectors/graph.json` byte for byte |
+
+The battery was checked against a deliberate fault as well as a clean run: breaking the edge id
+scheme fails the vector test, and renaming the `calls` relation fails the question test. [VERIFIED]
+
+**One rule moved in the building.** The lab's model A gave a verification row a node
+`chain:<label>` — `chain:run` for the server's rows, which name their subject by a path or a
+name. The shipped layer does not: a row that names its subject by a stable `chain_id` gets a chain
+node, and a row that names it by a label gets the fallback node and is listed by `unaddressed()`.
+Neither measured chain holds a verification row, so the measured shapes are unchanged. [VERIFIED]
+
+**One honest list.** The published `stone-v1` chain holds one receipt that names nothing: the seal
+row, which is an annotation and not a claim. The graph lists it under `unaddressed()` rather than
+inventing an id for it. [VERIFIED]
+
+**What is still open.** The server's verification rows name their subject by label, so the graph
+reports them as unaddressed; the fix belongs to the server crate, not to this layer. And where the
+index is hosted — beside the chain or in the substrate store — is still the fleet question this
+document does not answer. [UNVERIFIED]
