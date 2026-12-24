@@ -23,6 +23,7 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 | `docs/strategy/29-verification-conformance.md` | What happened when a stranger actually tried — measured across four systems |
 | `docs/strategy/33-join-design.md` | What the owner's three decisions mean for the build, and what each rule forbids |
 | `docs/zword/19-ir-contract.md` | What a lifted function *is*: the IR, the schema ladder, the profile's bit space |
+| `docs/strategy/34-join-first-receipt.md` | The first receipt row, and two readers that verify it |
 
 ## The four findings that matter most
 

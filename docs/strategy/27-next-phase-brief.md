@@ -51,7 +51,8 @@ the seam, not a reason to push harder (`23-reversing-plan.md` §5).
 
 **Step 0 — a working copy.** `git clone upstream/zword .scratch/zword-work` (or a path outside this workspace).
 The clone is read-only and stays read-only. *Exit test:* `cargo build --locked` succeeds from the copy with
-`CARGO_TARGET_DIR` pointed at `.scratch/zword-target`.
+`CARGO_TARGET_DIR` pointed at `.scratch/zword-target`. **Done 2026-12-23:** the copy is at
+`/home/proart/projects/zword-join/zword`; `cargo build --locked --release` from it, 4m 34s.
 
 **Step 1 — state the IR contract.** Read `src/ir.rs` (9,124 lines, 47 `*_IR_SCHEMA_VERSION` declarations over 45
 distinct values, newest 61) and `src/decompile/profile.rs` (10,029 lines, `PassSet(pub u128)` with 99 bit
@@ -63,7 +64,9 @@ first prediction missed, the second was partial, and both are kept unedited.
 **Step 2 — emit one receipt row.** Take one real `sweep-page` payload, build a stone row
 `{seq, prev, body, id}` with a lean body, seal it with `stone.mjs`. *Exit test:* an exported chain file plus a published keyring, in a sandbox with no zword, no state
 directory and no network, re-derives genesis→tip and reports chain ok **and** signature ok **and**
-covers-tip, from two independent readers that agree (`28-verification-spec.md` §7).
+covers-tip, from two independent readers that agree (`28-verification-spec.md` §7). **Done 2026-12-23:**
+`docs/strategy/34-join-first-receipt.md` — a real sweep slice, sealed, signed, and verified by the reference
+reader and by an independent Python reader that agree.
 
 **Step 3 — make the format a layer, not a choice.** One trait or enum with four implementations — stone,
 `qmr1`/`qmr2`, `CellLedger`, clean-room — selected per project by configuration. The layer is specified in bytes
