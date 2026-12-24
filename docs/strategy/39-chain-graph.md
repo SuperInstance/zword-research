@@ -305,3 +305,19 @@ protocol test's four-tool list: fifty-five tests in the workspace, green. [VERIF
 **What this does not settle.** The server now serves the graph, which is an answer of convenience
 rather than of record: where the fleet stores a graph is still the substrate question this document
 does not answer. [UNVERIFIED]
+
+
+**Published.** `zword-receipts-mcp` 0.2.0 is on crates.io (15 files, 103.6 KiB packaged, MIT,
+rust-version 1.76, not yanked, published 2026-12-24) and it depends on `zword-receipts` >= 0.3.0, the
+layer that has the graph. The published 0.1.0 still rides the 0.2 layer and keeps working. [VERIFIED]
+
+**Checked from outside.** The binary was installed from the registry
+(`cargo install zword-receipts-mcp --version 0.2.0`, which pulled the layer 0.3.0), and against
+that installed binary: the upstream's own client passed all ten checks, and the graph tool over the
+published ARM32 chain answered 44 nodes, 48 edges and 14 receipts, with the question about 0x1bc
+answered in four edges — a hop — and the two verdicts true. [VERIFIED]
+
+One honest note about the verdicts: the server's signing mode has to match the chain's. A server
+started with a shared secret cannot check the signatures of an ed25519 chain, and the tool says so
+(`signature_ok: false`, `signature_why: "the signature at row 0 does not verify"`) rather than
+hiding it. [VERIFIED]
