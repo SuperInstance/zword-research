@@ -1,7 +1,11 @@
 import os, re, json, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CLONES = ["upstream/zword", "upstream/nomodem"]
+CLONES = ["upstream/zword", "upstream/quilt-stone", "upstream/quilt-mcp-receipts", "upstream/nomodem"]
+# A citation may name its clone explicitly, e.g. "quilt-stone/STONE-SPEC.md:52".
+# The prefix is stripped and the file must exist in that clone exactly.
+PREFIX = {"zword/": "upstream/zword", "quilt-stone/": "upstream/quilt-stone",
+          "quilt-mcp-receipts/": "upstream/quilt-mcp-receipts", "nomodem/": "upstream/nomodem"}
 DOCS = []
 for base, dirs, files in os.walk(os.path.join(ROOT, "docs")):
     for f in files:
@@ -34,11 +38,21 @@ def resolve(path, clones):
     """Return (clone, relpath, guess). guess is set when the citation was under-specified
     and had to be matched by basename among several candidates.
 
+    A citation that names its clone ("quilt-stone/STONE-SPEC.md") is matched exactly
+    inside that clone, so two clones can hold same-named files without making the
+    citation ambiguous.
+
     The fallback used to return the first candidate os.walk happened to yield, which made
-    the whole audit machine-dependent: the same citation resolved to a different file on a
-    clean checkout. Candidates are now sorted and the shortest path wins, so the result is
-    reproducible — and every such citation is reported so it can be written out in full.
+    the whole audit machine-dependent: the same citation resolved to a different file on
+    a clean checkout. Candidates are now sorted and the shortest path wins, so the result is
+    reproducible - and every such citation is reported so it can be written out in full.
     """
+    for pref, clone in PREFIX.items():
+        if path.startswith(pref):
+            rel = path[len(pref):]
+            if rel in rel_paths.get(clone, set()):
+                return clone, rel, None
+
     for c in clones:
         if path in rel_paths[c]:
             return c, path, None
