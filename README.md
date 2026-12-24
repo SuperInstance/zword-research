@@ -27,6 +27,7 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 | `docs/strategy/35-emulation-and-data-science.md` | What the on-chip-training and memristor work changes about the join, what it does not, and what the adversarial review changed |
 | `docs/strategy/36-false-complete-challenge.md` | What happens when a receipt chain lies: a validly re-sealed forgery, two readers, and the over-claim it produces |
 | `docs/strategy/37-format-layer-and-blind-spot-receipt.md` | The receipt format as a pluggable layer with four dialects and conformance vectors, and the blind-spot receipt as a row the format cannot omit |
+| `docs/strategy/38-receipt-chain-over-mcp.md` | The receipt chain over MCP: read, verify and append, the two chains that make the exit test true, and the interoperability check against the upstream client |
 
 ## The four findings that matter most
 
@@ -61,7 +62,8 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 `33` the join design, from the owner's three decisions ·
 `34` the first receipt and two readers · `35` the emulation and memristor synthesis ·
 `36` the false-complete challenge: a re-sealed forgery, two readers, and the over-claim it produces ·
-`37` the format layer with four dialects, and the blind-spot receipt
+`37` the format layer with four dialects, and the blind-spot receipt ·
+`38` the receipt chain over MCP: read, verify and append
 
 ## Reproduce
 
