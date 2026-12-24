@@ -53,10 +53,12 @@ the seam, not a reason to push harder (`23-reversing-plan.md` §5).
 The clone is read-only and stays read-only. *Exit test:* `cargo build --locked` succeeds from the copy with
 `CARGO_TARGET_DIR` pointed at `.scratch/zword-target`.
 
-**Step 1 — state the IR contract.** Read `src/ir.rs` (9,124 lines, 46 `*_IR_SCHEMA_VERSION` constants) and
-`src/decompile/profile.rs` (10,029 lines, `PassSet(pub u128)` with 98 bit definitions reaching bit 121) end to
+**Step 1 — state the IR contract.** Read `src/ir.rs` (9,124 lines, 47 `*_IR_SCHEMA_VERSION` declarations over 45
+distinct values, newest 61) and `src/decompile/profile.rs` (10,029 lines, `PassSet(pub u128)` with 99 bit
+declarations, 98 of them ever set, reaching bit 121) end to
 end, and write what a lifted function *is*. *Exit test:* predict the JSON shape of a `decompile` reply for a
-known function **before** running it, then be right.
+known function **before** running it, then be right. **Done 2026-12-23:** `docs/zword/19-ir-contract.md`; the
+first prediction missed, the second was partial, and both are kept unedited.
 
 **Step 2 — emit one receipt row.** Take one real `sweep-page` payload, build a stone row
 `{seq, prev, body, id}` with a lean body, seal it with `stone.mjs`. *Exit test:* an exported chain file plus a published keyring, in a sandbox with no zword, no state
@@ -108,7 +110,11 @@ installation id or a signature (`29-verification-conformance.md` §8). The remai
 
 - **The upstream is idle.** Plan as fork-or-patch; do not plan around a PR being merged.
 - **F3 — `PassSet` is six bits from its ceiling** (bit 121 of 128). Widening is cheap now and breaking later.
-- **F4 — 46 global IR schema versions.** A consumer must understand a ladder, not a set of capabilities.
+  Read 2026-12-23: 99 declarations, 98 ever set, no guard, and the *profile-id* space already spends bit 127
+  (`docs/zword/19-ir-contract.md` §5).
+- **F4 — 47 global IR schema declarations over 45 distinct values** (newest 61; 50-59 unclaimed). A consumer
+  must understand a ladder, not a set of capabilities. The published count of 46 was wrong
+  (`docs/zword/19-ir-contract.md` §4).
 - **F7 — the CLI has no worker isolation** while the MCP server does. Anything that parses untrusted bytes on
   the CLI path inherits that asymmetry.
 - **The conformance claim is not self-contained.** `verify_all.mjs` scans siblings of its own directory and

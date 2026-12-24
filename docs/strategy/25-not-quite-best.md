@@ -64,17 +64,23 @@ The fleet's own law is the right test: **"a receipt without a chain is a rumor"*
 
 ### F3 — The semantic profile is six bits from its ceiling [VERIFIED]
 
-`pub struct PassSet(pub u128)` (`src/decompile/profile.rs:34`) carries **98** `Self(1 << N)` definitions, the
-highest at **bit 121** — 122 of 128 bits are allocated. The file's own comment says the bits "widen as layers
-need bits" (`profile.rs:31-32`). When the word runs out, the migration touches every profile id and every
+`pub struct PassSet(pub u128)` (`src/decompile/profile.rs:34`) carries **99** `Self(1 << N)` declarations, the
+highest at **bit 121**; 98 of them are ever set, and 29 positions of the word are undefined. The file's own
+comment says the bits "widen as layers
+need bits" (`profile.rs:31-32`). There is no guard against running out. When the word runs out, the migration
+touches every profile id and every
 stored record, with no deprecation path. *Fix:* decide now — widen to a bitset, or allocate a second word.
+**Read 2026-12-23:** the *profile-id* space, `ProfileId = u128`, already spends its top bit
+(`SPILL_WIDTHS_PROFILE_OFFSET = 1 << 127`, `profile.rs:1610`) — that is the tighter ceiling
+(`docs/zword/19-ir-contract.md` §5).
 
-### F4 — The IR schema is versioned globally, 46 times [VERIFIED]
+### F4 — The IR schema is versioned globally, 47 times [VERIFIED]
 
-`src/ir.rs` declares **46** `*_IR_SCHEMA_VERSION` constants (7 upward). A consumer must understand a ladder of
-46 global versions rather than a set of independent capabilities. Note the tension with F3: the *per-feature*
+`src/ir.rs` declares **47** `*_IR_SCHEMA_VERSION` constants (7 upward) over **45 distinct values**; the newest
+is 61, and 50-59 are unclaimed. A consumer must understand a ladder of
+45 global versions rather than a set of independent capabilities. Note the tension with F3: the *per-feature*
 mechanism (pass bits) is the one running out, while the *global* mechanism (schema version) has already been
-spent 46 times.
+spent 47 times. The published count of 46 was wrong — see `docs/zword/19-ir-contract.md` §4.
 
 ### F5 — Complexity is concentrated; the largest hand-written file is the entire MCP server [VERIFIED]
 
@@ -221,8 +227,8 @@ Reported as observation, with no inference about anyone:
 | Clone is v0.2.3 + 1 README-only commit | [VERIFIED] | `git describe` → `v0.2.3-1-g1d2f55f`; `git diff --stat v0.2.3..HEAD` → `README.md`, 1 insertion, 1 deletion |
 | The post-tag commit edits a README timing number | [VERIFIED] | `git show 1d2f55f` — `README.md:81`, 21 s → 19 s |
 | 0 hash-chain constructs in `src/` | [VERIFIED] | grep `hash_chain\|prev_hash\|chain_hash\|merkle` |
-| `PassSet(pub u128)`; 98 bit definitions, highest bit 121 | [VERIFIED] | `src/decompile/profile.rs:31-34`; grep `Self\(1 << (\d+)\)` |
-| 46 IR schema version constants | [VERIFIED] | grep `const [A-Z0-9_]+_IR_SCHEMA_VERSION` in `src/ir.rs` |
+| `PassSet(pub u128)`; 99 bit declarations, 98 ever set, highest bit 121 | [VERIFIED] | `src/decompile/profile.rs:31-34`; grep `Self\(1 << (\d+)\)` — read 2026-12-23, `docs/zword/19-ir-contract.md` §5 |
+| 47 IR schema version declarations over 45 distinct values, newest 61 | [VERIFIED] | grep `const [A-Z0-9_]+_IR_SCHEMA_VERSION` in `src/ir.rs` — read 2026-12-23, `docs/zword/19-ir-contract.md` §4 |
 | File sizes; 672 files / 781,034 lines; 207 ≥1,000; 84 ≥2,000 | [VERIFIED] | `git ls-files 'src/*.rs' 'src/**/*.rs' \| xargs wc -l` |
 | Rust v0 names not decoded | [VERIFIED] | `src/symbols.rs:1613` |
 | R5900 effects opaque | [VERIFIED] | `src/r5900.rs:14` |

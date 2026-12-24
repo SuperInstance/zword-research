@@ -22,6 +22,7 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 | `docs/strategy/28-verification-spec.md` | Who must be able to verify a receipt chain, and what that forces |
 | `docs/strategy/29-verification-conformance.md` | What happened when a stranger actually tried — measured across four systems |
 | `docs/strategy/33-join-design.md` | What the owner's three decisions mean for the build, and what each rule forbids |
+| `docs/zword/19-ir-contract.md` | What a lifted function *is*: the IR, the schema ladder, the profile's bit space |
 
 ## The four findings that matter most
 
@@ -35,15 +36,15 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
    spec and a zero-dependency verifier; `quilt-mcp-receipts` exposes a signed chain over MCP in three tools;
    `quilt-rust` has a hash-chained `CellLedger`. Nothing in the family does binary analysis — zword would be
    the first heavy backend. (`docs/strategy/20-...`)
-4. **Two structural ceilings are close.** The semantic profile's `PassSet` is a `u128` with 98 bit
-   definitions reaching bit 121 — six bits left — and `src/ir.rs` already carries 46 global schema-version
-   constants. (`docs/strategy/25-...`)
+4. **Two structural ceilings are close.** The semantic profile's `PassSet` is a `u128` with 99 bit
+   declarations reaching bit 121 — six bits left — and `src/ir.rs` already carries 47 global schema-version
+   declarations over 45 distinct values. (`docs/strategy/25-...`, `docs/zword/19-ir-contract.md`)
 
 ## Full index
 
 **zword** — `10` overview · `11` architecture · `12` CLI and MCP · `13` formats and ISAs ·
 `14` claims vs evidence · `15` supply chain and security · `16` build and run · `17` external coverage ·
-`18` tests as specification
+`18` tests as specification · `19` the IR contract: what a lifted function is
 
 **NoModem** — `30` architecture · `31` code efficiency · `32` provenance and licensing
 
