@@ -29,6 +29,8 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 | `docs/strategy/37-format-layer-and-blind-spot-receipt.md` | The receipt format as a pluggable layer with four dialects and conformance vectors, and the blind-spot receipt as a row the format cannot omit |
 | `docs/strategy/38-receipt-chain-over-mcp.md` | The receipt chain over MCP: read, verify and append, the two chains that make the exit test true, and the interoperability check against the upstream client |
 | `docs/strategy/39-chain-graph.md` | The graph rule 2.2 asks for, as an index over the receipts — and the measurement that settled what one edge is |
+| `docs/strategy/40-research-agent-mandate.md` | The brief for an autonomous research agent working at the intersection of dynamical algebra, free Fisher information and cyber-physical control |
+| `docs/strategy/43-research-dossier.md` | The living dossier for that program: the bridges that hold, the dead ends, the notation, the ledger, the worked models |
 
 ## The four findings that matter most
 
@@ -65,7 +67,27 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 `36` the false-complete challenge: a re-sealed forgery, two readers, and the over-claim it produces ·
 `37` the format layer with four dialects, and the blind-spot receipt ·
 `38` the receipt chain over MCP: read, verify and append
+`40` the research agent mandate · `41` the axis catalogue · `42` the working state artifact ·
+`43` the research dossier
 
+## A second program: the three-pillar research agent
+
+On 2026-12-25 the mandate for an autonomous, long-running theoretical research agent was written here, working at
+the intersection of three pillars: **dynamical algebra**, **free Fisher information**, and **cyber-physical
+control loops**. It has not started — no axis has been worked. Its first dossier issue already records what the
+literature settles and what is dead:
+
+- a **free stochastic maximum principle** and a **free Riccati equation** exist (arXiv:2606.21778, 19 Jun 2026), and
+  the free Riccati has the same algebraic form as the classical one, term by term;
+- the **operator-valued free Fisher information** is additive exactly when the variables are free with amalgamation
+  over a common subalgebra, and it carries an operator-valued Cramér–Rao inequality (Meng-Guo-Cao 2004;
+  arXiv:2601.14355);
+- two routes are **dead ends**: the non-tracial free Fisher information is infinite wherever the algebra carries a
+  trace (arXiv:math/0101137), and the two versions of free entropy do not agree in general (arXiv:2610.27243);
+- the sharpest open question is whether the **free Fisher information decreases under a channel's conditional
+  expectation** — nobody has answered it in the sources read.
+
+The owner's open decisions are in the mandate §8; the ranked problems are in the dossier §1.4.
 ## Reproduce
 
 `bash scripts/verify-all.sh` re-checks every measured claim in `29-verification-conformance.md` from
@@ -74,7 +96,7 @@ rebuild the zword side. CI runs the same script on every push.
 
 ## Status
 
-31 documents on disk. Every leg has landed. The build phase opened 2026-12-23: the owner's three
+35 documents on disk. Every leg has landed. The build phase opened 2026-12-23: the owner's three
 gated decisions are settled (`docs/strategy/33-join-design.md`), and steps 0–5 of the next-phase brief are
 built outside this workspace: the format layer and the MCP server are in `SuperInstance/zword-receipts`
 (`docs/strategy/37-...`, `docs/strategy/38-...`) and are published on crates.io as `zword-receipts`
