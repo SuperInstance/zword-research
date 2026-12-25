@@ -5,7 +5,7 @@
 > long-running research agent working at the intersection of dynamical algebra, free probability and cyber-physical
 > control. Nothing here has been researched. This is the brief, not the results.
 > Tags: **[VERIFIED]** read or measured · **[DOCUMENTED]** a paper or a doc says it · **[INFERRED]** reasoned ·
-> **[UNMEASURED]** not measured.
+> **[UNMEASURED]** not measured (the house rules name this one **[UNVERIFIED]**).
 
 **Companions.** `41-axis-catalogue.md` holds the axes in full — the rationale, the sub-questions, the minimal
 example and the literature status of each. `42-working-state.md` is the working state artifact: it is rewritten
@@ -217,9 +217,10 @@ formula, a contradiction — and not merely set up; and it must be the case that
 the hypothesis were false.
 
 The **canonical example**, unless an axis has a better one, is the **free LQG system**: a SISO linear system
-`dx_t = A x_t dt + B u_t dt + C dW_t` with a measurement `dy_t = H x_t dt + dN_t`, where `W_t` and `N_t` are
+`dx_t = A_p x_t dt + B_p u_t dt + c dW_t` with a measurement `dy_t = H_p x_t dt + dN_t`, where `W_t` and `N_t` are
 free Brownian motions over a tracial von Neumann algebra `(M, tau)` rather than classical Wiener processes, so
-the state is operator-valued and the filter is a free Kalman–Bucy filter. The **network example** is the
+the state is operator-valued and the filter is a free Kalman–Bucy filter. The plant matrices are subscripted so
+that `A` stays an algebra and `B` a subalgebra, as the dossier glossary has them.
 two-node coupled oscillator ring specified by free cumulants, and the **finite-N check** is a matrix-valued
 simulation at finite `N` from a Wigner or Wishart ensemble.
 
@@ -472,7 +473,7 @@ a long autonomous run.
 | Shlyakhtenko–Tao, *Fractional free convolution powers* | arXiv:2009.01882 (3 Sep 2020) | **Read.** States free entropy and free Fisher information of a measure, and their behaviour under free convolution powers — the inequality Axis A asks to test |
 | Budišić–Mohr–Mezić, *Applied Koopmanism* | arXiv:1206.3164 (30 Nov 2012) | **Read.** The spectral picture of the Koopman operator; the starting point of Axis G |
 | Helton–Mai–Speicher, *Applications of realizations (aka linearizations) to free probability* | arXiv:1511.05330 (17 Nov 2015) | **Read.** Realization/linearization, the tool for computing free laws of operator-valued variables — Axes C and E |
-| Gao, *Free Markov processes and stochastic differential equations in von Neumann algebras* | Illinois J. Math. 52 (2008) 153–180 | **Read.** The free Markov process over a common subalgebra — the natural model of Axis C's network |
+| Gao, *Free Markov processes and stochastic differential equations in von Neumann algebras* | Illinois J. Math. 52 (2008) 153–180, https://doi.org/10.1215/ijm/1242414126 | **Read.** The free Markov process over a common subalgebra — the natural model of Axis C's network |
 | Schlüchtermann–Wibmer, *Pontryagin Maximum Principle in Free Probability Theory* | arXiv:2606.21778 (19 Jun 2026) | **Read.** The free stochastic maximum principle, the free backward equation, and the free Riccati equation of the linear-quadratic problem — Axis B, and toy model 1 |
 | Xin & Aoqin, *Mathematical Foundations of Quantum Pricing Theory* | arXiv:2601.14355 (v1 20 Jan 2026, v2 4 Feb 2026) | **Read.** The operator-valued free Fisher information, its additivity under amalgamated freeness, the free gradient, and the operator-valued Cramér–Rao inequality — Axes C and E |
 | Shlyakhtenko, *Free Fisher Information for Non-Tracial States* | arXiv:math/0101137 (17 Jan 2001) | **Read.** The non-tracial free Fisher information, its infinitude where the algebra carries a trace, and free entropy with respect to completely positive maps on the core — Axis D |
@@ -490,8 +491,7 @@ a long autonomous run.
 | Karniadakis, *A general approach to DAE control systems* | (1991) | **[DOCUMENTED]**, to be read and cited: descriptor systems and their indices — Axis F |
 | Hsu–Xu–Smolka, *Hybrid automata: an exploratory introduction* | HSCC (2008) | **[DOCUMENTED]**, to be read and cited: hybrid automata and mode switching — Pillar III |
 | Kalman, *On the general theory of control systems* | Proc. First IFAC Congress (1960) | **[DOCUMENTED]**, to be read and cited: passivity as a stability certificate — the classical object Axis A lifts |
-
-| Meng, Guo & Cao, *Free Fisher Information and Amalgamated Freeness* | Applied Math. Mech. (Eng. Ed.) 25 (2004) 1100-1106 | **[DOCUMENTED]**, to be read and cited directly: the original of the operator-valued results — Axes C and E |
+| Meng, Guo & Cao, *Free Fisher Information and Amalgamated Freeness* | Applied Math. Mech. (Eng. Ed.) 25 (2004) 1100-1106, https://www.amm.shu.edu.cn/EN/abstract/abstract12628.shtml | **[DOCUMENTED]**, to be read and cited directly: the original of the operator-valued results — Axes C and E |
 
 **A note on the last fourteen rows.** They are listed because the axes need them, not because they have been read
 in this session: each is tagged **[DOCUMENTED]** and each carries "to be read and cited" in its status. A mandate

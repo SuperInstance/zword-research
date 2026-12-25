@@ -6,7 +6,8 @@
 > and the axis document (or the catalogue entry) reflects it.
 > Why it exists: the next cycle's starting point is exactly what this file carries, so an interruption costs a
 > cycle rather than an axis.
-> House tags: **[VERIFIED]** · **[DOCUMENTED]** · **[INFERRED]** · **[UNMEASURED]**.
+> House tags: **[VERIFIED]** · **[DOCUMENTED]** · **[INFERRED]** · **[UNMEASURED]** (the house rules name the
+> fourth one **[UNVERIFIED]**).
 
 ## The rules
 
@@ -14,7 +15,7 @@
    broken the rule.
 2. **The gate.** No cycle may end without this file being updated. If a cycle cannot be closed, the agent
    stops and says so here, rather than continuing on a state only it knows.
-3. **The fields are fixed.** The eight fields below are always present, in this order, even when the answer
+3. **The fields are fixed.** The seven fields below are always present, in this order, even when the answer
    is 'nothing yet' or 'this does not apply'. A missing field is a missing answer.
 4. **The bridge names two pillars.** If the bridge under test could sit in one pillar alone, it is not a
    bridge and the cycle has not started.
@@ -55,12 +56,13 @@ Updated: <date> · Agent: <who> · Mandate: docs/strategy/40-research-agent-mand
 
 ## The current state
 
-**Working state — cycle 0, axis none (program set-up)**
+**Working state — cycle 0, axis D (the program is set up; D is the axis now in progress)**
 Updated: 2026-12-25 · Agent: lead (Mavis) · Mandate: `docs/strategy/40-research-agent-mandate.md`
 
 **1. Cycle in progress**
-   Axis: none — the program has not started an axis.
-   Stage: 2 Hypothesize, for the whole program: the first bridge to test is chosen from the ranked list in
+   Axis: D — does the free Fisher information decrease under a conditional expectation? The axis order is D
+   first, then B (the catalogue, 'The catalogue as a working instrument').
+   Stage: 2 Hypothesize, for the whole program:
    `43-research-dossier.md` §1.4.
    Bridge under test: *the free Fisher information of a closed-loop estimate does not increase under the
    channel's conditional expectation* — ledger entry C-1.
@@ -69,13 +71,15 @@ Updated: 2026-12-25 · Agent: lead (Mavis) · Mandate: `docs/strategy/40-researc
 **2. Settled since the last cycle**
    - The dossier's four sections exist, with the first issue of each. **[VERIFIED]** — `43-research-dossier.md`.
    - Toy model 1 is worked to an answer: the free Riccati equation of the linear-quadratic free problem has
-     the same algebraic form as the classical one. **[VERIFIED]** — dossier §4.1, entry T-1.
+     the same algebraic form as the classical one, once the two cost conventions are accounted for.
+     **[DOCUMENTED]** for the free half, **[INFERRED]** for the identification — dossier §4.1, entry T-1.
    - The composition law for the operator-valued free Fisher information is documented, and is an
      equivalence with amalgamated freeness. **[DOCUMENTED]** — dossier entry T-2.
    - The operator-valued Cramer-Rao inequality is documented, with its equality case. **[DOCUMENTED]** —
      dossier entry T-3.
-   - Two dead ends are recorded and are not to be re-walked: the non-tracial free Fisher information is
-     infinite when the algebra has a trace (T-4), and the free entropy unification fails in general (T-5).
+   - Six dead ends are recorded and are not to be re-walked (dossier §1.3); the two with the widest reach are
+     the non-tracial free Fisher information, infinite when the algebra has a trace (T-4), and the free entropy
+     unification, which fails in general (T-5).
    - The axes' literature status is written down in `41-axis-catalogue.md`, so that no cycle mistakes a
      known result for a new one.
 

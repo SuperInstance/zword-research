@@ -4,8 +4,9 @@
 > Axes A–E are Casey's and are recorded here verbatim. Axes F–H are the lead's proposals and are **[INFERRED]**
 > until he confirms or replaces them. Every entry says what the literature already settles, so that no cycle
 > re-derives a known result and no cycle mistakes an open question for a new one.
-> House tags: **[VERIFIED]** · **[DOCUMENTED]** · **[INFERRED]** · **[UNMEASURED]**. The live map of bridges,
-> dead ends and ranked problems is `43-research-dossier.md` §1; the statement-level entries are its §3.
+> House tags: **[VERIFIED]** · **[DOCUMENTED]** · **[INFERRED]** · **[UNMEASURED]** (the house rules name the
+> fourth one **[UNVERIFIED]**). The live map of bridges, dead ends and ranked problems is
+> `43-research-dossier.md` §1; the statement-level entries are its §3.
 
 **How to read an axis.** The question is the unit of work, not a topic. The rationale says why the question
 is answerable at all. The sub-questions are the work items; the one the axis must settle is marked. The
@@ -94,7 +95,7 @@ term by term.
   the martingale representation the backward equation needs requires general biprocesses (same source,
   abstract and §2.3–2.4).
 - The costate in the worked example is operator-valued while the Riccati gain is a deterministic scalar
-  (same source, §5.2): the two adjoints of the free setting are not the same object.
+  (same source, §5.2): the two adjoints of the free setting are not the same object. **[INFERRED]**
 
 **What remains open.** The identification of the *conjugate variable* with the adjoint — the axis's actual
 question — and the estimation half, which no source read supplies. **[UNMEASURED]**
@@ -137,7 +138,7 @@ two oscillators over a common `B`, the joint law given by the marginal cumulants
   arXiv:2601.14355, v2 4 Feb 2026). This is sub-question 2, answered, and answered as a characterization
   rather than as a heuristic.
 - Free Markov processes over a common subalgebra are the natural model of a network in this setting (Gao,
-  Illinois J. Math. 52 (2008) 153–180).
+  Illinois J. Math. 52 (2008) 153–180, https://doi.org/10.1215/ijm/1242414126).
 
 **What remains open.** The physical model of the bus (problem 4), the choice of trace (problem 5), and the
 non-free case, where the excess of the pair over the sum of its parts is not covered by any law read here
@@ -225,7 +226,8 @@ of the free Fisher information, and compare against the free-limit prediction as
   mandate's list to be read (Aizenman–Rumin, 2012).
 
 **What remains open.** Sub-questions 3 to 6: whether the bound is attained by an observer that has a delay, a
-lossy channel and a non-trivial plant, and whether it survives the finite-N regime the mandate asks for.
+channel modelled as a conditional expectation and a non-trivial plant, and whether it survives the finite-N regime
+the mandate asks for. **[UNMEASURED]**
 **[UNMEASURED]**
 
 **Status.** The existence question is answered; the sharpness question in the regime that matters is the open
@@ -327,10 +329,10 @@ closed loop is computed exactly.
 
 ## The catalogue as a working instrument
 
-**Order.** The axes are worked in the order they are worked, not in the order they are written here: A, then
-the axis whose bridge is most nearly complete, with D and B first because the dossier's ledger says the
-sharpest open questions are in D and in the filtering half of B. The order is recorded in the working state
-artifact (`42-working-state.md`), which is where a cycle starts and ends.
+**Order.** The axes are worked in the order they are worked, not in the order they are written here: D first,
+then B, because the dossier's ledger says the sharpest open questions are in D and in the filtering half of B.
+The order is recorded in the working state artifact (`42-working-state.md`), which is where a cycle starts and
+ends.
 
 **What each cycle does to this file.** One thing, and only one: it updates the status line of the axis it
 worked, and it records the ledger entries the cycle produced. Nothing else in this file is edited by a cycle.

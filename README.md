@@ -30,6 +30,8 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 | `docs/strategy/38-receipt-chain-over-mcp.md` | The receipt chain over MCP: read, verify and append, the two chains that make the exit test true, and the interoperability check against the upstream client |
 | `docs/strategy/39-chain-graph.md` | The graph rule 2.2 asks for, as an index over the receipts — and the measurement that settled what one edge is |
 | `docs/strategy/40-research-agent-mandate.md` | The brief for an autonomous research agent working at the intersection of dynamical algebra, free Fisher information and cyber-physical control |
+| `docs/strategy/41-axis-catalogue.md` | Axes A to H in full: the verbatim question, the rationale, the sub-questions, the minimal solvable example, and what the literature already settles |
+| `docs/strategy/42-working-state.md` | The artifact the mandate's gate names: the cycle in progress, the axis, the bridge under test, and the order the axes are worked in |
 | `docs/strategy/43-research-dossier.md` | The living dossier for that program: the bridges that hold, the dead ends, the notation, the ledger, the worked models |
 
 ## The four findings that matter most
@@ -74,15 +76,16 @@ Research for **Casey Digennaro** (`SuperInstance`), December 2026. Three questio
 
 On 2026-12-25 the mandate for an autonomous, long-running theoretical research agent was written here, working at
 the intersection of three pillars: **dynamical algebra**, **free Fisher information**, and **cyber-physical
-control loops**. It has not started — no axis has been worked. Its first dossier issue already records what the
-literature settles and what is dead:
+control loops**. It has not started — no axis has been worked, and the working state names D as the first. The
+dossier records what the literature settles and what is dead:
 
 - a **free stochastic maximum principle** and a **free Riccati equation** exist (arXiv:2606.21778, 19 Jun 2026), and
-  the free Riccati has the same algebraic form as the classical one, term by term;
+  the free Riccati has the same algebraic form as the classical one, once the sign the two cost conventions force
+  is accounted for;
 - the **operator-valued free Fisher information** is additive exactly when the variables are free with amalgamation
   over a common subalgebra, and it carries an operator-valued Cramér–Rao inequality (Meng-Guo-Cao 2004;
   arXiv:2601.14355);
-- two routes are **dead ends**: the non-tracial free Fisher information is infinite wherever the algebra carries a
+- six routes are **dead ends**: the non-tracial free Fisher information is infinite wherever the algebra carries a
   trace (arXiv:math/0101137), and the two versions of free entropy do not agree in general (arXiv:2610.27243);
 - the sharpest open question is whether the **free Fisher information decreases under a channel's conditional
   expectation** — nobody has answered it in the sources read.
