@@ -28,7 +28,7 @@
 
 | Section | What it is for | Who changes it |
 |---|---|---|
-| §1 Executive synthesis | the map: which bridges hold, which routes are dead, what to attack next | every cycle |
+| §1 Executive synthesis | the map: which bridges hold, which routes are dead, what to take up next | every cycle |
 | §2 Notation and operator glossary | one symbol per object, across the three literatures | when a new object enters |
 | §3 Theorem and conjecture ledger | every claim that has a status, with hypotheses and a proof outline | every cycle |
 | §4 Worked toy models | at least one model carried step by step to an answer | when a model is worked |
